@@ -1,0 +1,1145 @@
+{
+ "date": "2026-12-04",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 130,
+   "region_start": "2026-08-27",
+   "trigger_date": "2026-09-24",
+   "trigger_type": "compression"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.2467,
+    "downside_q50": -0.0684,
+    "ev_score": 0.1802,
+    "region_start": "2026-06-09",
+    "seq_len": 185,
+    "trigger_date": "2026-11-25",
+    "trigger_type": "runup",
+    "upside_q25": 0.1015,
+    "upside_q50": 0.2292,
+    "upside_q75": 0.4119
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 12,
+  "risk_flags": [
+   "high_volatility"
+  ],
+  "top_drivers": [
+   {
+    "direction": "positive",
+    "feature": "price_vs_low_52w",
+    "feature_value": 5.668,
+    "importance": 0.0006,
+    "importance_pct": 0.2252,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "price_vs_sma200",
+    "feature_value": 1.5966,
+    "importance": 0.0005,
+    "importance_pct": 0.1664,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "ma_200_slope",
+    "feature_value": 0.0851,
+    "importance": 0.0004,
+    "importance_pct": 0.1397,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "volatility_20d",
+    "feature_value": 0.067,
+    "importance": 0.0003,
+    "importance_pct": 0.1198,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "return_1d",
+    "feature_value": 0.0501,
+    "importance": 0.0003,
+    "importance_pct": 0.1075,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 42289956.0,
+    "importance": 0.0003,
+    "importance_pct": 0.0974,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "stock_vs_industry_1d",
+    "feature_value": 0.0582,
+    "importance": 0.0002,
+    "importance_pct": 0.0816,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "daily_ps",
+    "feature_value": 100.0,
+    "importance": 0.0002,
+    "importance_pct": 0.0624,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0087,
+  "adx_14": 40.118,
+  "altman_z_score": 7.19,
+  "amihud_illiquidity": 0.0025,
+  "avg_volume": 301170.74,
+  "beta_252d": 0.95,
+  "book_value_per_share": 14.9742,
+  "correlation_spy_60d": 0.5969,
+  "current_liabilities": 31.546,
+  "current_ratio": 4.7173,
+  "daily_earnings_yield": 0.0305,
+  "daily_fcf_yield": 0.0035,
+  "daily_pb": 7.5354,
+  "daily_pe": 32.7815,
+  "daily_ps": 100.0,
+  "days_since_52w_high": 0.0,
+  "debt_ebitda": 0.8899,
+  "debt_to_equity": 0.0162,
+  "dividend_yield": 0.0,
+  "dollar_volume_20d_avg": 28687616.5625,
+  "earnings_quality": 8.5208,
+  "ebitda_growth_yoy": 1.0294,
+  "enterprise_value": 2041.656,
+  "eps_basic": 0.0126,
+  "eps_cagr_3y": 1.3519,
+  "eps_cagr_5y": 0.0369,
+  "eps_diluted": 0.0122,
+  "eps_growth_accel": -7.5853,
+  "eps_growth_qoq": -0.9873,
+  "eps_growth_yoy": 1.2373,
+  "eps_growth_yoy_q2": 8.8226,
+  "eps_growth_yoy_q3": 3.6748,
+  "eps_growth_yoy_q4": 3.5347,
+  "eps_growth_yoy_q5": 2.2869,
+  "eps_growth_yoy_q6": -0.2653,
+  "eps_growth_yoy_q7": -2.9405,
+  "eps_growth_yoy_q8": -6.05,
+  "eps_history_8q": [
+   0.41,
+   0.49,
+   1.35,
+   2.86,
+   -0.35,
+   0.98,
+   0.0122,
+   -0.25
+  ],
+  "eps_ttm": 3.5099,
+  "ev_to_ebitda": 1536.2348,
+  "ev_to_fcf": 1016.2549,
+  "ev_to_sales": 1042.7252,
+  "fcf_growth_yoy": 1.6398,
+  "fcf_margin": 1.026,
+  "fcf_per_share": 0.1053,
+  "gross_margin": 1.0,
+  "gross_margin_change_yoy": 0.0,
+  "gross_margin_history": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "inc_roic": -0.4919,
+  "interest_coverage": null,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 2153.578,
+  "net_income": 0.24,
+  "net_margin": 1.3055,
+  "operating_income": -0.246,
+  "operating_margin": 0.8778,
+  "operating_margin_change_yoy": 8.1734,
+  "pb_ratio": 7.6839,
+  "pe_percentile_1y": 0.004,
+  "pe_ratio": 32.7815,
+  "peg_trailing": -2.0842,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 1.0,
+  "price_vs_sma200": 1.5966,
+  "ps_percentile_1y": 0.8095,
+  "ps_ratio": 100,
+  "quarter_labels_8q": [
+   "Q3 '24",
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '26",
+   "Q1 '26",
+   "Q2 '26"
+  ],
+  "quarterly_eps_growth_yoy": -1.0874,
+  "quarterly_eps_growth_yoy_8q": [
+   10.0,
+   1.9608,
+   2.6071,
+   5.1449,
+   -1.8537,
+   1.0,
+   -0.991,
+   -1.0874
+  ],
+  "quarterly_revenue_growth_yoy": -1.0,
+  "quarterly_revenue_growth_yoy_8q": [
+   0.2321,
+   0.1024,
+   -0.0702,
+   0.0006,
+   0.0045,
+   0.4096,
+   0.3808,
+   -1.0
+  ],
+  "revenue_cagr_3y": 0.4755,
+  "revenue_cagr_5y": 0.5274,
+  "revenue_growth_accel": 0.1106,
+  "revenue_growth_qoq": 0.0,
+  "revenue_growth_yoy": 0.1886,
+  "revenue_growth_yoy_q2": 0.0779,
+  "revenue_growth_yoy_q3": 0.0051,
+  "revenue_growth_yoy_q4": 0.0567,
+  "revenue_growth_yoy_q5": 0.1597,
+  "revenue_growth_yoy_q6": 0.439,
+  "revenue_growth_yoy_q7": 0.6677,
+  "revenue_growth_yoy_q8": 0.9701,
+  "revenue_history_8q": [
+   1.566,
+   1.389,
+   1.418,
+   1.552,
+   1.573,
+   1.958,
+   1.958,
+   0.0
+  ],
+  "revenue_per_share": 0.1026,
+  "roa": 0.0144,
+  "roce": 0.0103,
+  "roe": 0.025,
+  "roic": 0.1409,
+  "rsi_14": 81.746,
+  "sector_momentum": 0.0493,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.5,
+  "stock_vs_spy_20d": 0.6869,
+  "total_assets": 497.925,
+  "vol_regime": 1.2191,
+  "volatility_20d": 0.067,
+  "volatility_60d": 0.055,
+  "w52_high": 115.97,
+  "w52_low": 19.88
+ },
+ "market_characters": [
+  {
+   "id": "g3",
+   "name": "Explosive Gainers"
+  },
+  {
+   "id": "g5",
+   "name": "Quality Compressed"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.14,
+    "actual_return": 0.26,
+    "actual_upside": 0.26,
+    "days_in_region": 185,
+    "end_date": "1991-02-14",
+    "end_reason": "reversal",
+    "similarity": 0.9748,
+    "start_date": "1990-08-13",
+    "ticker": "MTEC",
+    "trigger_date": "1990-12-26",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.2753,
+    "actual_return": -0.2753,
+    "actual_upside": 0.0093,
+    "days_in_region": 188,
+    "end_date": "2012-12-18",
+    "end_reason": "reversal",
+    "similarity": 0.9746,
+    "start_date": "2012-06-13",
+    "ticker": "SWBI",
+    "trigger_date": "2012-11-28",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2429,
+    "actual_return": -0.2429,
+    "actual_upside": 0.1365,
+    "days_in_region": 214,
+    "end_date": "2020-11-03",
+    "end_reason": "reversal",
+    "similarity": 0.9743,
+    "start_date": "2020-04-03",
+    "ticker": "SEDG",
+    "trigger_date": "2020-09-14",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1278,
+    "actual_return": -0.1278,
+    "actual_upside": 0.2562,
+    "days_in_region": 253,
+    "end_date": "2006-03-07",
+    "end_reason": "reversal",
+    "similarity": 0.9727,
+    "start_date": "2005-06-27",
+    "ticker": "LUFK",
+    "trigger_date": "2005-12-08",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2717,
+    "actual_return": -0.2717,
+    "actual_upside": 0.0,
+    "days_in_region": 279,
+    "end_date": "1991-02-04",
+    "end_reason": "reversal",
+    "similarity": 0.9721,
+    "start_date": "1990-05-01",
+    "ticker": "POWL",
+    "trigger_date": "1990-10-18",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0839,
+    "actual_return": 0.2697,
+    "actual_upside": 0.4995,
+    "days_in_region": 406,
+    "end_date": "2006-06-29",
+    "end_reason": "reversal",
+    "similarity": 0.9716,
+    "start_date": "2005-05-19",
+    "ticker": "PRFT",
+    "trigger_date": "2005-11-08",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1241,
+    "actual_return": -0.0966,
+    "actual_upside": 0.0,
+    "days_in_region": 197,
+    "end_date": "2006-02-10",
+    "end_reason": "data_end",
+    "similarity": 0.9713,
+    "start_date": "2005-07-28",
+    "ticker": "SYNC",
+    "trigger_date": "2005-10-25",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0405,
+    "actual_return": -0.0405,
+    "actual_upside": 0.1047,
+    "days_in_region": 170,
+    "end_date": "2016-12-14",
+    "end_reason": "reversal",
+    "similarity": 0.9708,
+    "start_date": "2016-06-27",
+    "ticker": "XNCR",
+    "trigger_date": "2016-11-10",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1737,
+    "actual_return": -0.1737,
+    "actual_upside": 0.1187,
+    "days_in_region": 257,
+    "end_date": "2013-02-25",
+    "end_reason": "reversal",
+    "similarity": 0.9706,
+    "start_date": "2012-06-13",
+    "ticker": "MHO",
+    "trigger_date": "2012-11-27",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0714,
+    "actual_return": -0.0714,
+    "actual_upside": 0.0952,
+    "days_in_region": 194,
+    "end_date": "2000-06-21",
+    "end_reason": "reversal",
+    "similarity": 0.9702,
+    "start_date": "1999-12-10",
+    "ticker": "TNT",
+    "trigger_date": "2000-05-30",
+    "trigger_type": "runup"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0935,
+   "avg_similarity": 0.969,
+   "avg_trough": 0.0935,
+   "avg_upside": 0.3344,
+   "best_return": 1.3933,
+   "downside_range": [
+    -0.3439,
+    0.0
+   ],
+   "median_return": -0.0072,
+   "n_matches": 50,
+   "outcome_agreement": false,
+   "return_p25": -0.1133,
+   "return_p5": -0.2587,
+   "return_p75": 0.1765,
+   "return_p95": 0.6128,
+   "sim_weighted_win_rate": 0.48,
+   "top5_avg_trough": 0.2115,
+   "top5_avg_upside": 0.1324,
+   "top_similarity": 0.975,
+   "upside_range": [
+    0.0,
+    1.8758
+   ],
+   "win_rate": 0.48,
+   "worst_return": -0.3439,
+   "years_span": 13
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Electrical Equipment, Power Components & Grid Hardware",
+   "Enterprise Connectivity, Network Services & Communications Platforms",
+   "Telecom Equipment, Fiber, Optical & Access Infrastructure"
+  ],
+  "groups": {
+   "Electrical Equipment, Power Components & Grid Hardware": [
+    {
+     "market_cap_m": 1412.572,
+     "price_vs_sma200": 1.5966,
+     "return_30d": 0.5727,
+     "return_7d": 0.5319,
+     "revenue_driver": "private lte spectrum licensing to utilities",
+     "signal_rank": 1527,
+     "stock_vs_spy_20d": 0.6869,
+     "ticker": "ATEX"
+    },
+    {
+     "market_cap_m": 4223.964,
+     "price_vs_sma200": 0.9756,
+     "return_30d": 0.0842,
+     "return_7d": 0.1299,
+     "revenue_driver": "Industrial cable and connectivity",
+     "signal_rank": 1635,
+     "stock_vs_spy_20d": 0.1731,
+     "ticker": "BDC"
+    },
+    {
+     "market_cap_m": 9161.8586,
+     "price_vs_sma200": 1.0651,
+     "return_30d": 0.0429,
+     "return_7d": 0.0423,
+     "revenue_driver": "LED lighting systems",
+     "signal_rank": 972,
+     "stock_vs_spy_20d": 0.031,
+     "ticker": "AYI"
+    },
+    {
+     "market_cap_m": 8197.8365,
+     "price_vs_sma200": 0.7354,
+     "return_30d": 0.0231,
+     "return_7d": 0.1125,
+     "revenue_driver": "power conversion systems",
+     "signal_rank": 1832,
+     "stock_vs_spy_20d": 0.2015,
+     "ticker": "AEIS"
+    },
+    {
+     "market_cap_m": 3156.731,
+     "price_vs_sma200": 1.2435,
+     "return_30d": 0.014,
+     "return_7d": 0.0012,
+     "revenue_driver": "electrical conduit and fittings",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0159,
+     "ticker": "ATKR"
+    },
+    {
+     "market_cap_m": 1186.6106,
+     "price_vs_sma200": 0.7335,
+     "return_30d": 0.01,
+     "return_7d": 0.2542,
+     "revenue_driver": "grid control systems",
+     "signal_rank": 1741,
+     "stock_vs_spy_20d": 0.0611,
+     "ticker": "AMSC"
+    },
+    {
+     "market_cap_m": 4109.0925,
+     "price_vs_sma200": 0.9455,
+     "return_30d": -0.0199,
+     "return_7d": 0.0543,
+     "revenue_driver": "metal coating and galvanizing",
+     "signal_rank": 225,
+     "stock_vs_spy_20d": 0.0773,
+     "ticker": "AZZ"
+    },
+    {
+     "market_cap_m": 11224.1224,
+     "price_vs_sma200": 0.9713,
+     "return_30d": -0.053,
+     "return_7d": 0.0603,
+     "revenue_driver": "power transmission distribution",
+     "signal_rank": 617,
+     "stock_vs_spy_20d": 0.0845,
+     "ticker": "AIT"
+    },
+    {
+     "market_cap_m": 7127.2194,
+     "price_vs_sma200": 1.1488,
+     "return_30d": -1.0,
+     "return_7d": -1.0,
+     "revenue_driver": "construction aggregates",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0232,
+     "ticker": "ACA"
+    },
+    {
+     "market_cap_m": 1347.9851,
+     "price_vs_sma200": 0.853,
+     "return_30d": -1.0,
+     "return_7d": -1.0,
+     "revenue_driver": "precision motion controls",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0889,
+     "ticker": "ALNT"
+    }
+   ],
+   "Enterprise Connectivity, Network Services & Communications Platforms": [
+    {
+     "market_cap_m": 1412.572,
+     "price_vs_sma200": 1.5966,
+     "return_30d": 0.5727,
+     "return_7d": 0.5319,
+     "revenue_driver": "private lte spectrum licensing to utilities",
+     "signal_rank": 1527,
+     "stock_vs_spy_20d": 0.6869,
+     "ticker": "ATEX"
+    },
+    {
+     "market_cap_m": 15279.3206,
+     "price_vs_sma200": 0.9661,
+     "return_30d": 0.3446,
+     "return_7d": 0.1061,
+     "revenue_driver": "cable broadband operator",
+     "signal_rank": 1799,
+     "stock_vs_spy_20d": 0.2018,
+     "ticker": "CHTR"
+    },
+    {
+     "market_cap_m": 820.1089,
+     "price_vs_sma200": 1.256,
+     "return_30d": 0.1537,
+     "return_7d": 0.0455,
+     "revenue_driver": "digital fax subscriptions",
+     "signal_rank": 196,
+     "stock_vs_spy_20d": 0.1788,
+     "ticker": "CCSI"
+    },
+    {
+     "market_cap_m": 417.7994,
+     "price_vs_sma200": 0.9233,
+     "return_30d": 0.0833,
+     "return_7d": 0.1427,
+     "revenue_driver": "fiber optic connectivity",
+     "signal_rank": 1659,
+     "stock_vs_spy_20d": 0.045,
+     "ticker": "CLFD"
+    },
+    {
+     "market_cap_m": 203.5948,
+     "price_vs_sma200": 0.8889,
+     "return_30d": -0.0294,
+     "return_7d": 0.1201,
+     "revenue_driver": "microwave networking equipment",
+     "signal_rank": 1458,
+     "stock_vs_spy_20d": 0.079,
+     "ticker": "AVNW"
+    },
+    {
+     "market_cap_m": 1517.034,
+     "price_vs_sma200": 0.8618,
+     "return_30d": -0.057,
+     "return_7d": 0.0228,
+     "revenue_driver": "voice API services",
+     "signal_rank": 1808,
+     "stock_vs_spy_20d": 0.018,
+     "ticker": "BAND"
+    },
+    {
+     "market_cap_m": 2203.677,
+     "price_vs_sma200": 0.8465,
+     "return_30d": -0.0788,
+     "return_7d": 0.0238,
+     "revenue_driver": "fiber broadband access systems",
+     "signal_rank": 1385,
+     "stock_vs_spy_20d": 0.0749,
+     "ticker": "CALX"
+    },
+    {
+     "market_cap_m": 249.5962,
+     "price_vs_sma200": 0.7608,
+     "return_30d": -0.1076,
+     "return_7d": 0.0482,
+     "revenue_driver": "land mobile radio equipment",
+     "signal_rank": 691,
+     "stock_vs_spy_20d": -0.0665,
+     "ticker": "BKTI"
+    },
+    {
+     "market_cap_m": 29.0766,
+     "price_vs_sma200": 0.0465,
+     "return_30d": -0.6168,
+     "return_7d": 0.1685,
+     "revenue_driver": "high-speed internet",
+     "signal_rank": 2003,
+     "stock_vs_spy_20d": -0.5756,
+     "ticker": "CABO"
+    },
+    {
+     "market_cap_m": 230.3775,
+     "price_vs_sma200": 0.1999,
+     "return_30d": -0.637,
+     "return_7d": -0.1667,
+     "revenue_driver": "dedicated internet access",
+     "signal_rank": 1934,
+     "stock_vs_spy_20d": -0.4273,
+     "ticker": "CCOI"
+    }
+   ],
+   "Telecom Equipment, Fiber, Optical & Access Infrastructure": [
+    {
+     "market_cap_m": 1412.572,
+     "price_vs_sma200": 1.5966,
+     "return_30d": 0.5727,
+     "return_7d": 0.5319,
+     "revenue_driver": "private lte spectrum licensing to utilities",
+     "signal_rank": 1527,
+     "stock_vs_spy_20d": 0.6869,
+     "ticker": "ATEX"
+    },
+    {
+     "market_cap_m": 417.7994,
+     "price_vs_sma200": 0.9233,
+     "return_30d": 0.0833,
+     "return_7d": 0.1427,
+     "revenue_driver": "fiber optic connectivity",
+     "signal_rank": 1659,
+     "stock_vs_spy_20d": 0.045,
+     "ticker": "CLFD"
+    },
+    {
+     "market_cap_m": 203.5948,
+     "price_vs_sma200": 0.8889,
+     "return_30d": -0.0294,
+     "return_7d": 0.1201,
+     "revenue_driver": "microwave networking equipment",
+     "signal_rank": 1458,
+     "stock_vs_spy_20d": 0.079,
+     "ticker": "AVNW"
+    },
+    {
+     "market_cap_m": 2203.677,
+     "price_vs_sma200": 0.8465,
+     "return_30d": -0.0788,
+     "return_7d": 0.0238,
+     "revenue_driver": "fiber broadband access systems",
+     "signal_rank": 1385,
+     "stock_vs_spy_20d": 0.0749,
+     "ticker": "CALX"
+    },
+    {
+     "market_cap_m": 108284.568,
+     "price_vs_sma200": 0.726,
+     "return_30d": -0.0892,
+     "return_7d": 0.1086,
+     "revenue_driver": "Optical communications",
+     "signal_rank": 1669,
+     "stock_vs_spy_20d": 0.0996,
+     "ticker": "GLW"
+    },
+    {
+     "market_cap_m": 44715.8283,
+     "price_vs_sma200": 0.6859,
+     "return_30d": -0.1383,
+     "return_7d": 0.1619,
+     "revenue_driver": "optical networking equipment",
+     "signal_rank": 1960,
+     "stock_vs_spy_20d": 0.2122,
+     "ticker": "CIEN"
+    },
+    {
+     "market_cap_m": 330.8791,
+     "price_vs_sma200": 0.5042,
+     "return_30d": -0.1767,
+     "return_7d": 0.232,
+     "revenue_driver": "broadband access equipment",
+     "signal_rank": 1778,
+     "stock_vs_spy_20d": 0.2934,
+     "ticker": "ADTN"
+    },
+    {
+     "market_cap_m": 10241.7338,
+     "price_vs_sma200": 0.4062,
+     "return_30d": -0.2793,
+     "return_7d": 0.1839,
+     "revenue_driver": "space-based cellular broadband",
+     "signal_rank": 1824,
+     "stock_vs_spy_20d": -0.0671,
+     "ticker": "ASTS"
+    },
+    {
+     "market_cap_m": 48.4993,
+     "price_vs_sma200": 0.5057,
+     "return_30d": -0.297,
+     "return_7d": 0.1098,
+     "revenue_driver": "rf microwave components",
+     "signal_rank": 1796,
+     "stock_vs_spy_20d": -0.1423,
+     "ticker": "AMPG"
+    },
+    {
+     "market_cap_m": 3201.5554,
+     "price_vs_sma200": 0.3422,
+     "return_30d": -0.4234,
+     "return_7d": 0.0221,
+     "revenue_driver": "fiber optic transceivers",
+     "signal_rank": 1928,
+     "stock_vs_spy_20d": -0.1552,
+     "ticker": "AAOI"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.1192,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.1538,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.2944,
+   "downside_q25": -0.1726,
+   "downside_q50": -0.0942,
+   "downside_q75": -0.0306,
+   "downside_q90": -0.0037,
+   "path_volatility": 0.0379,
+   "risk_reward": 2.4469,
+   "uncertainty": 0.6291,
+   "upside_q10": 0.0269,
+   "upside_q25": 0.0955,
+   "upside_q50": 0.2304,
+   "upside_q75": 0.4118,
+   "upside_q90": 0.656
+  },
+  "rank": 1527,
+  "rank_score": 0.035,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0,
+   "eps_growth_yoy": 1.2373,
+   "pe_ratio": 192.4273,
+   "revenue_growth_yoy": 0.1886,
+   "roe": 0.025
+  },
+  "beta": 0.859,
+  "betaTTM": null,
+  "ceo": "Scott A. Lang",
+  "companyName": "Anterix Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Anterix Inc. operates as a specialist in wireless communications, primarily focusing on monetizing its distinct radio spectrum holdings. The company's main objective is to empower essential utility and critical infrastructure clients by enabling them to deploy bespoke broadband networks, advanced technologies, and tailored solutions. Anterix holds exclusive licenses for 900 MHz spectrum, which provides extensive coverage throughout the continental United States, as well as Alaska, Hawaii, and Puerto Rico. Originally established in 1997, the firm was formerly recognized as pdvWireless, Inc. before officially rebranding to Anterix Inc. in August 2019. Its corporate headquarters are located in Woodland Park, New Jersey.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "64",
+  "industry": "Telecommunications Services",
+  "ipoDate": "2015-02-03",
+  "latest_earnings_date": "2026-11-10",
+  "marketCapTTM": null,
+  "mktCap": 2263425802,
+  "peRatioTTM": null,
+  "price": 115.06,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.0268,
+  "revenue_description": "Anterix licenses spectrum assets that can be used by utilities for private broadband networks. Revenue is driven mainly by regulated electricity or gas delivery and allowed returns on rate base tied to grid and infrastructure investment.",
+  "revenue_description_themes": [
+   "grid investment",
+   "electricity demand growth",
+   "rate cases"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Enterprise Connectivity, Network Services & Communications Platforms",
+    "matched_tags": [
+     "private lte spectrum licensing to utilities"
+    ],
+    "path": "Communications › Telecom & Connectivity › Enterprise Connectivity, Network Services & Communications Platforms",
+    "sector": "Communications",
+    "segment": "Telecom & Connectivity"
+   },
+   {
+    "bucket": "Electrical Equipment, Power Components & Grid Hardware",
+    "matched_tags": [
+     "utility grid communications infrastructure"
+    ],
+    "path": "Industrials & Transportation › Industrial Products & Services › Electrical Equipment, Power Components & Grid Hardware",
+    "sector": "Industrials & Transportation",
+    "segment": "Industrial Products & Services"
+   },
+   {
+    "bucket": "Telecom Equipment, Fiber, Optical & Access Infrastructure",
+    "matched_tags": [
+     "cbrs band wireless access"
+    ],
+    "path": "Communications › Telecom & Connectivity › Telecom Equipment, Fiber, Optical & Access Infrastructure",
+    "sector": "Communications",
+    "segment": "Telecom & Connectivity"
+   }
+  ],
+  "revenue_themes": [
+   "private lte spectrum licensing to utilities",
+   "utility grid communications infrastructure",
+   "cbrs band wireless access"
+  ],
+  "sector": "Communication Services",
+  "website": "https://www.anterix.com"
+ },
+ "report": null,
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 62,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Comm. Services",
+    "sector_n": 40,
+    "sector_pct": 78,
+    "universe_n": 1981,
+    "universe_pct": 83,
+    "value": 0.0162
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 73,
+    "universe_n": 1807,
+    "universe_pct": 86,
+    "value": 1.2373
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Comm. Services",
+    "sector_n": 40,
+    "sector_pct": 95,
+    "universe_n": 1927,
+    "universe_pct": 99,
+    "value": 1.0
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Comm. Services",
+    "sector_n": 40,
+    "sector_pct": 98,
+    "universe_n": 1927,
+    "universe_pct": 99,
+    "value": 0.8778
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Comm. Services",
+    "sector_n": 27,
+    "sector_pct": 4,
+    "universe_n": 1434,
+    "universe_pct": 0,
+    "value": 192.4273
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 68,
+    "universe_n": 1758,
+    "universe_pct": 73,
+    "value": 0.1886
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 29,
+    "universe_n": 1997,
+    "universe_pct": 31,
+    "value": 0.025
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 39,
+    "universe_n": 1966,
+    "universe_pct": 24,
+    "value": 0.0005
+   }
+  }
+ },
+ "signal_rank": 1527,
+ "structural_analogs": {
+  "gp_core_pct": 58.7,
+  "gp_core_ratio": 1.4049,
+  "matches": [
+   {
+    "actual_downside": -0.0822,
+    "actual_return": -0.0822,
+    "actual_upside": 0.1447,
+    "days_in_region": 179,
+    "end_date": "2015-06-19",
+    "end_reason": "reversal",
+    "seq_len": 179,
+    "similarity": 0.4906,
+    "start_date": "2014-11-18",
+    "ticker": "AGIO",
+    "total_distance": 0.3561,
+    "trigger_date": "2015-05-11",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.123,
+    "actual_return": -0.123,
+    "actual_upside": 0.1449,
+    "days_in_region": 188,
+    "end_date": "2014-03-27",
+    "end_reason": "reversal",
+    "seq_len": 188,
+    "similarity": 0.4769,
+    "start_date": "2013-08-15",
+    "ticker": "QIHU",
+    "total_distance": 0.3702,
+    "trigger_date": "2014-01-29",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.193,
+    "actual_return": -0.193,
+    "actual_upside": 0.1965,
+    "days_in_region": 73,
+    "end_date": "2022-01-20",
+    "end_reason": "reversal",
+    "seq_len": 73,
+    "similarity": 0.4751,
+    "start_date": "2021-09-08",
+    "ticker": "ANF",
+    "total_distance": 0.3721,
+    "trigger_date": "2021-09-24",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.27,
+    "actual_return": -0.1565,
+    "actual_upside": 0.0,
+    "days_in_region": 133,
+    "end_date": "2021-12-08",
+    "end_reason": "reversal",
+    "seq_len": 133,
+    "similarity": 0.4708,
+    "start_date": "2021-06-24",
+    "ticker": "EGLE",
+    "total_distance": 0.3766,
+    "trigger_date": "2021-09-22",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0998,
+    "actual_return": 0.2449,
+    "actual_upside": 0.5978,
+    "days_in_region": 118,
+    "end_date": "2021-12-20",
+    "end_reason": "reversal",
+    "seq_len": 118,
+    "similarity": 0.4696,
+    "start_date": "2021-06-10",
+    "ticker": "LOB",
+    "total_distance": 0.378,
+    "trigger_date": "2021-08-31",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.1777,
+    "actual_return": -0.1777,
+    "actual_upside": 0.0,
+    "days_in_region": 111,
+    "end_date": "2021-10-27",
+    "end_reason": "reversal",
+    "seq_len": 111,
+    "similarity": 0.4655,
+    "start_date": "2021-07-19",
+    "ticker": "FNKO",
+    "total_distance": 0.3823,
+    "trigger_date": "2021-09-28",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.1545,
+    "actual_return": -0.1545,
+    "actual_upside": 0.0657,
+    "days_in_region": 190,
+    "end_date": "2005-12-19",
+    "end_reason": "reversal",
+    "seq_len": 190,
+    "similarity": 0.4651,
+    "start_date": "2005-04-25",
+    "ticker": "OSPN",
+    "total_distance": 0.3828,
+    "trigger_date": "2005-10-12",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0591,
+    "actual_return": -0.0591,
+    "actual_upside": 0.148,
+    "days_in_region": 178,
+    "end_date": "2021-06-18",
+    "end_reason": "reversal",
+    "seq_len": 178,
+    "similarity": 0.4648,
+    "start_date": "2020-12-03",
+    "ticker": "LTHM",
+    "total_distance": 0.3831,
+    "trigger_date": "2021-05-24",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.09,
+    "actual_return": -0.09,
+    "actual_upside": 0.502,
+    "days_in_region": 193,
+    "end_date": "1998-06-18",
+    "end_reason": "reversal",
+    "seq_len": 193,
+    "similarity": 0.4616,
+    "start_date": "1997-07-09",
+    "ticker": "AVID",
+    "total_distance": 0.3866,
+    "trigger_date": "1997-12-19",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3043,
+    "actual_return": -0.3043,
+    "actual_upside": 0.0933,
+    "days_in_region": 195,
+    "end_date": "2021-12-20",
+    "end_reason": "reversal",
+    "seq_len": 195,
+    "similarity": 0.461,
+    "start_date": "2021-04-30",
+    "ticker": "CHS",
+    "total_distance": 0.3872,
+    "trigger_date": "2021-10-15",
+    "trigger_type": "runup"
+   }
+  ],
+  "panel": {
+   "edge": -0.1284,
+   "hit_hi": 0.462,
+   "hit_lo": 0.291,
+   "hit_rate": 0.373,
+   "median_final": -0.0822,
+   "median_pain": 0.1141,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.1815,
+   "p_pain_gt5": 0.667,
+   "return_to_pain": -0.613
+  },
+  "stats": {
+   "avg_similarity": 0.434,
+   "avg_trough": 0.1484,
+   "avg_upside": 0.1765,
+   "median_pain": 0.1211,
+   "median_return": -0.0872,
+   "n_matches": 200,
+   "p25_return": -0.2092,
+   "p_pain_gt5": 0.73,
+   "return_to_pain": -0.618,
+   "top5_avg_trough": 0.1536,
+   "top5_avg_upside": 0.2168,
+   "top_similarity": 0.491,
+   "win_rate": 0.34
+  },
+  "total_matches": 200
+ },
+ "ticker": "ATEX",
+ "trending": {
+  "acceleration": 0.0136,
+  "avg_vol_20d": 330791.2095,
+  "base_high_120": 111.04,
+  "breakout_confirmed": 0,
+  "close": 115.06,
+  "momentum_score": 0.9924,
+  "momentum_start": "2026-11-23",
+  "range_20": 0.4281,
+  "range_50": 0.4338,
+  "rank": 1015,
+  "rank_down": null,
+  "rank_up": 433,
+  "ret_120": 0.3861,
+  "ret_20": 0.6792,
+  "ret_60": 0.3898,
+  "rundown_score": 0.069,
+  "score_date": "2026-12-04",
+  "slope_20": 0.015,
+  "slope_60": 0.0013,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "ATEX",
+  "total_score": 0.397,
+  "trend_ratio": 1.5934,
+  "vcp_detected": 0,
+  "vcp_score": 0.0
+ }
+}

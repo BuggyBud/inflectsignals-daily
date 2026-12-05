@@ -1,0 +1,963 @@
+{
+ "date": "2026-12-04",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 160,
+   "region_start": "2026-07-16",
+   "trigger_date": "2026-12-04",
+   "trigger_type": "drawdown"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.9628,
+    "downside_q50": -0.0297,
+    "ev_score": 0.1317,
+    "region_start": "2025-11-17",
+    "seq_len": 200,
+    "trigger_date": "2026-04-13",
+    "trigger_type": "runup",
+    "upside_q25": 0.09,
+    "upside_q50": 0.1582,
+    "upside_q75": 0.259
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 15,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 105008600.0,
+    "importance": 0.0003,
+    "importance_pct": 0.3448,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0118,
+    "importance": 0.0002,
+    "importance_pct": 0.2331,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.8176,
+    "importance": 0.0001,
+    "importance_pct": 0.1439,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "beta_252d",
+    "feature_value": 0.2945,
+    "importance": 0.0001,
+    "importance_pct": 0.1427,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "williams_14",
+    "feature_value": -89.3878,
+    "importance": 0.0001,
+    "importance_pct": 0.1356,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0127,
+  "adx_14": 41.2947,
+  "altman_z_score": -0.4014,
+  "amihud_illiquidity": 0.0001,
+  "avg_volume": 4436058.378,
+  "beta_252d": 0.2945,
+  "book_value_per_share": 21.8727,
+  "correlation_spy_60d": 0.4186,
+  "current_liabilities": 57880.289,
+  "current_ratio": 0.2852,
+  "daily_earnings_yield": 0.1069,
+  "daily_fcf_yield": 0.1098,
+  "daily_pb": 1.0802,
+  "daily_pe": 9.3562,
+  "daily_ps": 2.2087,
+  "days_since_52w_high": 99.0,
+  "debt_ebitda": 5.3985,
+  "debt_to_equity": 0.86,
+  "dividend_yield": 0.0054,
+  "dollar_volume_20d_avg": 80277064.1475,
+  "earnings_quality": 1.4924,
+  "ebitda_growth_yoy": null,
+  "enterprise_value": -380.4681,
+  "eps_basic": 0.67,
+  "eps_cagr_3y": null,
+  "eps_cagr_5y": null,
+  "eps_diluted": 0.67,
+  "eps_growth_accel": null,
+  "eps_growth_qoq": 0.0,
+  "eps_growth_yoy": null,
+  "eps_growth_yoy_q2": null,
+  "eps_growth_yoy_q3": null,
+  "eps_growth_yoy_q4": null,
+  "eps_growth_yoy_q5": null,
+  "eps_growth_yoy_q6": null,
+  "eps_growth_yoy_q7": null,
+  "eps_growth_yoy_q8": null,
+  "eps_history_8q": [
+   0.55,
+   0.59,
+   0.67,
+   0.67
+  ],
+  "eps_ttm": 2.4508,
+  "ev_to_ebitda": 0.2444,
+  "ev_to_fcf": -1.0194,
+  "ev_to_sales": -0.364,
+  "fcf_growth_yoy": null,
+  "fcf_margin": 0.357,
+  "fcf_per_share": 0.9841,
+  "gross_margin": 0.6643,
+  "gross_margin_change_yoy": null,
+  "gross_margin_history": [
+   0.6857,
+   0.673,
+   0.6693,
+   0.6643
+  ],
+  "inc_roic": -0.0006,
+  "interest_coverage": 1.0412,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 8960.4249,
+  "net_income": 253.994,
+  "net_margin": 0.2361,
+  "operating_income": 324.093,
+  "operating_margin": 0.3076,
+  "operating_margin_change_yoy": null,
+  "pb_ratio": 1.0483,
+  "pe_percentile_1y": 0.7976,
+  "pe_ratio": 9.3562,
+  "peg_trailing": 0.2215,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.8402,
+  "price_vs_sma200": 0.9318,
+  "ps_percentile_1y": 0.7976,
+  "ps_ratio": 2.3821,
+  "quarter_labels_8q": [
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": null,
+  "quarterly_eps_growth_yoy_8q": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "quarterly_revenue_growth_yoy": null,
+  "quarterly_revenue_growth_yoy_8q": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "revenue_cagr_3y": null,
+  "revenue_cagr_5y": null,
+  "revenue_growth_accel": null,
+  "revenue_growth_qoq": 0.0404,
+  "revenue_growth_yoy": null,
+  "revenue_growth_yoy_q2": null,
+  "revenue_growth_yoy_q3": null,
+  "revenue_growth_yoy_q4": null,
+  "revenue_growth_yoy_q5": null,
+  "revenue_growth_yoy_q6": null,
+  "revenue_growth_yoy_q7": null,
+  "revenue_growth_yoy_q8": null,
+  "revenue_history_8q": [
+   1007.06,
+   999.737,
+   1004.729,
+   1045.276
+  ],
+  "revenue_per_share": 2.7562,
+  "roa": 0.0129,
+  "roce": 0.0732,
+  "roe": 0.1135,
+  "roic": 0.0448,
+  "rsi_14": 23.5416,
+  "sector_momentum": 0.0287,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": -0.0808,
+  "stock_vs_spy_20d": -0.0769,
+  "total_assets": 74423.98,
+  "vol_regime": 0.874,
+  "volatility_20d": 0.0118,
+  "volatility_60d": 0.0135,
+  "w52_high": 27.36,
+  "w52_low": 20.8
+ },
+ "market_characters": [],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2431,
+    "actual_upside": 0.2431,
+    "days_in_region": 329,
+    "end_date": "2006-02-01",
+    "end_reason": "reversal",
+    "similarity": 0.9439,
+    "start_date": "2005-03-09",
+    "ticker": "HPC",
+    "trigger_date": "2005-08-17",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2882,
+    "actual_upside": 0.2882,
+    "days_in_region": 244,
+    "end_date": "2005-08-02",
+    "end_reason": "reversal",
+    "similarity": 0.9416,
+    "start_date": "2004-12-01",
+    "ticker": "CVBF",
+    "trigger_date": "2005-01-18",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1488,
+    "actual_upside": 0.1488,
+    "days_in_region": 222,
+    "end_date": "2005-07-11",
+    "end_reason": "reversal",
+    "similarity": 0.9416,
+    "start_date": "2004-12-01",
+    "ticker": "SBSI",
+    "trigger_date": "2004-12-27",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.206,
+    "actual_upside": 0.206,
+    "days_in_region": 285,
+    "end_date": "2006-05-09",
+    "end_reason": "reversal",
+    "similarity": 0.9408,
+    "start_date": "2005-07-28",
+    "ticker": "THFF",
+    "trigger_date": "2005-09-21",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3467,
+    "actual_upside": 0.3467,
+    "days_in_region": 260,
+    "end_date": "2006-02-02",
+    "end_reason": "reversal",
+    "similarity": 0.9401,
+    "start_date": "2005-05-18",
+    "ticker": "ALB",
+    "trigger_date": "2005-10-27",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.4042,
+    "actual_upside": 0.4042,
+    "days_in_region": 232,
+    "end_date": "2005-07-22",
+    "end_reason": "reversal",
+    "similarity": 0.9397,
+    "start_date": "2004-12-02",
+    "ticker": "TLK",
+    "trigger_date": "2005-02-25",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3982,
+    "actual_upside": 0.3982,
+    "days_in_region": 339,
+    "end_date": "2005-12-02",
+    "end_reason": "reversal",
+    "similarity": 0.9385,
+    "start_date": "2004-12-28",
+    "ticker": "CV",
+    "trigger_date": "2005-05-02",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.009,
+    "actual_return": 0.1064,
+    "actual_upside": 0.1064,
+    "days_in_region": 428,
+    "end_date": "2006-03-03",
+    "end_reason": "reversal",
+    "similarity": 0.9378,
+    "start_date": "2004-12-30",
+    "ticker": "IFF",
+    "trigger_date": "2005-04-28",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0333,
+    "actual_return": 0.1443,
+    "actual_upside": 0.1443,
+    "days_in_region": 325,
+    "end_date": "2006-06-02",
+    "end_reason": "reversal",
+    "similarity": 0.9376,
+    "start_date": "2005-07-12",
+    "ticker": "BANF",
+    "trigger_date": "2005-10-20",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0215,
+    "actual_return": 0.1162,
+    "actual_upside": 0.1162,
+    "days_in_region": 399,
+    "end_date": "2006-02-01",
+    "end_reason": "reversal",
+    "similarity": 0.9376,
+    "start_date": "2004-12-29",
+    "ticker": "SXT",
+    "trigger_date": "2005-02-24",
+    "trigger_type": "shallow_drawdown"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0257,
+   "avg_similarity": 0.935,
+   "avg_trough": 0.0257,
+   "avg_upside": 0.1965,
+   "best_return": 0.5126,
+   "downside_range": [
+    -0.1682,
+    0.0
+   ],
+   "median_return": 0.1824,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": 0.1183,
+   "return_p5": -0.0276,
+   "return_p75": 0.2804,
+   "return_p95": 0.3756,
+   "sim_weighted_win_rate": 0.88,
+   "top5_avg_trough": 0.0,
+   "top5_avg_upside": 0.2466,
+   "top_similarity": 0.944,
+   "upside_range": [
+    0.0,
+    0.5126
+   ],
+   "win_rate": 0.88,
+   "worst_return": -0.0697,
+   "years_span": 5
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Consumer Banking, Deposits & Cash Management",
+   "Small Business, Commercial & Specialty Finance"
+  ],
+  "groups": {
+   "Consumer Banking, Deposits & Cash Management": [
+    {
+     "market_cap_m": 1454.4981,
+     "price_vs_sma200": 0.9621,
+     "return_30d": -0.036,
+     "return_7d": -0.028,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 75,
+     "stock_vs_spy_20d": -0.0419,
+     "ticker": "BFC"
+    },
+    {
+     "market_cap_m": 1050.2265,
+     "price_vs_sma200": 1.0137,
+     "return_30d": -0.0417,
+     "return_7d": -0.0017,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 19,
+     "stock_vs_spy_20d": -0.0083,
+     "ticker": "BHRB"
+    },
+    {
+     "market_cap_m": 704.3182,
+     "price_vs_sma200": 1.045,
+     "return_30d": -0.043,
+     "return_7d": -0.0052,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 23,
+     "stock_vs_spy_20d": -0.0154,
+     "ticker": "BCAL"
+    },
+    {
+     "market_cap_m": 955.3799,
+     "price_vs_sma200": 1.0105,
+     "return_30d": -0.0592,
+     "return_7d": -0.0375,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 113,
+     "stock_vs_spy_20d": -0.0614,
+     "ticker": "BFST"
+    },
+    {
+     "market_cap_m": 3346.8692,
+     "price_vs_sma200": 0.8818,
+     "return_30d": -0.0814,
+     "return_7d": -0.039,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 228,
+     "stock_vs_spy_20d": -0.0897,
+     "ticker": "BKU"
+    },
+    {
+     "market_cap_m": 5242.4022,
+     "price_vs_sma200": 0.9121,
+     "return_30d": -0.098,
+     "return_7d": -0.0418,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 367,
+     "stock_vs_spy_20d": -0.0896,
+     "ticker": "AX"
+    },
+    {
+     "market_cap_m": 211.4362,
+     "price_vs_sma200": 1.0293,
+     "return_30d": -0.0988,
+     "return_7d": -0.0501,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 39,
+     "stock_vs_spy_20d": -0.0874,
+     "ticker": "AMTB"
+    },
+    {
+     "market_cap_m": 5643.7128,
+     "price_vs_sma200": 0.916,
+     "return_30d": -0.112,
+     "return_7d": -0.0494,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 62,
+     "stock_vs_spy_20d": -0.0841,
+     "ticker": "AUB"
+    },
+    {
+     "market_cap_m": 2711.8515,
+     "price_vs_sma200": 0.8456,
+     "return_30d": -0.115,
+     "return_7d": -0.0638,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 259,
+     "stock_vs_spy_20d": -0.1181,
+     "ticker": "BANC"
+    },
+    {
+     "market_cap_m": 2534.686,
+     "price_vs_sma200": 0.9484,
+     "return_30d": -0.126,
+     "return_7d": -0.0388,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 230,
+     "stock_vs_spy_20d": -0.0586,
+     "ticker": "BUSE"
+    }
+   ],
+   "Small Business, Commercial & Specialty Finance": [
+    {
+     "market_cap_m": 1454.4981,
+     "price_vs_sma200": 0.9621,
+     "return_30d": -0.036,
+     "return_7d": -0.028,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 75,
+     "stock_vs_spy_20d": -0.0419,
+     "ticker": "BFC"
+    },
+    {
+     "market_cap_m": 1050.2265,
+     "price_vs_sma200": 1.0137,
+     "return_30d": -0.0417,
+     "return_7d": -0.0017,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 19,
+     "stock_vs_spy_20d": -0.0083,
+     "ticker": "BHRB"
+    },
+    {
+     "market_cap_m": 704.3182,
+     "price_vs_sma200": 1.045,
+     "return_30d": -0.043,
+     "return_7d": -0.0052,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 23,
+     "stock_vs_spy_20d": -0.0154,
+     "ticker": "BCAL"
+    },
+    {
+     "market_cap_m": 955.3799,
+     "price_vs_sma200": 1.0105,
+     "return_30d": -0.0592,
+     "return_7d": -0.0375,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 113,
+     "stock_vs_spy_20d": -0.0614,
+     "ticker": "BFST"
+    },
+    {
+     "market_cap_m": 3346.8692,
+     "price_vs_sma200": 0.8818,
+     "return_30d": -0.0814,
+     "return_7d": -0.039,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 228,
+     "stock_vs_spy_20d": -0.0897,
+     "ticker": "BKU"
+    },
+    {
+     "market_cap_m": 5242.4022,
+     "price_vs_sma200": 0.9121,
+     "return_30d": -0.098,
+     "return_7d": -0.0418,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 367,
+     "stock_vs_spy_20d": -0.0896,
+     "ticker": "AX"
+    },
+    {
+     "market_cap_m": 211.4362,
+     "price_vs_sma200": 1.0293,
+     "return_30d": -0.0988,
+     "return_7d": -0.0501,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 39,
+     "stock_vs_spy_20d": -0.0874,
+     "ticker": "AMTB"
+    },
+    {
+     "market_cap_m": 5643.7128,
+     "price_vs_sma200": 0.916,
+     "return_30d": -0.112,
+     "return_7d": -0.0494,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 62,
+     "stock_vs_spy_20d": -0.0841,
+     "ticker": "AUB"
+    },
+    {
+     "market_cap_m": 2711.8515,
+     "price_vs_sma200": 0.8456,
+     "return_30d": -0.115,
+     "return_7d": -0.0638,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 259,
+     "stock_vs_spy_20d": -0.1181,
+     "ticker": "BANC"
+    },
+    {
+     "market_cap_m": 2534.686,
+     "price_vs_sma200": 0.9484,
+     "return_30d": -0.126,
+     "return_7d": -0.0388,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 230,
+     "stock_vs_spy_20d": -0.0586,
+     "ticker": "BUSE"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 1,
+  "confidence_score": 0.9562,
+  "conviction_label": "HIGH CONVICTION",
+  "data_quality_flags": [],
+  "ev_score": 0.15,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.1228,
+   "downside_q25": -0.0603,
+   "downside_q50": -0.0215,
+   "downside_q75": -0.0001,
+   "downside_q90": 0.0023,
+   "path_volatility": 0.0112,
+   "risk_reward": 7.8937,
+   "uncertainty": 0.3303,
+   "upside_q10": 0.0362,
+   "upside_q25": 0.0968,
+   "upside_q50": 0.1701,
+   "upside_q75": 0.2753,
+   "upside_q90": 0.3665
+  },
+  "rank": 129,
+  "rank_score": 0.2701,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0054,
+   "eps_growth_yoy": null,
+   "pe_ratio": 9.9718,
+   "revenue_growth_yoy": null,
+   "roe": 0.1135
+  },
+  "beta": 0.889,
+  "betaTTM": null,
+  "ceo": "James C. Ryan",
+  "companyName": "Old National Bancorp",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Old National Bancorp functions as the parent company for Old National Bank, furnishing a wide array of financial services to both individual and commercial clients throughout the United States. Its product portfolio encompasses various deposit accounts, including non-interest-bearing demand, interest-bearing checking, negotiable order of withdrawal (NOW) accounts, savings, money market, and time deposits. The institution also extends numerous lending solutions, such as home equity lines of credit (HELOCs), residential real estate mortgages, personal loans, commercial financing, commercial property loans, letters of credit, and lease financing. Furthermore, Old National Bancorp provides digital and mobile banking amenities, debit and ATM cards, telephone access, cash management, private banking, brokerage, trust administration, and investment advisory services. Specialized offerings include wealth management, investment solutions, foreign currency exchange, treasury management, merchant services, health savings accounts, and capital markets services, in addition to community development lending and equity investment programs. As of December 31, 2021, the company operated 162 banking centers, predominantly situated across Indiana, Kentucky, Michigan, Minnesota, and Wisconsin. Old National Bancorp, which was established in 1834, has its primary office located in Evansville, Indiana.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "4894",
+  "industry": "Banks - Regional",
+  "ipoDate": "1984-06-20",
+  "latest_earnings_date": "2026-10-28",
+  "marketCapTTM": null,
+  "mktCap": 8673455940,
+  "peRatioTTM": null,
+  "price": 22.93,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.1131,
+  "revenue_description": "Old National is a regional bank with commercial and consumer banking operations. Revenue is driven by net interest income on the commercial and consumer loan portfolio funded by core deposits, with fee income from treasury management and wealth products.",
+  "revenue_description_themes": [
+   "commercial and industrial loan demand",
+   "net interest margin expansion on repricing asset book",
+   "credit quality and reserve normalization"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Consumer Banking, Deposits & Cash Management",
+    "matched_tags": [
+     "community and regional banking",
+     "net interest income"
+    ],
+    "path": "Financials › Banking Lending & Payments › Consumer Banking, Deposits & Cash Management",
+    "sector": "Financials",
+    "segment": "Banking Lending & Payments"
+   },
+   {
+    "bucket": "Small Business, Commercial & Specialty Finance",
+    "matched_tags": [
+     "commercial lending"
+    ],
+    "path": "Financials › Banking Lending & Payments › Small Business, Commercial & Specialty Finance",
+    "sector": "Financials",
+    "segment": "Banking Lending & Payments"
+   }
+  ],
+  "revenue_themes": [
+   "community and regional banking",
+   "commercial lending",
+   "net interest income"
+  ],
+  "sector": "Financial Services",
+  "website": "https://www.oldnational.com"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "risk_avoid",
+  "lane_rank": 37,
+  "setup_label": "broken_trend",
+  "why_now": "Risk/avoid because price is below a non-rising 200-day trend."
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 64,
+   "label": "above_average",
+   "metric_count": 6
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Financials",
+    "sector_n": 298,
+    "sector_pct": 23,
+    "universe_n": 1981,
+    "universe_pct": 30,
+    "value": 0.86
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Financials",
+    "sector_n": 297,
+    "sector_pct": 45,
+    "universe_n": 1927,
+    "universe_pct": 71,
+    "value": 0.6643
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Financials",
+    "sector_n": 297,
+    "sector_pct": 76,
+    "universe_n": 1927,
+    "universe_pct": 89,
+    "value": 0.3076
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Financials",
+    "sector_n": 289,
+    "sector_pct": 82,
+    "universe_n": 1434,
+    "universe_pct": 88,
+    "value": 9.9718
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Financials",
+    "sector_n": 298,
+    "sector_pct": 42,
+    "universe_n": 1997,
+    "universe_pct": 54,
+    "value": 0.1135
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Financials",
+    "sector_n": 295,
+    "sector_pct": 47,
+    "universe_n": 1966,
+    "universe_pct": 51,
+    "value": 0.0154
+   }
+  }
+ },
+ "signal_rank": 129,
+ "structural_analogs": {
+  "gp_core_pct": 96.8,
+  "gp_core_ratio": 2.6423,
+  "matches": [
+   {
+    "actual_downside": -0.1448,
+    "actual_return": 0.0861,
+    "actual_upside": 0.0861,
+    "days_in_region": 122,
+    "end_date": "2016-06-01",
+    "end_reason": "reversal",
+    "seq_len": 122,
+    "similarity": 0.6337,
+    "start_date": "2015-06-23",
+    "ticker": "SXT",
+    "total_distance": 0.2281,
+    "trigger_date": "2015-09-03",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0088,
+    "actual_return": 0.211,
+    "actual_upside": 0.211,
+    "days_in_region": 134,
+    "end_date": "2013-04-30",
+    "end_reason": "reversal",
+    "seq_len": 134,
+    "similarity": 0.6287,
+    "start_date": "2012-07-30",
+    "ticker": "XEL",
+    "total_distance": 0.232,
+    "trigger_date": "2012-11-13",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0271,
+    "actual_return": 0.1702,
+    "actual_upside": 0.1702,
+    "days_in_region": 140,
+    "end_date": "2019-05-06",
+    "end_reason": "reversal",
+    "seq_len": 140,
+    "similarity": 0.6285,
+    "start_date": "2018-09-06",
+    "ticker": "SAFT",
+    "total_distance": 0.2322,
+    "trigger_date": "2018-10-03",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0434,
+    "actual_return": 0.143,
+    "actual_upside": 0.143,
+    "days_in_region": 145,
+    "end_date": "2019-02-15",
+    "end_reason": "reversal",
+    "seq_len": 145,
+    "similarity": 0.6282,
+    "start_date": "2018-08-21",
+    "ticker": "OPLN",
+    "total_distance": 0.2325,
+    "trigger_date": "2018-12-20",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": -0.0423,
+    "actual_return": 0.0907,
+    "actual_upside": 0.0907,
+    "days_in_region": 144,
+    "end_date": "2008-04-01",
+    "end_reason": "reversal",
+    "seq_len": 144,
+    "similarity": 0.6264,
+    "start_date": "2007-09-18",
+    "ticker": "K",
+    "total_distance": 0.2339,
+    "trigger_date": "2008-01-16",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.034,
+    "actual_return": 0.3303,
+    "actual_upside": 0.3303,
+    "days_in_region": 142,
+    "end_date": "2019-06-20",
+    "end_reason": "reversal",
+    "seq_len": 142,
+    "similarity": 0.6243,
+    "start_date": "2018-09-14",
+    "ticker": "RLI",
+    "total_distance": 0.2356,
+    "trigger_date": "2018-10-15",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.2471,
+    "actual_return": -0.127,
+    "actual_upside": 0.0,
+    "days_in_region": 141,
+    "end_date": "2000-01-21",
+    "end_reason": "reversal",
+    "seq_len": 141,
+    "similarity": 0.6238,
+    "start_date": "1999-07-07",
+    "ticker": "PPL",
+    "total_distance": 0.2359,
+    "trigger_date": "1999-08-16",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2344,
+    "actual_upside": 0.2344,
+    "days_in_region": 138,
+    "end_date": "2019-03-21",
+    "end_reason": "reversal",
+    "seq_len": 138,
+    "similarity": 0.6235,
+    "start_date": "2018-09-04",
+    "ticker": "INFO",
+    "total_distance": 0.2362,
+    "trigger_date": "2018-12-24",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0676,
+    "actual_return": 0.2265,
+    "actual_upside": 0.2265,
+    "days_in_region": 140,
+    "end_date": "1997-06-27",
+    "end_reason": "reversal",
+    "seq_len": 140,
+    "similarity": 0.6223,
+    "start_date": "1996-11-18",
+    "ticker": "LMT",
+    "total_distance": 0.2372,
+    "trigger_date": "1997-03-13",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1,
+    "actual_return": 0.0958,
+    "actual_upside": 0.0958,
+    "days_in_region": 146,
+    "end_date": "2015-11-20",
+    "end_reason": "reversal",
+    "seq_len": 146,
+    "similarity": 0.6223,
+    "start_date": "2015-03-20",
+    "ticker": "TEL",
+    "total_distance": 0.2372,
+    "trigger_date": "2015-07-09",
+    "trigger_type": "drawdown"
+   }
+  ],
+  "panel": {
+   "edge": 0.1429,
+   "hit_hi": 0.958,
+   "hit_lo": 0.859,
+   "hit_rate": 0.922,
+   "median_final": 0.1557,
+   "median_pain": 0.0325,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": 0.0903,
+   "p_pain_gt5": 0.353,
+   "return_to_pain": 2.964
+  },
+  "stats": {
+   "avg_similarity": 0.599,
+   "avg_trough": 0.0738,
+   "avg_upside": 0.152,
+   "median_pain": 0.0411,
+   "median_return": 0.129,
+   "n_matches": 200,
+   "p25_return": 0.0495,
+   "p_pain_gt5": 0.455,
+   "return_to_pain": 2.111,
+   "top5_avg_trough": 0.0533,
+   "top5_avg_upside": 0.1402,
+   "top_similarity": 0.634,
+   "win_rate": 0.845
+  },
+  "total_matches": 200
+ },
+ "ticker": "ONB",
+ "trending": {
+  "acceleration": -0.0036,
+  "avg_vol_20d": 3097982.055,
+  "base_high_120": 27.29,
+  "breakout_confirmed": 0,
+  "close": 26.04,
+  "momentum_score": 0.5079,
+  "momentum_start": "2026-04-07",
+  "range_20": 0.0864,
+  "range_50": 0.0872,
+  "rank": 1840,
+  "rank_down": null,
+  "rank_up": 680,
+  "ret_120": 0.2106,
+  "ret_20": -0.0196,
+  "ret_60": 0.0685,
+  "rundown_score": 0.5653,
+  "score_date": "2026-09-04",
+  "slope_20": -0.003,
+  "slope_60": 0.0005,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "ONB",
+  "total_score": 0.2085,
+  "trend_ratio": 1.0668,
+  "vcp_detected": 0,
+  "vcp_score": 0.0088
+ }
+}

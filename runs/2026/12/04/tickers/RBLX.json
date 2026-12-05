@@ -1,0 +1,1103 @@
+{
+ "date": "2026-12-04",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 144,
+   "region_start": "2026-08-07",
+   "trigger_date": "2026-09-03",
+   "trigger_type": "compression"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.148,
+    "downside_q50": -0.1309,
+    "ev_score": 0.0461,
+    "region_start": "2026-07-01",
+    "seq_len": 170,
+    "trigger_date": "2026-11-23",
+    "trigger_type": "shallow_drawdown",
+    "upside_q25": 0.0595,
+    "upside_q50": 0.159,
+    "upside_q75": 0.3096
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 13,
+  "risk_flags": [
+   "high_volatility"
+  ],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 558555200.0,
+    "importance": 0.0007,
+    "importance_pct": 0.2618,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "price_vs_sma200",
+    "feature_value": 1.1947,
+    "importance": 0.0005,
+    "importance_pct": 0.188,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "volatility_20d",
+    "feature_value": 0.0428,
+    "importance": 0.0003,
+    "importance_pct": 0.136,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "ma_200_slope",
+    "feature_value": -0.0312,
+    "importance": 0.0003,
+    "importance_pct": 0.1329,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.2511,
+    "importance": 0.0003,
+    "importance_pct": 0.1325,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "return_1d",
+    "feature_value": 0.0462,
+    "importance": 0.0002,
+    "importance_pct": 0.0871,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "price_vs_high_52w",
+    "feature_value": 0.6034,
+    "importance": 0.0002,
+    "importance_pct": 0.0617,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": -0.0793,
+  "adx_14": 38.8474,
+  "altman_z_score": 2.2496,
+  "amihud_illiquidity": 0.0001,
+  "avg_volume": 10630760.6804,
+  "beta_252d": 0.7537,
+  "book_value_per_share": -0.0014,
+  "correlation_spy_60d": 0.5078,
+  "current_liabilities": 5945.0,
+  "current_ratio": 0.7968,
+  "daily_earnings_yield": -0.0248,
+  "daily_fcf_yield": -0.0102,
+  "daily_pb": -50.0,
+  "daily_pe": -40.248,
+  "daily_ps": 6.6329,
+  "days_since_52w_high": 298.0,
+  "debt_ebitda": -0.6708,
+  "debt_to_equity": -739.0,
+  "dividend_yield": 0.0,
+  "dollar_volume_20d_avg": 470523981.0413,
+  "earnings_quality": -1.7401,
+  "ebitda_growth_yoy": -0.2191,
+  "enterprise_value": 36664.0377,
+  "eps_basic": -0.32,
+  "eps_cagr_3y": -1.9102,
+  "eps_cagr_5y": null,
+  "eps_diluted": -0.32,
+  "eps_growth_accel": 0.035,
+  "eps_growth_qoq": -0.2308,
+  "eps_growth_yoy": 0.035,
+  "eps_growth_yoy_q2": 0.0,
+  "eps_growth_yoy_q3": -0.1791,
+  "eps_growth_yoy_q4": -0.069,
+  "eps_growth_yoy_q5": 0.128,
+  "eps_growth_yoy_q6": 0.1686,
+  "eps_growth_yoy_q7": 0.2796,
+  "eps_growth_yoy_q8": 0.2246,
+  "eps_history_8q": [
+   -0.33,
+   -0.32,
+   -0.41,
+   -0.37,
+   -0.45,
+   -0.35,
+   -0.26,
+   -0.32
+  ],
+  "eps_ttm": -1.4843,
+  "ev_to_ebitda": -33.2811,
+  "ev_to_fcf": 108.4735,
+  "ev_to_sales": 23.3232,
+  "fcf_growth_yoy": -0.8805,
+  "fcf_margin": 0.215,
+  "fcf_per_share": 0.4721,
+  "gross_margin": 0.7933,
+  "gross_margin_change_yoy": 0.5262,
+  "gross_margin_history": [
+   0.3196,
+   0.3021,
+   0.4357,
+   0.5547,
+   0.6673,
+   0.7933
+  ],
+  "inc_roic": 0.352,
+  "interest_coverage": -57.8263,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 39121.0377,
+  "net_income": -227.0,
+  "net_margin": -0.1648,
+  "operating_income": -283.0,
+  "operating_margin": -0.1975,
+  "operating_margin_change_yoy": 0.0381,
+  "pb_ratio": -100,
+  "pe_percentile_1y": 0.7817,
+  "pe_ratio": -38.0145,
+  "peg_trailing": -10.0,
+  "piotroski_f_score": 3.0,
+  "price_vs_high_52w": 0.6034,
+  "price_vs_sma200": 1.1947,
+  "ps_percentile_1y": 0.4563,
+  "ps_ratio": 5.8246,
+  "quarter_labels_8q": [
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": 0.1351,
+  "quarterly_eps_growth_yoy_8q": [
+   0.3654,
+   0.2558,
+   -0.2812,
+   0.0,
+   -0.3636,
+   -0.0937,
+   0.3659,
+   0.1351
+  ],
+  "quarterly_revenue_growth_yoy": 0.1562,
+  "quarterly_revenue_growth_yoy_8q": [
+   0.3177,
+   0.2919,
+   0.2094,
+   0.4796,
+   0.4319,
+   0.393,
+   0.3593,
+   0.1562
+  ],
+  "revenue_cagr_3y": 0.3092,
+  "revenue_cagr_5y": null,
+  "revenue_growth_accel": -0.092,
+  "revenue_growth_qoq": 0.0701,
+  "revenue_growth_yoy": 0.3213,
+  "revenue_growth_yoy_q2": 0.4133,
+  "revenue_growth_yoy_q3": 0.381,
+  "revenue_growth_yoy_q4": 0.3577,
+  "revenue_growth_yoy_q5": 0.327,
+  "revenue_growth_yoy_q6": 0.2739,
+  "revenue_growth_yoy_q7": 0.3024,
+  "revenue_growth_yoy_q8": 0.2868,
+  "revenue_history_8q": [
+   988.183,
+   1035.207,
+   1080.677,
+   1359.646,
+   1415.021,
+   1442.0,
+   1469.0,
+   1572.0
+  ],
+  "revenue_per_share": 2.1957,
+  "roa": -0.0982,
+  "roce": -0.2798,
+  "roe": -12.8742,
+  "roic": -0.2371,
+  "rsi_14": 73.6482,
+  "sector_momentum": 0.0287,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.2575,
+  "stock_vs_spy_20d": 0.2614,
+  "total_assets": 10045.0,
+  "vol_regime": 0.8832,
+  "volatility_20d": 0.0428,
+  "volatility_60d": 0.0484,
+  "w52_high": 99.98,
+  "w52_low": 33.88
+ },
+ "market_characters": [
+  {
+   "id": "g8",
+   "name": "Boom-Bust"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3883,
+    "actual_upside": 0.3883,
+    "days_in_region": 248,
+    "end_date": "2017-01-05",
+    "end_reason": "reversal",
+    "similarity": 0.9565,
+    "start_date": "2016-05-02",
+    "ticker": "ALJ",
+    "trigger_date": "2016-10-20",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.2523,
+    "actual_return": -0.0516,
+    "actual_upside": 0.0,
+    "days_in_region": 46,
+    "end_date": "2022-08-01",
+    "end_reason": "new_pattern",
+    "similarity": 0.9563,
+    "start_date": "2022-06-16",
+    "ticker": "XPRO",
+    "trigger_date": "2022-06-28",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3624,
+    "actual_return": -0.0678,
+    "actual_upside": 0.0927,
+    "days_in_region": 98,
+    "end_date": "2008-03-28",
+    "end_reason": "reversal",
+    "similarity": 0.9563,
+    "start_date": "2007-12-21",
+    "ticker": "USBE",
+    "trigger_date": "2008-01-09",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1175,
+    "actual_return": -0.1175,
+    "actual_upside": 0.1465,
+    "days_in_region": 71,
+    "end_date": "2018-12-21",
+    "end_reason": "reversal",
+    "similarity": 0.9556,
+    "start_date": "2018-10-11",
+    "ticker": "EXTR",
+    "trigger_date": "2018-11-01",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0017,
+    "actual_return": 0.1671,
+    "actual_upside": 0.1671,
+    "days_in_region": 192,
+    "end_date": "2006-02-17",
+    "end_reason": "reversal",
+    "similarity": 0.9549,
+    "start_date": "2005-08-09",
+    "ticker": "SBL",
+    "trigger_date": "2005-09-06",
+    "trigger_type": "compression"
+   },
+   {
+    "actual_downside": -0.0901,
+    "actual_return": -0.0901,
+    "actual_upside": 0.211,
+    "days_in_region": 91,
+    "end_date": "2012-12-24",
+    "end_reason": "reversal",
+    "similarity": 0.9545,
+    "start_date": "2012-09-24",
+    "ticker": "BB",
+    "trigger_date": "2012-10-01",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2621,
+    "actual_upside": 0.2621,
+    "days_in_region": 111,
+    "end_date": "2017-01-05",
+    "end_reason": "reversal",
+    "similarity": 0.953,
+    "start_date": "2016-09-16",
+    "ticker": "DK",
+    "trigger_date": "2016-11-03",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0998,
+    "actual_return": 0.0755,
+    "actual_upside": 0.2805,
+    "days_in_region": 302,
+    "end_date": "2017-03-08",
+    "end_reason": "reversal",
+    "similarity": 0.9528,
+    "start_date": "2016-05-10",
+    "ticker": "GLP",
+    "trigger_date": "2016-05-27",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.3811,
+    "actual_return": -0.3811,
+    "actual_upside": 0.0,
+    "days_in_region": 56,
+    "end_date": "2018-12-24",
+    "end_reason": "reversal",
+    "similarity": 0.9525,
+    "start_date": "2018-10-29",
+    "ticker": "UCTT",
+    "trigger_date": "2018-11-02",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0778,
+    "actual_return": -0.0778,
+    "actual_upside": 0.089,
+    "days_in_region": 105,
+    "end_date": "2008-03-10",
+    "end_reason": "reversal",
+    "similarity": 0.9523,
+    "start_date": "2007-11-26",
+    "ticker": "IMKTA",
+    "trigger_date": "2008-02-05",
+    "trigger_type": "shallow_runup"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.1857,
+   "avg_similarity": 0.95,
+   "avg_trough": 0.1857,
+   "avg_upside": 0.195,
+   "best_return": 0.769,
+   "downside_range": [
+    -0.7313,
+    0.0
+   ],
+   "median_return": -0.0905,
+   "n_matches": 50,
+   "outcome_agreement": false,
+   "return_p25": -0.225,
+   "return_p5": -0.4895,
+   "return_p75": 0.073,
+   "return_p95": 0.4368,
+   "sim_weighted_win_rate": 0.38,
+   "top5_avg_trough": 0.1468,
+   "top5_avg_upside": 0.1589,
+   "top_similarity": 0.957,
+   "upside_range": [
+    0.0,
+    1.4592
+   ],
+   "win_rate": 0.38,
+   "worst_return": -0.6896,
+   "years_span": 15
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Digital Advertising & Performance Marketing",
+   "Vertical Technology Platforms & Marketplaces",
+   "Video Games, Interactive Content & Virtual Goods"
+  ],
+  "groups": {
+   "Digital Advertising & Performance Marketing": [
+    {
+     "market_cap_m": 83589.4848,
+     "price_vs_sma200": 0.9598,
+     "return_30d": 0.4662,
+     "return_7d": 0.0167,
+     "revenue_driver": "mobile advertising technology",
+     "signal_rank": 1279,
+     "stock_vs_spy_20d": 0.0959,
+     "ticker": "APP"
+    },
+    {
+     "market_cap_m": 811.0643,
+     "price_vs_sma200": 1.2136,
+     "return_30d": 0.1934,
+     "return_7d": 0.056,
+     "revenue_driver": "dealer advertising subscriptions",
+     "signal_rank": 1155,
+     "stock_vs_spy_20d": -0.0321,
+     "ticker": "CARS"
+    },
+    {
+     "market_cap_m": 34353.6933,
+     "price_vs_sma200": 1.1947,
+     "return_30d": 0.1071,
+     "return_7d": 0.1168,
+     "revenue_driver": "virtual economy",
+     "signal_rank": 1933,
+     "stock_vs_spy_20d": 0.2614,
+     "ticker": "RBLX"
+    },
+    {
+     "market_cap_m": 14232.2689,
+     "price_vs_sma200": 1.2267,
+     "return_30d": 0.088,
+     "return_7d": -0.0195,
+     "revenue_driver": "grocery delivery marketplace",
+     "signal_rank": 411,
+     "stock_vs_spy_20d": -0.0193,
+     "ticker": "CART"
+    },
+    {
+     "market_cap_m": 2606167.7586,
+     "price_vs_sma200": 1.0285,
+     "return_30d": 0.0165,
+     "return_7d": 0.0088,
+     "revenue_driver": "cloud infrastructure",
+     "signal_rank": 1490,
+     "stock_vs_spy_20d": -0.0142,
+     "ticker": "AMZN"
+    },
+    {
+     "market_cap_m": 2936.7175,
+     "price_vs_sma200": 0.9836,
+     "return_30d": -0.0027,
+     "return_7d": 0.0165,
+     "revenue_driver": "dealer listing subscriptions",
+     "signal_rank": 44,
+     "stock_vs_spy_20d": -0.0894,
+     "ticker": "CARG"
+    },
+    {
+     "market_cap_m": 72733.965,
+     "price_vs_sma200": 0.9509,
+     "return_30d": -0.0783,
+     "return_7d": 0.0703,
+     "revenue_driver": "delivery marketplace fees",
+     "signal_rank": 1500,
+     "stock_vs_spy_20d": -0.0397,
+     "ticker": "DASH"
+    },
+    {
+     "market_cap_m": 182.4759,
+     "price_vs_sma200": 0.7222,
+     "return_30d": -0.1042,
+     "return_7d": 0.0118,
+     "revenue_driver": "consumer streaming subscriptions",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.121,
+     "ticker": "CURI"
+    },
+    {
+     "market_cap_m": 1267.2837,
+     "price_vs_sma200": 0.7407,
+     "return_30d": -0.2795,
+     "return_7d": 0.1848,
+     "revenue_driver": "mobile advertising platform",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.3232,
+     "ticker": "APPS"
+    },
+    {
+     "market_cap_m": 508.4336,
+     "price_vs_sma200": 0.6092,
+     "return_30d": -0.6435,
+     "return_7d": -0.2706,
+     "revenue_driver": "social media community platform",
+     "signal_rank": 1900,
+     "stock_vs_spy_20d": -0.4896,
+     "ticker": "ASST"
+    }
+   ],
+   "Vertical Technology Platforms & Marketplaces": [
+    {
+     "market_cap_m": 811.0643,
+     "price_vs_sma200": 1.2136,
+     "return_30d": 0.1934,
+     "return_7d": 0.056,
+     "revenue_driver": "dealer advertising subscriptions",
+     "signal_rank": 1155,
+     "stock_vs_spy_20d": -0.0321,
+     "ticker": "CARS"
+    },
+    {
+     "market_cap_m": 25416.5094,
+     "price_vs_sma200": 0.961,
+     "return_30d": 0.1573,
+     "return_7d": 0.0112,
+     "revenue_driver": "South Korea ecommerce marketplace",
+     "signal_rank": 1493,
+     "stock_vs_spy_20d": -0.0063,
+     "ticker": "CPNG"
+    },
+    {
+     "market_cap_m": 5637.0737,
+     "price_vs_sma200": 1.1422,
+     "return_30d": 0.1083,
+     "return_7d": 0.1218,
+     "revenue_driver": "residential real estate brokerage",
+     "signal_rank": 1549,
+     "stock_vs_spy_20d": 0.2062,
+     "ticker": "COMP"
+    },
+    {
+     "market_cap_m": 34353.6933,
+     "price_vs_sma200": 1.1947,
+     "return_30d": 0.1071,
+     "return_7d": 0.1168,
+     "revenue_driver": "virtual economy",
+     "signal_rank": 1933,
+     "stock_vs_spy_20d": 0.2614,
+     "ticker": "RBLX"
+    },
+    {
+     "market_cap_m": 14232.2689,
+     "price_vs_sma200": 1.2267,
+     "return_30d": 0.088,
+     "return_7d": -0.0195,
+     "revenue_driver": "grocery delivery marketplace",
+     "signal_rank": 411,
+     "stock_vs_spy_20d": -0.0193,
+     "ticker": "CART"
+    },
+    {
+     "market_cap_m": 2606167.7586,
+     "price_vs_sma200": 1.0285,
+     "return_30d": 0.0165,
+     "return_7d": 0.0088,
+     "revenue_driver": "cloud infrastructure",
+     "signal_rank": 1490,
+     "stock_vs_spy_20d": -0.0142,
+     "ticker": "AMZN"
+    },
+    {
+     "market_cap_m": 5014.4551,
+     "price_vs_sma200": 1.1767,
+     "return_30d": 0.0075,
+     "return_7d": 0.0326,
+     "revenue_driver": "property management SaaS",
+     "signal_rank": 669,
+     "stock_vs_spy_20d": -0.0535,
+     "ticker": "APPF"
+    },
+    {
+     "market_cap_m": 2936.7175,
+     "price_vs_sma200": 0.9836,
+     "return_30d": -0.0027,
+     "return_7d": 0.0165,
+     "revenue_driver": "dealer listing subscriptions",
+     "signal_rank": 44,
+     "stock_vs_spy_20d": -0.0894,
+     "ticker": "CARG"
+    },
+    {
+     "market_cap_m": 4904271.5607,
+     "price_vs_sma200": 1.1265,
+     "return_30d": -0.0067,
+     "return_7d": -0.0232,
+     "revenue_driver": "iphone sales",
+     "signal_rank": 1248,
+     "stock_vs_spy_20d": 0.0126,
+     "ticker": "AAPL"
+    },
+    {
+     "market_cap_m": 243.3716,
+     "price_vs_sma200": 0.8402,
+     "return_30d": -0.2392,
+     "return_7d": 0.0492,
+     "revenue_driver": "home services marketplace",
+     "signal_rank": 1768,
+     "stock_vs_spy_20d": -0.2928,
+     "ticker": "ANGI"
+    }
+   ],
+   "Video Games, Interactive Content & Virtual Goods": [
+    {
+     "market_cap_m": 7062.4326,
+     "price_vs_sma200": 1.0484,
+     "return_30d": 0.255,
+     "return_7d": 0.09,
+     "revenue_driver": "live entertainment venues",
+     "signal_rank": 1598,
+     "stock_vs_spy_20d": 0.2547,
+     "ticker": "SPHR"
+    },
+    {
+     "market_cap_m": 10145.8267,
+     "price_vs_sma200": 1.0689,
+     "return_30d": 0.2018,
+     "return_7d": 0.0277,
+     "revenue_driver": "regional casino gaming",
+     "signal_rank": 843,
+     "stock_vs_spy_20d": 0.0792,
+     "ticker": "PENN"
+    },
+    {
+     "market_cap_m": 38323.1646,
+     "price_vs_sma200": 1.0572,
+     "return_30d": 0.1182,
+     "return_7d": 0.0543,
+     "revenue_driver": "AAA video game publisher",
+     "signal_rank": 1445,
+     "stock_vs_spy_20d": 0.0969,
+     "ticker": "TTWO"
+    },
+    {
+     "market_cap_m": 34353.6933,
+     "price_vs_sma200": 1.1947,
+     "return_30d": 0.1071,
+     "return_7d": 0.1168,
+     "revenue_driver": "virtual economy",
+     "signal_rank": 1933,
+     "stock_vs_spy_20d": 0.2614,
+     "ticker": "RBLX"
+    },
+    {
+     "market_cap_m": 52499.7505,
+     "price_vs_sma200": 1.0328,
+     "return_30d": 0.0217,
+     "return_7d": 0.0005,
+     "revenue_driver": "video game publishing",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0154,
+     "ticker": "EA"
+    },
+    {
+     "market_cap_m": 1298.5064,
+     "price_vs_sma200": 0.8567,
+     "return_30d": -0.06,
+     "return_7d": 0.0798,
+     "revenue_driver": "digital comics platform",
+     "signal_rank": 540,
+     "stock_vs_spy_20d": -0.0483,
+     "ticker": "WBTN"
+    },
+    {
+     "market_cap_m": 868.6894,
+     "price_vs_sma200": 0.655,
+     "return_30d": -0.0631,
+     "return_7d": -0.1822,
+     "revenue_driver": "social casino games",
+     "signal_rank": 889,
+     "stock_vs_spy_20d": -0.1568,
+     "ticker": "PLTK"
+    },
+    {
+     "market_cap_m": 1333.5614,
+     "price_vs_sma200": 0.5571,
+     "return_30d": -0.2121,
+     "return_7d": 0.1458,
+     "revenue_driver": "online casino gambling",
+     "signal_rank": 1176,
+     "stock_vs_spy_20d": 0.0909,
+     "ticker": "RSI"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.1296,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.0566,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "MEDIUM",
+  "quantiles": {
+   "downside_q10": -0.3445,
+   "downside_q25": -0.2202,
+   "downside_q50": -0.1296,
+   "downside_q75": -0.0497,
+   "downside_q90": -0.0133,
+   "path_volatility": 0.0382,
+   "risk_reward": 1.3008,
+   "uncertainty": 0.5078,
+   "upside_q10": 0.0152,
+   "upside_q25": 0.0642,
+   "upside_q50": 0.1686,
+   "upside_q75": 0.3203,
+   "upside_q90": 0.523
+  },
+  "rank": 1933,
+  "rank_score": 0.0062,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0,
+   "eps_growth_yoy": 0.035,
+   "pe_ratio": -38.0145,
+   "revenue_growth_yoy": 0.3213,
+   "roe": -12.8742
+  },
+  "beta": 1.404,
+  "betaTTM": null,
+  "ceo": "David Baszucki",
+  "companyName": "Roblox Corporation",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Roblox Corporation oversees the development and operation of a leading digital entertainment ecosystem. Its offerings include Roblox Studio, a complimentary suite of tools empowering developers and artists to construct, launch, and manage interactive 3D environments and various other forms of content. Through the Roblox Client application, users can navigate and immerse themselves in these digital 3D realms. The platform also features Roblox Education, specifically designed for educational pursuits. Furthermore, Roblox Cloud furnishes the fundamental services and infrastructure necessary to support its unique human co-experience platform. With a vast customer base, the company caters to users across the United States, the United Kingdom, Canada, numerous European nations, China, the Asia-Pacific region, and other global markets. Incorporated in 2004, its primary corporate operations are based in San Mateo, California.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NYSE",
+  "fullTimeEmployees": "3065",
+  "industry": "Electronic Gaming & Multimedia",
+  "ipoDate": "2021-03-10",
+  "latest_earnings_date": "2026-10-29",
+  "marketCapTTM": null,
+  "mktCap": 40105254200,
+  "peRatioTTM": null,
+  "price": 59.74,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": -3.9776,
+  "revenue_description": "Roblox operates an online gaming and social platform. Revenue is driven by Robux virtual currency purchases for digital items and experiences, with advertising and expanded creator economy tools as emerging revenue vectors.",
+  "revenue_description_themes": [
+   "daily active user growth and Robux purchase frequency",
+   "advertising platform adoption by brands",
+   "creator economy expansion and revenue sharing"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Video Games, Interactive Content & Virtual Goods",
+    "matched_tags": [
+     "virtual economy"
+    ],
+    "path": "Media, Advertising & Information › Entertainment & Ip › Video Games, Interactive Content & Virtual Goods",
+    "sector": "Media, Advertising & Information",
+    "segment": "Entertainment & Ip"
+   },
+   {
+    "bucket": "Vertical Technology Platforms & Marketplaces",
+    "matched_tags": [
+     "developer revenue sharing"
+    ],
+    "path": "Technology › Tech Enabled Services & Infrastructure › Vertical Technology Platforms & Marketplaces",
+    "sector": "Technology",
+    "segment": "Tech Enabled Services & Infrastructure"
+   },
+   {
+    "bucket": "Digital Advertising & Performance Marketing",
+    "matched_tags": [
+     "advertising platform"
+    ],
+    "path": "Media, Advertising & Information › Advertising & Media › Digital Advertising & Performance Marketing",
+    "sector": "Media, Advertising & Information",
+    "segment": "Advertising & Media"
+   }
+  ],
+  "revenue_themes": [
+   "virtual economy",
+   "developer revenue sharing",
+   "advertising platform"
+  ],
+  "sector": "Technology",
+  "website": "https://about.roblox.com"
+ },
+ "report": null,
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 47,
+   "label": "mixed",
+   "metric_count": 7
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1981,
+    "universe_pct": 100,
+    "value": -739.0
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1807,
+    "universe_pct": 37,
+    "value": 0.035
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1927,
+    "universe_pct": 87,
+    "value": 0.7933
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1927,
+    "universe_pct": 10,
+    "value": -0.1975
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1758,
+    "universe_pct": 86,
+    "value": 0.3213
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1997,
+    "universe_pct": 0,
+    "value": -12.8742
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": null,
+    "sector_n": 0,
+    "sector_pct": null,
+    "universe_n": 1966,
+    "universe_pct": 10,
+    "value": -0.0554
+   }
+  }
+ },
+ "signal_rank": 1933,
+ "structural_analogs": {
+  "gp_core_pct": 15.4,
+  "gp_core_ratio": 0.8926,
+  "matches": [
+   {
+    "actual_downside": -0.0685,
+    "actual_return": -0.0685,
+    "actual_upside": 0.0944,
+    "days_in_region": 133,
+    "end_date": "2016-06-27",
+    "end_reason": "reversal",
+    "seq_len": 133,
+    "similarity": 0.5013,
+    "start_date": "2016-02-12",
+    "ticker": "SPNC",
+    "total_distance": 0.3452,
+    "trigger_date": "2016-05-26",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.121,
+    "actual_return": -0.121,
+    "actual_upside": 0.0121,
+    "days_in_region": 138,
+    "end_date": "2017-11-09",
+    "end_reason": "reversal",
+    "seq_len": 138,
+    "similarity": 0.5007,
+    "start_date": "2017-06-21",
+    "ticker": "FIT",
+    "total_distance": 0.3459,
+    "trigger_date": "2017-07-17",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0348,
+    "actual_return": 0.0581,
+    "actual_upside": 0.3124,
+    "days_in_region": 131,
+    "end_date": "2013-08-19",
+    "end_reason": "reversal",
+    "seq_len": 131,
+    "similarity": 0.4934,
+    "start_date": "2013-04-01",
+    "ticker": "ACTV",
+    "total_distance": 0.3533,
+    "trigger_date": "2013-04-15",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3109,
+    "actual_upside": 0.3109,
+    "days_in_region": 177,
+    "end_date": "2018-01-12",
+    "end_reason": "reversal",
+    "seq_len": 177,
+    "similarity": 0.4922,
+    "start_date": "2017-07-03",
+    "ticker": "QEP",
+    "total_distance": 0.3545,
+    "trigger_date": "2017-12-15",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.7083,
+    "actual_return": -0.572,
+    "actual_upside": 0.178,
+    "days_in_region": 140,
+    "end_date": "2000-03-27",
+    "end_reason": "reversal",
+    "seq_len": 140,
+    "similarity": 0.4888,
+    "start_date": "1999-03-01",
+    "ticker": "SOL",
+    "total_distance": 0.3579,
+    "trigger_date": "1999-03-26",
+    "trigger_type": "compression"
+   },
+   {
+    "actual_downside": -0.0488,
+    "actual_return": -0.0128,
+    "actual_upside": 0.1022,
+    "days_in_region": 146,
+    "end_date": "2010-08-11",
+    "end_reason": "reversal",
+    "seq_len": 146,
+    "similarity": 0.4888,
+    "start_date": "2010-01-28",
+    "ticker": "TMUS",
+    "total_distance": 0.3579,
+    "trigger_date": "2010-03-05",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2405,
+    "actual_return": -0.2405,
+    "actual_upside": 0.1358,
+    "days_in_region": 130,
+    "end_date": "2015-07-28",
+    "end_reason": "reversal",
+    "seq_len": 130,
+    "similarity": 0.4882,
+    "start_date": "2015-02-24",
+    "ticker": "AMCC",
+    "total_distance": 0.3585,
+    "trigger_date": "2015-03-02",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2724,
+    "actual_upside": 0.2788,
+    "days_in_region": 136,
+    "end_date": "1999-08-10",
+    "end_reason": "data_end",
+    "seq_len": 136,
+    "similarity": 0.4878,
+    "start_date": "1999-03-03",
+    "ticker": "GNCI",
+    "total_distance": 0.3589,
+    "trigger_date": "1999-06-07",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3269,
+    "actual_return": -0.3269,
+    "actual_upside": 0.0755,
+    "days_in_region": 149,
+    "end_date": "2015-10-14",
+    "end_reason": "reversal",
+    "seq_len": 149,
+    "similarity": 0.4875,
+    "start_date": "2014-11-10",
+    "ticker": "FNGN",
+    "total_distance": 0.3592,
+    "trigger_date": "2014-12-19",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2432,
+    "actual_return": -0.0886,
+    "actual_upside": 0.0,
+    "days_in_region": 169,
+    "end_date": "2019-11-08",
+    "end_reason": "reversal",
+    "seq_len": 169,
+    "similarity": 0.4861,
+    "start_date": "2019-04-18",
+    "ticker": "CPS",
+    "total_distance": 0.3607,
+    "trigger_date": "2019-09-23",
+    "trigger_type": "severe_drawdown"
+   }
+  ],
+  "panel": {
+   "edge": -0.1405,
+   "hit_hi": 0.402,
+   "hit_lo": 0.237,
+   "hit_rate": 0.314,
+   "median_final": -0.0898,
+   "median_pain": 0.1227,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.1857,
+   "p_pain_gt5": 0.725,
+   "return_to_pain": -0.629
+  },
+  "stats": {
+   "avg_similarity": 0.452,
+   "avg_trough": 0.1736,
+   "avg_upside": 0.2194,
+   "median_pain": 0.1238,
+   "median_return": -0.052,
+   "n_matches": 200,
+   "p25_return": -0.1933,
+   "p_pain_gt5": 0.715,
+   "return_to_pain": -0.362,
+   "top5_avg_trough": 0.1865,
+   "top5_avg_upside": 0.1816,
+   "top_similarity": 0.501,
+   "win_rate": 0.435
+  },
+  "total_matches": 200
+ },
+ "ticker": "RBLX",
+ "trending": {
+  "acceleration": 0.0068,
+  "avg_vol_20d": 9165870.4174,
+  "base_high_120": 58.03,
+  "breakout_confirmed": 0,
+  "close": 59.74,
+  "momentum_score": 0.9589,
+  "momentum_start": "2026-11-25",
+  "range_20": 0.2759,
+  "range_50": 0.3207,
+  "rank": 739,
+  "rank_down": null,
+  "rank_up": 379,
+  "ret_120": 0.3084,
+  "ret_20": 0.2537,
+  "ret_60": 0.3311,
+  "rundown_score": 0.069,
+  "score_date": "2026-12-04",
+  "slope_20": 0.009,
+  "slope_60": 0.0022,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "RBLX",
+  "total_score": 0.4714,
+  "trend_ratio": 1.0883,
+  "vcp_detected": 0,
+  "vcp_score": 0.1464
+ }
+}

@@ -1,0 +1,1117 @@
+{
+ "date": "2026-12-04",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 81,
+   "region_start": "2026-11-05",
+   "trigger_date": "2026-11-10",
+   "trigger_type": "runup"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.3113,
+    "downside_q50": -0.065,
+    "ev_score": 0.1765,
+    "region_start": "2026-06-04",
+    "seq_len": 188,
+    "trigger_date": "2026-11-24",
+    "trigger_type": "severe_drawdown",
+    "upside_q25": 0.1087,
+    "upside_q50": 0.2265,
+    "upside_q75": 0.3933
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 15,
+  "risk_flags": [
+   "high_volatility"
+  ],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 144719520.0,
+    "importance": 0.0007,
+    "importance_pct": 0.2928,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "price_vs_sma200",
+    "feature_value": 0.8242,
+    "importance": 0.0005,
+    "importance_pct": 0.2292,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "volatility_20d",
+    "feature_value": 0.058,
+    "importance": 0.0005,
+    "importance_pct": 0.2175,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.3671,
+    "importance": 0.0003,
+    "importance_pct": 0.1389,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "rally_from_low_20d",
+    "feature_value": 0.3716,
+    "importance": 0.0003,
+    "importance_pct": 0.1217,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0835,
+  "adx_14": 21.1459,
+  "altman_z_score": 6.1572,
+  "amihud_illiquidity": 0.0004,
+  "avg_volume": 1270111.8498,
+  "beta_252d": 0.954,
+  "book_value_per_share": 13.1556,
+  "correlation_spy_60d": 0.4092,
+  "current_liabilities": 381.764,
+  "current_ratio": 2.8151,
+  "daily_earnings_yield": 0.0308,
+  "daily_fcf_yield": -0.0043,
+  "daily_pb": 5.9031,
+  "daily_pe": 32.428,
+  "daily_ps": 2.8389,
+  "days_since_52w_high": 128.0,
+  "debt_ebitda": 0.0,
+  "debt_to_equity": 0.0,
+  "dividend_yield": 0.0032,
+  "dollar_volume_20d_avg": 107205626.2268,
+  "earnings_quality": 0.0,
+  "ebitda_growth_yoy": 0.7107,
+  "enterprise_value": 6403.358,
+  "eps_basic": 0.84,
+  "eps_cagr_3y": -0.0544,
+  "eps_cagr_5y": 0.1212,
+  "eps_diluted": 0.83,
+  "eps_growth_accel": 0.6593,
+  "eps_growth_qoq": 0.2174,
+  "eps_growth_yoy": 0.9593,
+  "eps_growth_yoy_q2": 0.3,
+  "eps_growth_yoy_q3": -0.2564,
+  "eps_growth_yoy_q4": -0.3623,
+  "eps_growth_yoy_q5": -0.4766,
+  "eps_growth_yoy_q6": -0.345,
+  "eps_growth_yoy_q7": -0.2169,
+  "eps_growth_yoy_q8": -0.2333,
+  "eps_history_8q": [
+   0.3,
+   0.35,
+   0.19,
+   0.37,
+   0.38,
+   0.48,
+   0.68,
+   0.83
+  ],
+  "eps_ttm": 2.4189,
+  "ev_to_ebitda": 17.9877,
+  "ev_to_fcf": null,
+  "ev_to_sales": 9.0516,
+  "fcf_growth_yoy": 1.0,
+  "fcf_margin": 0.0,
+  "fcf_per_share": 0.0,
+  "gross_margin": 0.2553,
+  "gross_margin_change_yoy": -0.0458,
+  "gross_margin_history": [
+   0.3241,
+   0.3058,
+   0.2937,
+   0.2783,
+   0.2625,
+   0.2553
+  ],
+  "inc_roic": 0.3218,
+  "interest_coverage": 328.0977,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 6403.371,
+  "net_income": 68.958,
+  "net_margin": 0.0875,
+  "operating_income": 99.98,
+  "operating_margin": 0.1197,
+  "operating_margin_change_yoy": 0.0278,
+  "pb_ratio": 5.9625,
+  "pe_percentile_1y": 0.9524,
+  "pe_ratio": 32.428,
+  "peg_trailing": 0.2767,
+  "piotroski_f_score": 2.0,
+  "price_vs_high_52w": 0.5291,
+  "price_vs_sma200": 0.8242,
+  "ps_percentile_1y": 0.9524,
+  "ps_ratio": 2.2754,
+  "quarter_labels_8q": [
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": 1.2432,
+  "quarterly_eps_growth_yoy_8q": [
+   -0.4643,
+   -0.2391,
+   -0.6935,
+   -0.4127,
+   0.2667,
+   0.3714,
+   2.5789,
+   1.2432
+  ],
+  "quarterly_revenue_growth_yoy": 0.8411,
+  "quarterly_revenue_growth_yoy_8q": [
+   -0.0291,
+   0.2287,
+   -0.0064,
+   0.1741,
+   0.4249,
+   0.543,
+   1.0123,
+   0.8411
+  ],
+  "revenue_cagr_3y": 0.2642,
+  "revenue_cagr_5y": 0.3437,
+  "revenue_growth_accel": 0.1792,
+  "revenue_growth_qoq": 0.1283,
+  "revenue_growth_yoy": 0.7145,
+  "revenue_growth_yoy_q2": 0.5353,
+  "revenue_growth_yoy_q3": 0.2827,
+  "revenue_growth_yoy_q4": 0.2011,
+  "revenue_growth_yoy_q5": 0.0877,
+  "revenue_growth_yoy_q6": 0.0539,
+  "revenue_growth_yoy_q7": 0.0824,
+  "revenue_growth_yoy_q8": 0.0275,
+  "revenue_history_8q": [
+   297.718,
+   322.054,
+   311.567,
+   384.238,
+   424.217,
+   496.936,
+   626.976,
+   707.43
+  ],
+  "revenue_per_share": 8.5796,
+  "roa": 0.1035,
+  "roce": 0.1738,
+  "roe": 0.1885,
+  "roic": 0.1256,
+  "rsi_14": 49.5971,
+  "sector_momentum": 0.0493,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.3992,
+  "stock_vs_spy_20d": 0.4491,
+  "total_assets": 1953.396,
+  "vol_regime": 1.1479,
+  "volatility_20d": 0.058,
+  "volatility_60d": 0.0505,
+  "w52_high": 150.18,
+  "w52_low": 53.125
+ },
+ "market_characters": [
+  {
+   "id": "g8",
+   "name": "Boom-Bust"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.2547,
+    "actual_return": -0.2547,
+    "actual_upside": 0.1568,
+    "days_in_region": 148,
+    "end_date": "2019-03-26",
+    "end_reason": "reversal",
+    "similarity": 0.9615,
+    "start_date": "2018-10-29",
+    "ticker": "CRTO",
+    "trigger_date": "2018-11-02",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.3562,
+    "actual_return": -0.3562,
+    "actual_upside": 0.0,
+    "days_in_region": 92,
+    "end_date": "2017-02-08",
+    "end_reason": "reversal",
+    "similarity": 0.9608,
+    "start_date": "2016-11-08",
+    "ticker": "DAC",
+    "trigger_date": "2016-11-16",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0824,
+    "actual_return": -0.0797,
+    "actual_upside": 0.1319,
+    "days_in_region": 100,
+    "end_date": "2019-03-07",
+    "end_reason": "reversal",
+    "similarity": 0.9589,
+    "start_date": "2018-11-27",
+    "ticker": "FSM",
+    "trigger_date": "2018-12-24",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0659,
+    "actual_return": -0.0659,
+    "actual_upside": 0.0826,
+    "days_in_region": 123,
+    "end_date": "2006-02-13",
+    "end_reason": "reversal",
+    "similarity": 0.9584,
+    "start_date": "2005-10-13",
+    "ticker": "SGI",
+    "trigger_date": "2005-11-02",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3822,
+    "actual_return": -0.3822,
+    "actual_upside": 0.1739,
+    "days_in_region": 174,
+    "end_date": "2008-07-14",
+    "end_reason": "reversal",
+    "similarity": 0.9577,
+    "start_date": "2008-01-22",
+    "ticker": "LCII",
+    "trigger_date": "2008-01-28",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.38,
+    "actual_return": -0.2582,
+    "actual_upside": 0.0,
+    "days_in_region": 43,
+    "end_date": "2016-03-03",
+    "end_reason": "new_pattern",
+    "similarity": 0.9569,
+    "start_date": "2016-01-20",
+    "ticker": "CCO",
+    "trigger_date": "2016-02-04",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3297,
+    "actual_return": -0.3297,
+    "actual_upside": 0.0855,
+    "days_in_region": 168,
+    "end_date": "2013-05-06",
+    "end_reason": "reversal",
+    "similarity": 0.9567,
+    "start_date": "2012-11-19",
+    "ticker": "ZAGG",
+    "trigger_date": "2012-12-03",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.5842,
+    "actual_return": -0.5842,
+    "actual_upside": 0.0088,
+    "days_in_region": 146,
+    "end_date": "2013-04-23",
+    "end_reason": "reversal",
+    "similarity": 0.9562,
+    "start_date": "2012-11-28",
+    "ticker": "WLT",
+    "trigger_date": "2012-12-07",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1222,
+    "actual_return": -0.1222,
+    "actual_upside": 0.0238,
+    "days_in_region": 82,
+    "end_date": "2006-01-17",
+    "end_reason": "reversal",
+    "similarity": 0.9562,
+    "start_date": "2005-10-27",
+    "ticker": "CNC",
+    "trigger_date": "2005-11-07",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0485,
+    "actual_return": 0.0333,
+    "actual_upside": 0.314,
+    "days_in_region": 94,
+    "end_date": "2019-03-25",
+    "end_reason": "reversal",
+    "similarity": 0.9561,
+    "start_date": "2018-12-21",
+    "ticker": "MMYT",
+    "trigger_date": "2018-12-31",
+    "trigger_type": "runup"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.1846,
+   "avg_similarity": 0.954,
+   "avg_trough": 0.1846,
+   "avg_upside": 0.1889,
+   "best_return": 0.688,
+   "downside_range": [
+    -0.5842,
+    0.0
+   ],
+   "median_return": -0.1433,
+   "n_matches": 50,
+   "outcome_agreement": false,
+   "return_p25": -0.2404,
+   "return_p5": -0.3705,
+   "return_p75": -0.073,
+   "return_p95": 0.3815,
+   "sim_weighted_win_rate": 0.18,
+   "top5_avg_trough": 0.2283,
+   "top5_avg_upside": 0.109,
+   "top_similarity": 0.962,
+   "upside_range": [
+    0.0,
+    0.984
+   ],
+   "win_rate": 0.18,
+   "worst_return": -0.5842,
+   "years_span": 14
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Building Products, Fixtures & Architectural Materials",
+   "Data Centers, Towers, Fiber & Connectivity Assets",
+   "Machinery, Heavy Equipment & Tools"
+  ],
+  "groups": {
+   "Building Products, Fixtures & Architectural Materials": [
+    {
+     "market_cap_m": 580.4198,
+     "price_vs_sma200": 0.8508,
+     "return_30d": 0.2151,
+     "return_7d": 0.0774,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 1331,
+     "stock_vs_spy_20d": 0.0679,
+     "ticker": "LMB"
+    },
+    {
+     "market_cap_m": 2913.4539,
+     "price_vs_sma200": 0.7659,
+     "return_30d": 0.2147,
+     "return_7d": -0.0083,
+     "revenue_driver": "HVAC controls & thermostats",
+     "signal_rank": 1477,
+     "stock_vs_spy_20d": 0.1108,
+     "ticker": "REZI"
+    },
+    {
+     "market_cap_m": 749.2837,
+     "price_vs_sma200": 0.8788,
+     "return_30d": 0.1644,
+     "return_7d": 0.355,
+     "revenue_driver": "kitchen and bath cabinetry",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0056,
+     "ticker": "AMWD"
+    },
+    {
+     "market_cap_m": 5132.3296,
+     "price_vs_sma200": 0.8242,
+     "return_30d": 0.1267,
+     "return_7d": 0.0452,
+     "revenue_driver": "rooftop HVAC units",
+     "signal_rank": 1532,
+     "stock_vs_spy_20d": 0.4491,
+     "ticker": "AAON"
+    },
+    {
+     "market_cap_m": 7197.9883,
+     "price_vs_sma200": 1.077,
+     "return_30d": 0.072,
+     "return_7d": 0.0155,
+     "revenue_driver": "residential water heaters",
+     "signal_rank": 701,
+     "stock_vs_spy_20d": 0.0137,
+     "ticker": "AOS"
+    },
+    {
+     "market_cap_m": 5189.0854,
+     "price_vs_sma200": 0.6816,
+     "return_30d": 0.0549,
+     "return_7d": 0.0874,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 1903,
+     "stock_vs_spy_20d": 0.5679,
+     "ticker": "MOD"
+    },
+    {
+     "market_cap_m": 7383.3981,
+     "price_vs_sma200": 1.4686,
+     "return_30d": 0.0074,
+     "return_7d": 0.0021,
+     "revenue_driver": "architectural glass fabrication",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0135,
+     "ticker": "APGE"
+    },
+    {
+     "market_cap_m": 46776.3434,
+     "price_vs_sma200": 0.92,
+     "return_30d": -0.0078,
+     "return_7d": 0.063,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 395,
+     "stock_vs_spy_20d": 0.0609,
+     "ticker": "CARR"
+    },
+    {
+     "market_cap_m": 11666.6827,
+     "price_vs_sma200": 0.8169,
+     "return_30d": -0.0279,
+     "return_7d": 0.0767,
+     "revenue_driver": "residential HVAC equipment",
+     "signal_rank": 790,
+     "stock_vs_spy_20d": 0.0632,
+     "ticker": "LII"
+    },
+    {
+     "market_cap_m": 32151.483,
+     "price_vs_sma200": 0.7353,
+     "return_30d": -0.0875,
+     "return_7d": 0.0298,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 429,
+     "stock_vs_spy_20d": 0.0616,
+     "ticker": "SPXC"
+    }
+   ],
+   "Data Centers, Towers, Fiber & Connectivity Assets": [
+    {
+     "market_cap_m": 233.1706,
+     "price_vs_sma200": 1.219,
+     "return_30d": 0.2798,
+     "return_7d": 0.178,
+     "revenue_driver": "fiber optic network leasing",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0078,
+     "ticker": "UIS"
+    },
+    {
+     "market_cap_m": 5132.3296,
+     "price_vs_sma200": 0.8242,
+     "return_30d": 0.1267,
+     "return_7d": 0.0452,
+     "revenue_driver": "rooftop HVAC units",
+     "signal_rank": 1532,
+     "stock_vs_spy_20d": 0.4491,
+     "ticker": "AAON"
+    },
+    {
+     "market_cap_m": 5189.0854,
+     "price_vs_sma200": 0.6816,
+     "return_30d": 0.0549,
+     "return_7d": 0.0874,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 1903,
+     "stock_vs_spy_20d": 0.5679,
+     "ticker": "MOD"
+    },
+    {
+     "market_cap_m": 46776.3434,
+     "price_vs_sma200": 0.92,
+     "return_30d": -0.0078,
+     "return_7d": 0.063,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 395,
+     "stock_vs_spy_20d": 0.0609,
+     "ticker": "CARR"
+    },
+    {
+     "market_cap_m": 45125.9386,
+     "price_vs_sma200": 0.741,
+     "return_30d": -0.0752,
+     "return_7d": 0.079,
+     "revenue_driver": "commercial HVAC contracting",
+     "signal_rank": 1895,
+     "stock_vs_spy_20d": 0.2339,
+     "ticker": "FIX"
+    },
+    {
+     "market_cap_m": 32151.483,
+     "price_vs_sma200": 0.7353,
+     "return_30d": -0.0875,
+     "return_7d": 0.0298,
+     "revenue_driver": "commercial HVAC equipment",
+     "signal_rank": 429,
+     "stock_vs_spy_20d": 0.0616,
+     "ticker": "SPXC"
+    },
+    {
+     "market_cap_m": 3098.5713,
+     "price_vs_sma200": 0.3991,
+     "return_30d": -0.1234,
+     "return_7d": 0.1655,
+     "revenue_driver": "electrical contracting",
+     "signal_rank": 1891,
+     "stock_vs_spy_20d": 0.337,
+     "ticker": "IESC"
+    },
+    {
+     "market_cap_m": 4584.6287,
+     "price_vs_sma200": 0.572,
+     "return_30d": -0.1323,
+     "return_7d": 0.0403,
+     "revenue_driver": "fiber network infrastructure",
+     "signal_rank": 1780,
+     "stock_vs_spy_20d": -0.0199,
+     "ticker": "LUMN"
+    },
+    {
+     "market_cap_m": 6659.3237,
+     "price_vs_sma200": 0.5018,
+     "return_30d": -0.241,
+     "return_7d": 0.1858,
+     "revenue_driver": "AI data center hosting",
+     "signal_rank": 1889,
+     "stock_vs_spy_20d": 0.0303,
+     "ticker": "APLD"
+    },
+    {
+     "market_cap_m": 230.3775,
+     "price_vs_sma200": 0.1999,
+     "return_30d": -0.637,
+     "return_7d": -0.1667,
+     "revenue_driver": "dedicated internet access",
+     "signal_rank": 1934,
+     "stock_vs_spy_20d": -0.4273,
+     "ticker": "CCOI"
+    }
+   ],
+   "Machinery, Heavy Equipment & Tools": [
+    {
+     "market_cap_m": 521.4132,
+     "price_vs_sma200": 1.2777,
+     "return_30d": 0.516,
+     "return_7d": 0.1468,
+     "revenue_driver": "industrial hoists and cranes",
+     "signal_rank": 1325,
+     "stock_vs_spy_20d": 0.2697,
+     "ticker": "CMCO"
+    },
+    {
+     "market_cap_m": 2041.3056,
+     "price_vs_sma200": 1.1347,
+     "return_30d": 0.1838,
+     "return_7d": 0.1538,
+     "revenue_driver": "specialty equipment rentals",
+     "signal_rank": 1603,
+     "stock_vs_spy_20d": 0.1367,
+     "ticker": "CTOS"
+    },
+    {
+     "market_cap_m": 30659.1739,
+     "price_vs_sma200": 0.8227,
+     "return_30d": 0.1755,
+     "return_7d": 0.2449,
+     "revenue_driver": "industrial laser systems",
+     "signal_rank": 1962,
+     "stock_vs_spy_20d": 0.4468,
+     "ticker": "COHR"
+    },
+    {
+     "market_cap_m": 5132.3296,
+     "price_vs_sma200": 0.8242,
+     "return_30d": 0.1267,
+     "return_7d": 0.0452,
+     "revenue_driver": "rooftop HVAC units",
+     "signal_rank": 1532,
+     "stock_vs_spy_20d": 0.4491,
+     "ticker": "AAON"
+    },
+    {
+     "market_cap_m": 1684.276,
+     "price_vs_sma200": 0.4127,
+     "return_30d": 0.0616,
+     "return_7d": 0.1728,
+     "revenue_driver": "industrial boiler systems",
+     "signal_rank": 1971,
+     "stock_vs_spy_20d": 0.4529,
+     "ticker": "BW"
+    },
+    {
+     "market_cap_m": 1746.0138,
+     "price_vs_sma200": 0.9374,
+     "return_30d": 0.0289,
+     "return_7d": 0.1326,
+     "revenue_driver": "vegetation management equipment",
+     "signal_rank": 978,
+     "stock_vs_spy_20d": 0.1171,
+     "ticker": "ALG"
+    },
+    {
+     "market_cap_m": 808.8954,
+     "price_vs_sma200": 0.7594,
+     "return_30d": -0.0445,
+     "return_7d": -0.0156,
+     "revenue_driver": "asphalt and concrete production equipment",
+     "signal_rank": 112,
+     "stock_vs_spy_20d": 0.0589,
+     "ticker": "ASTE"
+    },
+    {
+     "market_cap_m": 3942.2569,
+     "price_vs_sma200": 0.8941,
+     "return_30d": -0.0732,
+     "return_7d": -0.0003,
+     "revenue_driver": "industrial labeling products",
+     "signal_rank": 315,
+     "stock_vs_spy_20d": -0.0323,
+     "ticker": "BRC"
+    },
+    {
+     "market_cap_m": 58219.666,
+     "price_vs_sma200": 0.8267,
+     "return_30d": -0.0878,
+     "return_7d": 0.0658,
+     "revenue_driver": "oilfield services",
+     "signal_rank": 1050,
+     "stock_vs_spy_20d": 0.0664,
+     "ticker": "BKR"
+    },
+    {
+     "market_cap_m": 302965.5722,
+     "price_vs_sma200": 0.737,
+     "return_30d": -0.167,
+     "return_7d": 0.0847,
+     "revenue_driver": "heavy construction and mining equipment",
+     "signal_rank": 1312,
+     "stock_vs_spy_20d": 0.0669,
+     "ticker": "CAT"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.1386,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.1038,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.3078,
+   "downside_q25": -0.1851,
+   "downside_q50": -0.1135,
+   "downside_q75": -0.0406,
+   "downside_q90": -0.0049,
+   "path_volatility": 0.039,
+   "risk_reward": 1.7785,
+   "uncertainty": 0.5285,
+   "upside_q10": 0.0256,
+   "upside_q25": 0.0859,
+   "upside_q50": 0.2019,
+   "upside_q75": 0.3485,
+   "upside_q90": 0.5542
+  },
+  "rank": 1532,
+  "rank_score": 0.0346,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0032,
+   "eps_growth_yoy": 0.9593,
+   "pe_ratio": 26.5274,
+   "revenue_growth_yoy": 0.7145,
+   "roe": 0.1885
+  },
+  "beta": 1.459,
+  "betaTTM": null,
+  "ceo": "Matthew J. Tobolski",
+  "companyName": "AAON, Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "AAON, Inc., along with its affiliated companies, focuses on the engineering, manufacturing, promotion, and sale of heating and air conditioning systems throughout the United States and Canada. The enterprise's operations are divided into three distinct divisions: AAON Oklahoma, AAON Coil Products, and BasX. Its comprehensive product portfolio features a wide array of HVAC solutions, including rooftop units, specialized data center cooling, cleanroom climate control, chillers, pre-packaged outdoor mechanical rooms, air handling units, fresh air supply units, energy recovery ventilation, condensing units, geothermal/water-source heat pumps, coils, and integrated control systems. AAON markets and sells these offerings to a diverse set of commercial sectors, such as retail, manufacturing, educational institutions, hospitality, supermarkets, data centers, and the medical and pharmaceutical industries. Product distribution is managed through a dual approach, utilizing a network of independent manufacturing representatives in addition to an in-house sales team. Established in 1987, AAON, Inc. is headquartered in Tulsa, Oklahoma.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "5897",
+  "industry": "Industrial - Machinery",
+  "ipoDate": "1992-12-16",
+  "latest_earnings_date": "2026-11-09",
+  "marketCapTTM": null,
+  "mktCap": 6468358500,
+  "peRatioTTM": null,
+  "price": 78.44,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.2013,
+  "revenue_description": "AAON manufactures commercial and industrial HVAC equipment, including rooftop units, air handlers, chillers, and data center cooling systems. Revenue is driven by non-residential replacement and construction demand, data center cooling projects, and aftermarket parts.",
+  "revenue_description_themes": [
+   "data center cooling demand",
+   "HVAC replacement cycle",
+   "energy-efficient building retrofits"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Building Products, Fixtures & Architectural Materials",
+    "matched_tags": [
+     "rooftop HVAC units"
+    ],
+    "path": "Real Estate & Infrastructure › Property & Infrastructure Services › Building Products, Fixtures & Architectural Materials",
+    "sector": "Real Estate & Infrastructure",
+    "segment": "Property & Infrastructure Services"
+   },
+   {
+    "bucket": "Data Centers, Towers, Fiber & Connectivity Assets",
+    "matched_tags": [
+     "data center cooling"
+    ],
+    "path": "Real Estate & Infrastructure › Property Ownership & Development › Data Centers, Towers, Fiber & Connectivity Assets",
+    "sector": "Real Estate & Infrastructure",
+    "segment": "Property Ownership & Development"
+   },
+   {
+    "bucket": "Machinery, Heavy Equipment & Tools",
+    "matched_tags": [
+     "air handling systems"
+    ],
+    "path": "Industrials & Transportation › Industrial Products & Services › Machinery, Heavy Equipment & Tools",
+    "sector": "Industrials & Transportation",
+    "segment": "Industrial Products & Services"
+   }
+  ],
+  "revenue_themes": [
+   "rooftop HVAC units",
+   "data center cooling",
+   "air handling systems"
+  ],
+  "sector": "Industrials",
+  "website": "https://www.aaon.com"
+ },
+ "report": null,
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 67,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Industrials",
+    "sector_n": 339,
+    "sector_pct": 96,
+    "universe_n": 1981,
+    "universe_pct": 94,
+    "value": 0.0
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Industrials",
+    "sector_n": 337,
+    "sector_pct": 84,
+    "universe_n": 1807,
+    "universe_pct": 82,
+    "value": 0.9593
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Industrials",
+    "sector_n": 324,
+    "sector_pct": 32,
+    "universe_n": 1927,
+    "universe_pct": 21,
+    "value": 0.2553
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Industrials",
+    "sector_n": 324,
+    "sector_pct": 62,
+    "universe_n": 1927,
+    "universe_pct": 53,
+    "value": 0.1197
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Industrials",
+    "sector_n": 245,
+    "sector_pct": 43,
+    "universe_n": 1434,
+    "universe_pct": 33,
+    "value": 26.5274
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Industrials",
+    "sector_n": 322,
+    "sector_pct": 94,
+    "universe_n": 1758,
+    "universe_pct": 94,
+    "value": 0.7145
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Industrials",
+    "sector_n": 341,
+    "sector_pct": 70,
+    "universe_n": 1997,
+    "universe_pct": 73,
+    "value": 0.1885
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Industrials",
+    "sector_n": 335,
+    "sector_pct": 84,
+    "universe_n": 1966,
+    "universe_pct": 85,
+    "value": 0.0439
+   }
+  }
+ },
+ "signal_rank": 1532,
+ "structural_analogs": {
+  "gp_core_pct": 18.5,
+  "gp_core_ratio": 0.9377,
+  "matches": [
+   {
+    "actual_downside": -0.1992,
+    "actual_return": -0.1992,
+    "actual_upside": 0.0,
+    "days_in_region": 86,
+    "end_date": "2008-04-01",
+    "end_reason": "reversal",
+    "seq_len": 86,
+    "similarity": 0.5859,
+    "start_date": "2008-01-17",
+    "ticker": "TTI",
+    "total_distance": 0.2673,
+    "trigger_date": "2008-01-30",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.1847,
+    "actual_return": -0.1847,
+    "actual_upside": 0.1218,
+    "days_in_region": 81,
+    "end_date": "2022-09-26",
+    "end_reason": "reversal",
+    "seq_len": 81,
+    "similarity": 0.5735,
+    "start_date": "2022-06-22",
+    "ticker": "IBP",
+    "total_distance": 0.278,
+    "trigger_date": "2022-06-27",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0777,
+    "actual_return": 0.3065,
+    "actual_upside": 0.7592,
+    "days_in_region": 86,
+    "end_date": "2008-08-11",
+    "end_reason": "reversal",
+    "seq_len": 86,
+    "similarity": 0.5682,
+    "start_date": "2008-01-18",
+    "ticker": "CPX",
+    "total_distance": 0.2826,
+    "trigger_date": "2008-02-12",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2051,
+    "actual_return": -0.2051,
+    "actual_upside": 0.0923,
+    "days_in_region": 83,
+    "end_date": "2019-03-28",
+    "end_reason": "reversal",
+    "seq_len": 83,
+    "similarity": 0.5675,
+    "start_date": "2018-12-21",
+    "ticker": "HOME",
+    "total_distance": 0.2832,
+    "trigger_date": "2019-01-04",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.191,
+    "actual_return": -0.191,
+    "actual_upside": 0.0071,
+    "days_in_region": 80,
+    "end_date": "2022-07-14",
+    "end_reason": "reversal",
+    "seq_len": 80,
+    "similarity": 0.5665,
+    "start_date": "2022-05-11",
+    "ticker": "DT",
+    "total_distance": 0.2842,
+    "trigger_date": "2022-05-20",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3299,
+    "actual_return": -0.3299,
+    "actual_upside": 0.0,
+    "days_in_region": 82,
+    "end_date": "1996-04-08",
+    "end_reason": "reversal",
+    "seq_len": 82,
+    "similarity": 0.5662,
+    "start_date": "1996-01-17",
+    "ticker": "DIGI",
+    "total_distance": 0.2844,
+    "trigger_date": "1996-01-23",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2866,
+    "actual_return": -0.2866,
+    "actual_upside": 0.1282,
+    "days_in_region": 87,
+    "end_date": "2008-07-03",
+    "end_reason": "reversal",
+    "seq_len": 87,
+    "similarity": 0.5629,
+    "start_date": "2008-01-22",
+    "ticker": "PRSU",
+    "total_distance": 0.2874,
+    "trigger_date": "2008-02-04",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1552,
+    "actual_return": -0.1552,
+    "actual_upside": 0.144,
+    "days_in_region": 84,
+    "end_date": "2014-10-13",
+    "end_reason": "reversal",
+    "seq_len": 84,
+    "similarity": 0.5612,
+    "start_date": "2014-07-17",
+    "ticker": "AXON",
+    "total_distance": 0.2889,
+    "trigger_date": "2014-08-07",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3029,
+    "actual_return": -0.3029,
+    "actual_upside": 0.0103,
+    "days_in_region": 84,
+    "end_date": "2008-04-02",
+    "end_reason": "reversal",
+    "seq_len": 84,
+    "similarity": 0.561,
+    "start_date": "2008-01-23",
+    "ticker": "IOC",
+    "total_distance": 0.289,
+    "trigger_date": "2008-01-29",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1204,
+    "actual_return": -0.1204,
+    "actual_upside": 0.1679,
+    "days_in_region": 76,
+    "end_date": "2000-01-07",
+    "end_reason": "reversal",
+    "seq_len": 76,
+    "similarity": 0.5607,
+    "start_date": "1999-10-14",
+    "ticker": "VECO",
+    "total_distance": 0.2893,
+    "trigger_date": "1999-10-18",
+    "trigger_type": "runup"
+   }
+  ],
+  "panel": {
+   "edge": -0.2504,
+   "hit_hi": 0.255,
+   "hit_lo": 0.119,
+   "hit_rate": 0.176,
+   "median_final": -0.1611,
+   "median_pain": 0.1621,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.2504,
+   "p_pain_gt5": 0.882,
+   "return_to_pain": -0.885
+  },
+  "stats": {
+   "avg_similarity": 0.522,
+   "avg_trough": 0.1896,
+   "avg_upside": 0.139,
+   "median_pain": 0.1702,
+   "median_return": -0.1679,
+   "n_matches": 200,
+   "p25_return": -0.2499,
+   "p_pain_gt5": 0.895,
+   "return_to_pain": -0.883,
+   "top5_avg_trough": 0.1715,
+   "top5_avg_upside": 0.1961,
+   "top_similarity": 0.586,
+   "win_rate": 0.165
+  },
+  "total_matches": 200
+ },
+ "ticker": "AAON",
+ "trending": {
+  "acceleration": -0.0128,
+  "avg_vol_20d": 968834.4772,
+  "base_high_120": 148.25,
+  "breakout_confirmed": 0,
+  "close": 126.78,
+  "momentum_score": 0.7795,
+  "momentum_start": "2026-04-30",
+  "range_20": 0.249,
+  "range_50": 0.5091,
+  "rank": 168,
+  "rank_down": null,
+  "rank_up": 146,
+  "ret_120": 0.601,
+  "ret_20": -0.1088,
+  "ret_60": 0.5321,
+  "rundown_score": 0.9104,
+  "score_date": "2026-06-26",
+  "slope_20": -0.0046,
+  "slope_60": 0.0082,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "AAON",
+  "total_score": 0.6183,
+  "trend_ratio": 1.2161,
+  "vcp_detected": 1,
+  "vcp_score": 0.5109
+ }
+}
