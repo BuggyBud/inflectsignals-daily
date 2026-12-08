@@ -1,0 +1,781 @@
+{
+ "date": "2026-12-07",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 200,
+   "region_start": "2026-01-23",
+   "trigger_date": "2026-07-17",
+   "trigger_type": "runup"
+  },
+  "secondary": []
+ },
+ "feature_attribution": {
+  "macro_driver_count": 16,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0207,
+    "importance": 0.0002,
+    "importance_pct": 0.3709,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.8393,
+    "importance": 0.0001,
+    "importance_pct": 0.235,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "beta_252d",
+    "feature_value": 0.1919,
+    "importance": 0.0001,
+    "importance_pct": 0.2058,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "sector_rank_1d",
+    "feature_value": 0.5455,
+    "importance": 0.0001,
+    "importance_pct": 0.1883,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "adx_14": 19.8755,
+  "amihud_illiquidity": 0.0049,
+  "avg_volume": 53327.7133,
+  "beta_252d": 0.1919,
+  "correlation_spy_60d": 0.3464,
+  "daily_earnings_yield": null,
+  "daily_fcf_yield": null,
+  "daily_pb": null,
+  "daily_pe": null,
+  "daily_ps": null,
+  "days_since_52w_high": 49.0,
+  "dollar_volume_20d_avg": 3119200.3721,
+  "eps_history_8q": null,
+  "eps_ttm": null,
+  "gross_margin_history": null,
+  "inc_roic": null,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 604.1189,
+  "pe_percentile_1y": null,
+  "price_vs_high_52w": 0.9822,
+  "price_vs_sma200": 1.0804,
+  "ps_percentile_1y": null,
+  "quarter_labels_8q": null,
+  "quarterly_eps_growth_yoy": null,
+  "quarterly_eps_growth_yoy_8q": null,
+  "quarterly_revenue_growth_yoy": null,
+  "quarterly_revenue_growth_yoy_8q": null,
+  "revenue_history_8q": null,
+  "roic": null,
+  "rsi_14": 59.6748,
+  "sector_momentum": 0.0395,
+  "stock_vs_sector_20d": 0.067,
+  "stock_vs_spy_20d": 0.0775,
+  "vol_regime": 1.341,
+  "volatility_20d": 0.0207,
+  "volatility_60d": 0.0155,
+  "w52_high": 60.48,
+  "w52_low": 41.5
+ },
+ "market_characters": [],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.0649,
+    "actual_return": -0.0649,
+    "actual_upside": 0.1223,
+    "days_in_region": 259,
+    "end_date": "2006-02-08",
+    "end_reason": "reversal",
+    "similarity": 0.9314,
+    "start_date": "2005-05-25",
+    "ticker": "FRC",
+    "trigger_date": "2005-10-25",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0458,
+    "actual_return": -0.0458,
+    "actual_upside": 0.0281,
+    "days_in_region": 289,
+    "end_date": "2006-02-09",
+    "end_reason": "reversal",
+    "similarity": 0.9215,
+    "start_date": "2005-04-26",
+    "ticker": "WSFS",
+    "trigger_date": "2005-05-24",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3205,
+    "actual_upside": 0.3205,
+    "days_in_region": 194,
+    "end_date": "2005-07-12",
+    "end_reason": "reversal",
+    "similarity": 0.9199,
+    "start_date": "2004-12-30",
+    "ticker": "BANF",
+    "trigger_date": "2005-04-12",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0504,
+    "actual_return": -0.0504,
+    "actual_upside": 0.118,
+    "days_in_region": 252,
+    "end_date": "2015-01-28",
+    "end_reason": "reversal",
+    "similarity": 0.9196,
+    "start_date": "2014-05-21",
+    "ticker": "PSTB",
+    "trigger_date": "2014-07-28",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2385,
+    "actual_upside": 0.2385,
+    "days_in_region": 240,
+    "end_date": "2017-02-03",
+    "end_reason": "reversal",
+    "similarity": 0.9188,
+    "start_date": "2016-06-08",
+    "ticker": "TCBK",
+    "trigger_date": "2016-08-03",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0342,
+    "actual_return": -0.009,
+    "actual_upside": 0.1629,
+    "days_in_region": 430,
+    "end_date": "2017-04-13",
+    "end_reason": "reversal",
+    "similarity": 0.9188,
+    "start_date": "2016-02-08",
+    "ticker": "EGBN",
+    "trigger_date": "2016-07-29",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0917,
+    "actual_return": -0.0894,
+    "actual_upside": 0.0019,
+    "days_in_region": 314,
+    "end_date": "2006-03-06",
+    "end_reason": "reversal",
+    "similarity": 0.9181,
+    "start_date": "2005-04-26",
+    "ticker": "PB",
+    "trigger_date": "2005-06-13",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0241,
+    "actual_return": 0.0742,
+    "actual_upside": 0.0742,
+    "days_in_region": 383,
+    "end_date": "2015-03-18",
+    "end_reason": "reversal",
+    "similarity": 0.9169,
+    "start_date": "2014-02-28",
+    "ticker": "OCFC",
+    "trigger_date": "2014-04-29",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.0314,
+    "actual_upside": 0.1118,
+    "days_in_region": 362,
+    "end_date": "2017-01-17",
+    "end_reason": "reversal",
+    "similarity": 0.9164,
+    "start_date": "2016-01-21",
+    "ticker": "CPF",
+    "trigger_date": "2016-03-30",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0146,
+    "actual_return": 0.0214,
+    "actual_upside": 0.1914,
+    "days_in_region": 422,
+    "end_date": "2017-03-22",
+    "end_reason": "reversal",
+    "similarity": 0.9159,
+    "start_date": "2016-01-25",
+    "ticker": "THFF",
+    "trigger_date": "2016-04-28",
+    "trigger_type": "shallow_runup"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0288,
+   "avg_similarity": 0.914,
+   "avg_trough": 0.0288,
+   "avg_upside": 0.1585,
+   "best_return": 0.3205,
+   "downside_range": [
+    -0.13,
+    0.0
+   ],
+   "median_return": 0.0558,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": -0.006,
+   "return_p5": -0.0909,
+   "return_p75": 0.1463,
+   "return_p95": 0.2961,
+   "sim_weighted_win_rate": 0.719,
+   "top5_avg_trough": 0.0322,
+   "top5_avg_upside": 0.1655,
+   "top_similarity": 0.931,
+   "upside_range": [
+    0.0019,
+    0.4925
+   ],
+   "win_rate": 0.72,
+   "worst_return": -0.13,
+   "years_span": 5
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Residential Real Estate, Homebuilding & Land Development",
+   "Sports Media, Rights & Sponsorship Revenue"
+  ],
+  "groups": {
+   "Residential Real Estate, Homebuilding & Land Development": [
+    {
+     "market_cap_m": 4831.295,
+     "price_vs_sma200": 1.2194,
+     "return_30d": 0.2769,
+     "return_7d": -0.0183,
+     "revenue_driver": "manufactured home sales",
+     "signal_rank": 1298,
+     "stock_vs_spy_20d": 0.0895,
+     "ticker": "CVCO"
+    },
+    {
+     "market_cap_m": 2619.0377,
+     "price_vs_sma200": 1.1037,
+     "return_30d": 0.1031,
+     "return_7d": 0.0059,
+     "revenue_driver": "baseball franchise economics",
+     "signal_rank": 412,
+     "stock_vs_spy_20d": 0.1043,
+     "ticker": "BATRK"
+    },
+    {
+     "market_cap_m": null,
+     "price_vs_sma200": 1.0804,
+     "return_30d": 0.0716,
+     "return_7d": -0.0098,
+     "revenue_driver": "MLB team ownership",
+     "signal_rank": 595,
+     "stock_vs_spy_20d": 0.0775,
+     "ticker": "BATRA"
+    },
+    {
+     "market_cap_m": 42795.6983,
+     "price_vs_sma200": 1.0164,
+     "return_30d": 0.0103,
+     "return_7d": -0.0502,
+     "revenue_driver": "new home sales",
+     "signal_rank": 266,
+     "stock_vs_spy_20d": -0.0003,
+     "ticker": "DHI"
+    },
+    {
+     "market_cap_m": 979.0754,
+     "price_vs_sma200": 1.2395,
+     "return_30d": 0.0066,
+     "return_7d": 0.0021,
+     "revenue_driver": "new home closings",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0131,
+     "ticker": "BZH"
+    },
+    {
+     "market_cap_m": 353.7929,
+     "price_vs_sma200": 0.6985,
+     "return_30d": -0.0137,
+     "return_7d": -0.1093,
+     "revenue_driver": "new home sales",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0586,
+     "ticker": "DFH"
+    },
+    {
+     "market_cap_m": 1573.807,
+     "price_vs_sma200": 0.8322,
+     "return_30d": -0.1371,
+     "return_7d": -0.0646,
+     "revenue_driver": "single-family home sales",
+     "signal_rank": 106,
+     "stock_vs_spy_20d": -0.0735,
+     "ticker": "CCS"
+    },
+    {
+     "market_cap_m": 1136.262,
+     "price_vs_sma200": 0.8088,
+     "return_30d": -0.1686,
+     "return_7d": -0.0679,
+     "revenue_driver": "new home sales",
+     "signal_rank": 167,
+     "stock_vs_spy_20d": -0.0636,
+     "ticker": "FOR"
+    },
+    {
+     "market_cap_m": 355.7108,
+     "price_vs_sma200": 0.8063,
+     "return_30d": -0.2627,
+     "return_7d": -0.0274,
+     "revenue_driver": "heavy civil construction",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0158,
+     "ticker": "CDZI"
+    },
+    {
+     "market_cap_m": 761.8643,
+     "price_vs_sma200": 0.8521,
+     "return_30d": -1.0,
+     "return_7d": -1.0,
+     "revenue_driver": "civil infrastructure construction",
+     "signal_rank": 1609,
+     "stock_vs_spy_20d": -0.0363,
+     "ticker": "ARIS"
+    }
+   ],
+   "Sports Media, Rights & Sponsorship Revenue": [
+    {
+     "market_cap_m": 647.3169,
+     "price_vs_sma200": 1.1858,
+     "return_30d": 0.3503,
+     "return_7d": 0.1168,
+     "revenue_driver": "retransmission consent fees",
+     "signal_rank": 1253,
+     "stock_vs_spy_20d": 0.2441,
+     "ticker": "SBGI"
+    },
+    {
+     "market_cap_m": 6206.5022,
+     "price_vs_sma200": 1.2314,
+     "return_30d": 0.3039,
+     "return_7d": 0.0395,
+     "revenue_driver": "media rights",
+     "signal_rank": 1149,
+     "stock_vs_spy_20d": 0.0827,
+     "ticker": "FWONA"
+    },
+    {
+     "market_cap_m": 65186.6222,
+     "price_vs_sma200": 1.1772,
+     "return_30d": 0.2434,
+     "return_7d": 0.0358,
+     "revenue_driver": "media rights",
+     "signal_rank": 1265,
+     "stock_vs_spy_20d": 0.0651,
+     "ticker": "FWONK"
+    },
+    {
+     "market_cap_m": 2619.0377,
+     "price_vs_sma200": 1.1037,
+     "return_30d": 0.1031,
+     "return_7d": 0.0059,
+     "revenue_driver": "baseball franchise economics",
+     "signal_rank": 412,
+     "stock_vs_spy_20d": 0.1043,
+     "ticker": "BATRK"
+    },
+    {
+     "market_cap_m": 3177.9365,
+     "price_vs_sma200": 1.1609,
+     "return_30d": 0.0884,
+     "return_7d": 0.0167,
+     "revenue_driver": "live entertainment venues",
+     "signal_rank": 515,
+     "stock_vs_spy_20d": 0.1202,
+     "ticker": "MSGE"
+    },
+    {
+     "market_cap_m": null,
+     "price_vs_sma200": 1.0804,
+     "return_30d": 0.0716,
+     "return_7d": -0.0098,
+     "revenue_driver": "MLB team ownership",
+     "signal_rank": 595,
+     "stock_vs_spy_20d": 0.0775,
+     "ticker": "BATRA"
+    },
+    {
+     "market_cap_m": 2050514880000.0,
+     "price_vs_sma200": 1.118,
+     "return_30d": 0.0496,
+     "return_7d": 0.0762,
+     "revenue_driver": "affiliate fees",
+     "signal_rank": 1582,
+     "stock_vs_spy_20d": 0.0701,
+     "ticker": "FOX"
+    },
+    {
+     "market_cap_m": 13076.7991,
+     "price_vs_sma200": 1.1217,
+     "return_30d": 0.048,
+     "return_7d": 0.08,
+     "revenue_driver": "advertising sales",
+     "signal_rank": 790,
+     "stock_vs_spy_20d": 0.0686,
+     "ticker": "FOXA"
+    },
+    {
+     "market_cap_m": 230.6533,
+     "price_vs_sma200": 0.6517,
+     "return_30d": -0.1967,
+     "return_7d": 0.1951,
+     "revenue_driver": "live sports streaming vMVPD",
+     "signal_rank": 1940,
+     "stock_vs_spy_20d": -0.1407,
+     "ticker": "FUBO"
+    },
+    {
+     "market_cap_m": 8254.643,
+     "price_vs_sma200": 0.8736,
+     "return_30d": -0.2157,
+     "return_7d": -0.0106,
+     "revenue_driver": "professional sports franchises",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.1794,
+     "ticker": "MSGS"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 1,
+  "confidence_score": 0.9912,
+  "conviction_label": "MODERATE",
+  "data_quality_flags": [],
+  "ev_score": 0.0913,
+  "is_diamond": false,
+  "passes_tradability_filter": false,
+  "quality_label": "MEDIUM",
+  "quantiles": {
+   "downside_q10": -0.1363,
+   "downside_q25": -0.0781,
+   "downside_q50": -0.0419,
+   "downside_q75": -0.0125,
+   "downside_q90": -0.004,
+   "path_volatility": 0.0088,
+   "risk_reward": 3.0664,
+   "uncertainty": 0.2626,
+   "upside_q10": 0.0274,
+   "upside_q25": 0.0724,
+   "upside_q50": 0.1285,
+   "upside_q75": 0.2129,
+   "upside_q90": 0.29
+  },
+  "rank": 595,
+  "rank_score": 0.1224,
+  "tradability_filter_reasons": [
+   "market_cap_below_1b",
+   "dollar_volume_below_5m"
+  ]
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": null,
+   "eps_growth_yoy": null,
+   "pe_ratio": null,
+   "revenue_growth_yoy": null,
+   "roe": null
+  },
+  "beta": 0.821,
+  "betaTTM": null,
+  "ceo": "Terence Foster McGuirk",
+  "companyName": "Atlanta Braves Holdings, Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Through its wholly-owned subsidiary, Braves Holdings, LLC, Atlanta Braves Holdings maintains indirect control over both the Atlanta Braves Major League Baseball franchise and the adjacent commercial and residential complex known as The Battery Atlanta.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "1610",
+  "industry": "Entertainment",
+  "ipoDate": "2016-04-18",
+  "marketCapTTM": null,
+  "mktCap": 3776417387,
+  "peRatioTTM": null,
+  "price": 58.55,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": -0.0362,
+  "revenue_description": "Atlanta Braves Holdings tracks the economics of the Atlanta Braves baseball franchise and related real estate. Revenue is driven by unit volume growth and pricing realization in its core end markets, with new product introductions and geographic expansion as incremental catalysts.",
+  "revenue_description_themes": [
+   "attendance and media revenue growth",
+   "Ballpark Village expansion",
+   "sponsorship and premium seating growth"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Sports Media, Rights & Sponsorship Revenue",
+    "matched_tags": [
+     "MLB team ownership",
+     "baseball franchise economics"
+    ],
+    "path": "Media, Advertising & Information › Advertising & Media › Sports Media, Rights & Sponsorship Revenue",
+    "sector": "Media, Advertising & Information",
+    "segment": "Advertising & Media"
+   },
+   {
+    "bucket": "Residential Real Estate, Homebuilding & Land Development",
+    "matched_tags": [
+     "mixed-use real estate development"
+    ],
+    "path": "Real Estate & Infrastructure › Property Ownership & Development › Residential Real Estate, Homebuilding & Land Development",
+    "sector": "Real Estate & Infrastructure",
+    "segment": "Property Ownership & Development"
+   }
+  ],
+  "revenue_themes": [
+   "MLB team ownership",
+   "baseball franchise economics",
+   "mixed-use real estate development"
+  ],
+  "sector": "Communication Services",
+  "website": "https://www.bravesholdings.com"
+ },
+ "report": null,
+ "scorecard": {
+  "headline": null,
+  "metrics": {}
+ },
+ "signal_rank": 595,
+ "structural_analogs": {
+  "gp_core_pct": 9.2,
+  "gp_core_ratio": 0.8058,
+  "matches": [
+   {
+    "actual_downside": -0.1098,
+    "actual_return": 0.0269,
+    "actual_upside": 0.079,
+    "days_in_region": 113,
+    "end_date": "2012-01-04",
+    "end_reason": "reversal",
+    "seq_len": 113,
+    "similarity": 0.6641,
+    "start_date": "2011-04-08",
+    "ticker": "GSG",
+    "total_distance": 0.2046,
+    "trigger_date": "2011-05-13",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0086,
+    "actual_return": -0.0062,
+    "actual_upside": 0.1385,
+    "days_in_region": 200,
+    "end_date": "2020-02-28",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6597,
+    "start_date": "2018-12-24",
+    "ticker": "FUTY",
+    "total_distance": 0.208,
+    "trigger_date": "2019-05-23",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.2435,
+    "actual_return": -0.2435,
+    "actual_upside": 0.05,
+    "days_in_region": 200,
+    "end_date": "2020-03-19",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6551,
+    "start_date": "2019-03-01",
+    "ticker": "SPLB",
+    "total_distance": 0.2115,
+    "trigger_date": "2019-08-13",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1851,
+    "actual_return": -0.1851,
+    "actual_upside": 0.0144,
+    "days_in_region": 200,
+    "end_date": "2013-08-19",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6546,
+    "start_date": "2012-05-17",
+    "ticker": "PCN",
+    "total_distance": 0.2119,
+    "trigger_date": "2012-10-18",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0574,
+    "actual_return": -0.0574,
+    "actual_upside": 0.0213,
+    "days_in_region": 200,
+    "end_date": "2016-12-01",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6505,
+    "start_date": "2015-11-09",
+    "ticker": "NAD",
+    "total_distance": 0.215,
+    "trigger_date": "2016-04-28",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.2781,
+    "actual_return": -0.2781,
+    "actual_upside": 0.1311,
+    "days_in_region": 200,
+    "end_date": "2020-03-23",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6499,
+    "start_date": "2019-02-07",
+    "ticker": "IDU",
+    "total_distance": 0.2155,
+    "trigger_date": "2019-03-07",
+    "trigger_type": "compression"
+   },
+   {
+    "actual_downside": -0.0726,
+    "actual_return": -0.0726,
+    "actual_upside": 0.0178,
+    "days_in_region": 200,
+    "end_date": "2016-11-14",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6486,
+    "start_date": "2015-11-12",
+    "ticker": "NRK",
+    "total_distance": 0.2165,
+    "trigger_date": "2016-04-22",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0395,
+    "actual_return": -0.0395,
+    "actual_upside": 0.03,
+    "days_in_region": 200,
+    "end_date": "2019-12-17",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6462,
+    "start_date": "2018-12-24",
+    "ticker": "XLRE",
+    "total_distance": 0.2183,
+    "trigger_date": "2019-01-29",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0232,
+    "actual_return": -0.0232,
+    "actual_upside": 0.1233,
+    "days_in_region": 200,
+    "end_date": "2020-02-28",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6436,
+    "start_date": "2018-12-24",
+    "ticker": "RSPU",
+    "total_distance": 0.2204,
+    "trigger_date": "2019-06-14",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0196,
+    "actual_return": 0.0145,
+    "actual_upside": 0.1578,
+    "days_in_region": 200,
+    "end_date": "2015-03-11",
+    "end_reason": "reversal",
+    "seq_len": 200,
+    "similarity": 0.6427,
+    "start_date": "2014-01-03",
+    "ticker": "VPU",
+    "total_distance": 0.2211,
+    "trigger_date": "2014-06-19",
+    "trigger_type": "runup"
+   }
+  ],
+  "panel": {
+   "edge": -0.0888,
+   "hit_hi": 0.402,
+   "hit_lo": 0.237,
+   "hit_rate": 0.314,
+   "median_final": -0.0501,
+   "median_pain": 0.0733,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.1353,
+   "p_pain_gt5": 0.588,
+   "return_to_pain": -0.537
+  },
+  "stats": {
+   "avg_similarity": 0.579,
+   "avg_trough": 0.083,
+   "avg_upside": 0.1037,
+   "median_pain": 0.0642,
+   "median_return": 0.0146,
+   "n_matches": 200,
+   "p25_return": -0.0814,
+   "p_pain_gt5": 0.59,
+   "return_to_pain": 0.173,
+   "top5_avg_trough": 0.1209,
+   "top5_avg_upside": 0.0606,
+   "top_similarity": 0.664,
+   "win_rate": 0.565
+  },
+  "total_matches": 200
+ },
+ "ticker": "BATRA",
+ "trending": {
+  "acceleration": 0.0004,
+  "avg_vol_20d": 55506.2149,
+  "base_high_120": 59.61,
+  "breakout_confirmed": 0,
+  "close": 58.55,
+  "momentum_score": 0.754,
+  "momentum_start": "2026-02-10",
+  "range_20": 0.076,
+  "range_50": 0.1243,
+  "rank": 1164,
+  "rank_down": null,
+  "rank_up": 449,
+  "ret_120": 0.0599,
+  "ret_20": 0.0563,
+  "ret_60": 0.0823,
+  "rundown_score": 0.0614,
+  "score_date": "2026-12-07",
+  "slope_20": 0.0004,
+  "slope_60": 0.0,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "BATRA",
+  "total_score": 0.3774,
+  "trend_ratio": 1.0849,
+  "vcp_detected": 0,
+  "vcp_score": 0.1264
+ }
+}

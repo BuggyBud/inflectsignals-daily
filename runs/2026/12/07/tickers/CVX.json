@@ -1,0 +1,1030 @@
+{
+ "date": "2026-12-07",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 86,
+   "region_start": "2026-10-30",
+   "trigger_date": "2026-11-20",
+   "trigger_type": "shallow_drawdown"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.9672,
+    "downside_q50": -0.0609,
+    "ev_score": 0.0494,
+    "region_start": "2026-07-01",
+    "seq_len": 171,
+    "trigger_date": "2026-07-17",
+    "trigger_type": "runup",
+    "upside_q25": 0.0584,
+    "upside_q50": 0.1031,
+    "upside_q75": 0.1948
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 13,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 1322543488.0,
+    "importance": 0.0009,
+    "importance_pct": 0.2935,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "total_assets",
+    "feature_value": 333786.0,
+    "importance": 0.0006,
+    "importance_pct": 0.2077,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "capex",
+    "feature_value": 4011.0,
+    "importance": 0.0003,
+    "importance_pct": 0.118,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "free_cash_flow",
+    "feature_value": 12003.0,
+    "importance": 0.0003,
+    "importance_pct": 0.1108,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "correlation_spy_60d",
+    "feature_value": -0.1876,
+    "importance": 0.0003,
+    "importance_pct": 0.1081,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0145,
+    "importance": 0.0003,
+    "importance_pct": 0.0869,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.7847,
+    "importance": 0.0002,
+    "importance_pct": 0.0749,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0704,
+  "adx_14": 18.3,
+  "altman_z_score": 3.0834,
+  "amihud_illiquidity": 0.0,
+  "avg_volume": 8418478.6481,
+  "beta_252d": -0.1417,
+  "book_value_per_share": 99.3115,
+  "correlation_spy_60d": -0.1876,
+  "current_liabilities": 0.0,
+  "current_ratio": null,
+  "daily_earnings_yield": 0.0632,
+  "daily_fcf_yield": 0.0021,
+  "daily_pb": 2.1971,
+  "daily_pe": 15.8269,
+  "daily_ps": 1.891,
+  "days_since_52w_high": 25.0,
+  "debt_ebitda": 0.5239,
+  "debt_to_equity": 0.1726,
+  "dividend_yield": 0.0052,
+  "dollar_volume_20d_avg": 1639129832.353,
+  "earnings_quality": 1.6137,
+  "ebitda_growth_yoy": 0.8063,
+  "enterprise_value": 447677.2049,
+  "eps_basic": 5.07,
+  "eps_cagr_3y": 0.0047,
+  "eps_cagr_5y": 0.2144,
+  "eps_diluted": 5.06,
+  "eps_growth_accel": 0.5779,
+  "eps_growth_qoq": -0.1729,
+  "eps_growth_yoy": 0.9202,
+  "eps_growth_yoy_q2": 0.3423,
+  "eps_growth_yoy_q3": -0.3405,
+  "eps_growth_yoy_q4": -0.3156,
+  "eps_growth_yoy_q5": -0.2188,
+  "eps_growth_yoy_q6": -0.23,
+  "eps_growth_yoy_q7": -0.196,
+  "eps_growth_yoy_q8": -0.1446,
+  "eps_history_8q": [
+   1.84,
+   2.0,
+   1.45,
+   1.82,
+   1.39,
+   1.11,
+   6.11,
+   5.06
+  ],
+  "eps_ttm": 13.3974,
+  "ev_to_ebitda": 6.9946,
+  "ev_to_fcf": 37.2971,
+  "ev_to_sales": 6.8623,
+  "fcf_growth_yoy": 1.4293,
+  "fcf_margin": 0.184,
+  "fcf_per_share": 6.1342,
+  "gross_margin": 0.3058,
+  "gross_margin_change_yoy": 0.1921,
+  "gross_margin_history": [
+   0.2132,
+   0.2216,
+   0.198,
+   0.1681,
+   0.2505,
+   0.3058
+  ],
+  "inc_roic": -0.0501,
+  "interest_coverage": 46.9919,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 426947.2049,
+  "net_income": 9924.0,
+  "net_margin": 0.1195,
+  "operating_income": 11368.0,
+  "operating_margin": 0.177,
+  "operating_margin_change_yoy": 0.0816,
+  "pb_ratio": 2.1351,
+  "pe_percentile_1y": 0.9643,
+  "pe_ratio": 15.8269,
+  "peg_trailing": 0.1867,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.9003,
+  "price_vs_sma200": 1.0707,
+  "ps_percentile_1y": 0.7579,
+  "ps_ratio": 2.1004,
+  "quarter_labels_8q": [
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": 1.7802,
+  "quarterly_eps_growth_yoy_8q": [
+   0.5082,
+   -0.3266,
+   -0.4033,
+   -0.2661,
+   -0.2446,
+   -0.445,
+   3.2138,
+   1.7802
+  ],
+  "quarterly_revenue_growth_yoy": 0.3543,
+  "quarterly_revenue_growth_yoy_8q": [
+   -0.0122,
+   -0.0103,
+   -0.1049,
+   -0.0155,
+   -0.0527,
+   0.0316,
+   0.5143,
+   0.3543
+  ],
+  "revenue_cagr_3y": 0.0369,
+  "revenue_cagr_5y": 0.109,
+  "revenue_growth_accel": 0.0958,
+  "revenue_growth_qoq": -0.0292,
+  "revenue_growth_yoy": 0.2075,
+  "revenue_growth_yoy_q2": 0.1117,
+  "revenue_growth_yoy_q3": -0.0365,
+  "revenue_growth_yoy_q4": -0.0464,
+  "revenue_growth_yoy_q5": -0.0363,
+  "revenue_growth_yoy_q6": -0.0471,
+  "revenue_growth_yoy_q7": -0.0088,
+  "revenue_growth_yoy_q8": -0.0178,
+  "revenue_history_8q": [
+   48334.0,
+   46101.0,
+   44375.0,
+   48169.0,
+   45787.0,
+   47556.0,
+   67199.0,
+   65237.0
+  ],
+  "revenue_per_share": 33.3396,
+  "roa": 0.0813,
+  "roce": 0.1279,
+  "roe": 0.1404,
+  "roic": 0.0808,
+  "rsi_14": 47.3891,
+  "sector_momentum": 0.1088,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.0147,
+  "stock_vs_spy_20d": 0.0185,
+  "total_assets": 333786.0,
+  "vol_regime": 0.9305,
+  "volatility_20d": 0.0145,
+  "volatility_60d": 0.0156,
+  "w52_high": 236.48,
+  "w52_low": 146.49
+ },
+ "market_characters": [
+  {
+   "id": "g1",
+   "name": "Steady Climbers"
+  },
+  {
+   "id": "g5",
+   "name": "Quality Compressed"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.2473,
+    "actual_return": -0.106,
+    "actual_upside": 0.0582,
+    "days_in_region": 231,
+    "end_date": "2013-05-08",
+    "end_reason": "reversal",
+    "similarity": 0.9181,
+    "start_date": "2012-09-19",
+    "ticker": "AAPL",
+    "trigger_date": "2012-12-17",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": -0.009,
+    "actual_return": 0.0458,
+    "actual_upside": 0.0914,
+    "days_in_region": 434,
+    "end_date": "2006-07-28",
+    "end_reason": "reversal",
+    "similarity": 0.918,
+    "start_date": "2005-05-20",
+    "ticker": "GNW",
+    "trigger_date": "2005-11-08",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0099,
+    "actual_return": 0.2268,
+    "actual_upside": 0.2268,
+    "days_in_region": 131,
+    "end_date": "2006-02-06",
+    "end_reason": "reversal",
+    "similarity": 0.9179,
+    "start_date": "2005-09-28",
+    "ticker": "PKX",
+    "trigger_date": "2005-12-05",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0089,
+    "actual_return": 0.1413,
+    "actual_upside": 0.4155,
+    "days_in_region": 286,
+    "end_date": "2005-10-20",
+    "end_reason": "reversal",
+    "similarity": 0.9169,
+    "start_date": "2005-01-07",
+    "ticker": "STR",
+    "trigger_date": "2005-05-31",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0562,
+    "actual_return": 0.2004,
+    "actual_upside": 0.2149,
+    "days_in_region": 401,
+    "end_date": "2017-08-02",
+    "end_reason": "reversal",
+    "similarity": 0.9161,
+    "start_date": "2016-06-27",
+    "ticker": "ESLT",
+    "trigger_date": "2016-11-11",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0315,
+    "actual_return": 0.1154,
+    "actual_upside": 0.1154,
+    "days_in_region": 236,
+    "end_date": "1991-03-26",
+    "end_reason": "reversal",
+    "similarity": 0.9161,
+    "start_date": "1990-08-02",
+    "ticker": "CVX",
+    "trigger_date": "1990-10-29",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1341,
+    "actual_upside": 0.585,
+    "days_in_region": 286,
+    "end_date": "2005-10-20",
+    "end_reason": "reversal",
+    "similarity": 0.9156,
+    "start_date": "2005-01-07",
+    "ticker": "IMO",
+    "trigger_date": "2005-06-06",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0745,
+    "actual_return": 0.0918,
+    "actual_upside": 0.0918,
+    "days_in_region": 148,
+    "end_date": "1991-02-13",
+    "end_reason": "reversal",
+    "similarity": 0.9154,
+    "start_date": "1990-09-18",
+    "ticker": "ARC",
+    "trigger_date": "1990-10-15",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.2072,
+    "actual_return": -0.2072,
+    "actual_upside": 0.0636,
+    "days_in_region": 228,
+    "end_date": "2005-09-16",
+    "end_reason": "reversal",
+    "similarity": 0.915,
+    "start_date": "2005-01-31",
+    "ticker": "MEOH",
+    "trigger_date": "2005-05-10",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0685,
+    "actual_return": 0.0799,
+    "actual_upside": 0.0799,
+    "days_in_region": 243,
+    "end_date": "2006-02-14",
+    "end_reason": "reversal",
+    "similarity": 0.9148,
+    "start_date": "2005-06-16",
+    "ticker": "EAT",
+    "trigger_date": "2005-09-02",
+    "trigger_type": "shallow_drawdown"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0679,
+   "avg_similarity": 0.911,
+   "avg_trough": 0.0679,
+   "avg_upside": 0.1865,
+   "best_return": 0.5662,
+   "downside_range": [
+    -0.2895,
+    0.0
+   ],
+   "median_return": 0.0771,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": -0.0284,
+   "return_p5": -0.1691,
+   "return_p75": 0.1904,
+   "return_p95": 0.3246,
+   "sim_weighted_win_rate": 0.7,
+   "top5_avg_trough": 0.0663,
+   "top5_avg_upside": 0.2014,
+   "top_similarity": 0.918,
+   "upside_range": [
+    0.0,
+    0.7838
+   ],
+   "win_rate": 0.7,
+   "worst_return": -0.2072,
+   "years_span": 7
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Refining, Fuel Marketing & Wholesale Energy Products",
+   "Upstream Oil & Gas Production and Royalties"
+  ],
+  "groups": {
+   "Refining, Fuel Marketing & Wholesale Energy Products": [
+    {
+     "market_cap_m": 27230.8162,
+     "price_vs_sma200": 0.9592,
+     "return_30d": 0.0276,
+     "return_7d": 0.0291,
+     "revenue_driver": "convenience stores",
+     "signal_rank": 1527,
+     "stock_vs_spy_20d": 0.0661,
+     "ticker": "CASY"
+    },
+    {
+     "market_cap_m": 331.1445,
+     "price_vs_sma200": 0.7453,
+     "return_30d": -0.0205,
+     "return_7d": 0.0,
+     "revenue_driver": "renewable natural gas",
+     "signal_rank": 1561,
+     "stock_vs_spy_20d": -0.2301,
+     "ticker": "CLNE"
+    },
+    {
+     "market_cap_m": 13691.9347,
+     "price_vs_sma200": 1.0744,
+     "return_30d": -0.0282,
+     "return_7d": 0.0114,
+     "revenue_driver": "membership fees",
+     "signal_rank": 1156,
+     "stock_vs_spy_20d": -0.0386,
+     "ticker": "BJ"
+    },
+    {
+     "market_cap_m": 430.1237,
+     "price_vs_sma200": 0.6106,
+     "return_30d": -0.0814,
+     "return_7d": 0.0355,
+     "revenue_driver": "retail fuel sales",
+     "signal_rank": 474,
+     "stock_vs_spy_20d": -0.0972,
+     "ticker": "ARKO"
+    },
+    {
+     "market_cap_m": 474224.7014,
+     "price_vs_sma200": 1.0707,
+     "return_30d": -0.0908,
+     "return_7d": 0.0052,
+     "revenue_driver": "integrated oil major",
+     "signal_rank": 846,
+     "stock_vs_spy_20d": 0.0185,
+     "ticker": "CVX"
+    },
+    {
+     "market_cap_m": 16738.6426,
+     "price_vs_sma200": 0.9609,
+     "return_30d": -0.0917,
+     "return_7d": -0.0155,
+     "revenue_driver": "hazardous waste disposal",
+     "signal_rank": 1210,
+     "stock_vs_spy_20d": 0.0403,
+     "ticker": "CLH"
+    },
+    {
+     "market_cap_m": 867.7772,
+     "price_vs_sma200": 0.7203,
+     "return_30d": -0.1274,
+     "return_7d": 0.0396,
+     "revenue_driver": "ethanol production",
+     "signal_rank": 1449,
+     "stock_vs_spy_20d": -0.1366,
+     "ticker": "ALTO"
+    },
+    {
+     "market_cap_m": 20594.8181,
+     "price_vs_sma200": 1.0713,
+     "return_30d": -0.2631,
+     "return_7d": 0.0454,
+     "revenue_driver": "petroleum refining",
+     "signal_rank": 168,
+     "stock_vs_spy_20d": -0.0563,
+     "ticker": "DINO"
+    },
+    {
+     "market_cap_m": 1872.9887,
+     "price_vs_sma200": 0.6417,
+     "return_30d": -0.3327,
+     "return_7d": 0.0167,
+     "revenue_driver": "grain merchandising",
+     "signal_rank": 1066,
+     "stock_vs_spy_20d": -0.1927,
+     "ticker": "ANDE"
+    },
+    {
+     "market_cap_m": 4885.8066,
+     "price_vs_sma200": 0.8044,
+     "return_30d": -0.483,
+     "return_7d": -0.0118,
+     "revenue_driver": "petroleum refining",
+     "signal_rank": 876,
+     "stock_vs_spy_20d": -0.1902,
+     "ticker": "CVI"
+    }
+   ],
+   "Upstream Oil & Gas Production and Royalties": [
+    {
+     "market_cap_m": 474224.7014,
+     "price_vs_sma200": 1.0707,
+     "return_30d": -0.0908,
+     "return_7d": 0.0052,
+     "revenue_driver": "integrated oil major",
+     "signal_rank": 846,
+     "stock_vs_spy_20d": 0.0185,
+     "ticker": "CVX"
+    },
+    {
+     "market_cap_m": 789664.3335,
+     "price_vs_sma200": 1.0304,
+     "return_30d": -0.115,
+     "return_7d": 0.0257,
+     "revenue_driver": "integrated oil major",
+     "signal_rank": 836,
+     "stock_vs_spy_20d": -0.0012,
+     "ticker": "XOM"
+    },
+    {
+     "market_cap_m": 52399.8749,
+     "price_vs_sma200": 0.9384,
+     "return_30d": -0.1243,
+     "return_7d": 0.0001,
+     "revenue_driver": "oil production",
+     "signal_rank": 379,
+     "stock_vs_spy_20d": 0.028,
+     "ticker": "FANG"
+    },
+    {
+     "market_cap_m": 15421.0081,
+     "price_vs_sma200": 1.106,
+     "return_30d": -0.1451,
+     "return_7d": -0.0244,
+     "revenue_driver": "oil production",
+     "signal_rank": 654,
+     "stock_vs_spy_20d": 0.0154,
+     "ticker": "APA"
+    },
+    {
+     "market_cap_m": 47689.7144,
+     "price_vs_sma200": 1.0245,
+     "return_30d": -0.1503,
+     "return_7d": 0.0159,
+     "revenue_driver": "oil production",
+     "signal_rank": 565,
+     "stock_vs_spy_20d": 0.0171,
+     "ticker": "PR"
+    },
+    {
+     "market_cap_m": 26478.333,
+     "price_vs_sma200": 0.9358,
+     "return_30d": -0.1572,
+     "return_7d": 0.0203,
+     "revenue_driver": "oil production",
+     "signal_rank": 1009,
+     "stock_vs_spy_20d": 0.0473,
+     "ticker": "DVN"
+    },
+    {
+     "market_cap_m": 10674.1417,
+     "price_vs_sma200": 1.0033,
+     "return_30d": -0.2087,
+     "return_7d": 0.1002,
+     "revenue_driver": "oil production",
+     "signal_rank": 1234,
+     "stock_vs_spy_20d": 0.082,
+     "ticker": "SM"
+    },
+    {
+     "market_cap_m": 942.0307,
+     "price_vs_sma200": 1.0434,
+     "return_30d": -0.2697,
+     "return_7d": 0.0008,
+     "revenue_driver": "oil production",
+     "signal_rank": 352,
+     "stock_vs_spy_20d": -0.0191,
+     "ticker": "REPX"
+    },
+    {
+     "market_cap_m": 2243.6322,
+     "price_vs_sma200": 0.7865,
+     "return_30d": -0.3201,
+     "return_7d": -0.063,
+     "revenue_driver": "oil production",
+     "signal_rank": 486,
+     "stock_vs_spy_20d": -0.1498,
+     "ticker": "EGY"
+    },
+    {
+     "market_cap_m": 127.5811,
+     "price_vs_sma200": 0.0806,
+     "return_30d": null,
+     "return_7d": 0.2236,
+     "revenue_driver": "oil production",
+     "signal_rank": 1982,
+     "stock_vs_spy_20d": -0.6539,
+     "ticker": "SOC"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 1,
+  "confidence_score": 0.8972,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.0953,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "AVOID",
+  "quantiles": {
+   "downside_q10": -0.1593,
+   "downside_q25": -0.0916,
+   "downside_q50": -0.0482,
+   "downside_q75": -0.0165,
+   "downside_q90": -0.0011,
+   "path_volatility": 0.0133,
+   "risk_reward": 2.8047,
+   "uncertainty": 0.3082,
+   "upside_q10": 0.027,
+   "upside_q25": 0.0761,
+   "upside_q50": 0.1351,
+   "upside_q75": 0.2337,
+   "upside_q90": 0.3352
+  },
+  "rank": 846,
+  "rank_score": 0.0921,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0052,
+   "eps_growth_yoy": 0.9202,
+   "pe_ratio": 17.229,
+   "revenue_growth_yoy": 0.2075,
+   "roe": 0.1404
+  },
+  "beta": 0.486,
+  "betaTTM": null,
+  "ceo": "Michael K. Wirth",
+  "companyName": "Chevron Corporation",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Chevron Corporation functions as a global energy and chemicals powerhouse, orchestrating its diverse operations worldwide. The company's business is organized into two primary divisions: Upstream and Downstream. The Upstream segment focuses on the full lifecycle of crude oil and natural gas, from their initial exploration and development to production and subsequent transportation. This also encompasses the processing, liquefaction, transit, and regasification of liquefied natural gas (LNG), as well as pipeline transport of crude oil and the movement, storage, and sale of natural gas. Additionally, this segment manages a facility dedicated to converting natural gas into liquid fuels. In contrast, the Downstream segment is tasked with refining crude oil into a variety of petroleum products. Its activities include the merchandising of crude oil, refined goods, and lubricants, in addition to the creation and distribution of renewable fuels. This division is also responsible for moving crude oil and refined products using a range of methods, including pipelines, ships, motor vehicles, and rail cars. Furthermore, it produces and markets bulk petrochemicals, industrial-grade plastics, and additives for both fuels and lubricants. Beyond these core ventures, Chevron is also involved in financial management, debt financing, insurance underwriting, real estate development, and various technology-driven enterprises. Founded in 1879, the company operated as ChevronTexaco Corporation until it officially became Chevron Corporation in 2005. Its corporate headquarters are situated in San Ramon, California.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NYSE",
+  "fullTimeEmployees": "43039",
+  "industry": "Oil & Gas Integrated",
+  "ipoDate": "1921-06-24",
+  "latest_earnings_date": "2026-10-30",
+  "marketCapTTM": null,
+  "mktCap": 413743831579,
+  "peRatioTTM": null,
+  "price": 212.04,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.143,
+  "revenue_description": "Chevron is a global oil and gas producer with upstream, downstream, and chemicals operations. Revenue is driven by oil and gas production volume and realized commodity prices, with Permian Basin growth and LNG project deliveries as the primary growth vectors.",
+  "revenue_description_themes": [
+   "Permian Basin production growth and unit cost reduction",
+   "LNG and natural gas demand from energy security",
+   "downstream refining margin and chemicals profitability"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Upstream Oil & Gas Production and Royalties",
+    "matched_tags": [
+     "integrated oil major",
+     "Permian Basin and LNG"
+    ],
+    "path": "Energy & Utilities › Energy Value Chain › Upstream Oil & Gas Production and Royalties",
+    "sector": "Energy & Utilities",
+    "segment": "Energy Value Chain"
+   },
+   {
+    "bucket": "Refining, Fuel Marketing & Wholesale Energy Products",
+    "matched_tags": [
+     "refining and chemicals"
+    ],
+    "path": "Energy & Utilities › Energy Value Chain › Refining, Fuel Marketing & Wholesale Energy Products",
+    "sector": "Energy & Utilities",
+    "segment": "Energy Value Chain"
+   }
+  ],
+  "revenue_themes": [
+   "integrated oil major",
+   "Permian Basin and LNG",
+   "refining and chemicals"
+  ],
+  "sector": "Energy",
+  "website": "https://www.chevron.com"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "act_now",
+  "lane_rank": 56,
+  "setup_label": "countertrend",
+  "why_now": "Structural analogs leads the readiness mix (+7.1); countertrend move"
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 64,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Energy",
+    "sector_n": 86,
+    "sector_pct": 79,
+    "universe_n": 1968,
+    "universe_pct": 65,
+    "value": 0.1726
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Energy",
+    "sector_n": 87,
+    "sector_pct": 72,
+    "universe_n": 1791,
+    "universe_pct": 81,
+    "value": 0.9202
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Energy",
+    "sector_n": 86,
+    "sector_pct": 26,
+    "universe_n": 1914,
+    "universe_pct": 27,
+    "value": 0.3058
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Energy",
+    "sector_n": 86,
+    "sector_pct": 40,
+    "universe_n": 1914,
+    "universe_pct": 67,
+    "value": 0.177
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Energy",
+    "sector_n": 68,
+    "sector_pct": 43,
+    "universe_n": 1427,
+    "universe_pct": 58,
+    "value": 17.229
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Energy",
+    "sector_n": 86,
+    "sector_pct": 66,
+    "universe_n": 1742,
+    "universe_pct": 76,
+    "value": 0.2075
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Energy",
+    "sector_n": 86,
+    "sector_pct": 60,
+    "universe_n": 1984,
+    "universe_pct": 64,
+    "value": 0.1404
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Energy",
+    "sector_n": 87,
+    "sector_pct": 77,
+    "universe_n": 1952,
+    "universe_pct": 74,
+    "value": 0.0297
+   }
+  }
+ },
+ "signal_rank": 846,
+ "structural_analogs": {
+  "gp_core_pct": 29.7,
+  "gp_core_ratio": 1.0689,
+  "matches": [
+   {
+    "actual_downside": -0.0721,
+    "actual_return": 0.1047,
+    "actual_upside": 0.1047,
+    "days_in_region": 90,
+    "end_date": "2001-06-05",
+    "end_reason": "reversal",
+    "seq_len": 90,
+    "similarity": 0.5694,
+    "start_date": "2000-11-24",
+    "ticker": "XOM",
+    "total_distance": 0.2815,
+    "trigger_date": "2001-01-08",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2939,
+    "actual_upside": 0.2939,
+    "days_in_region": 95,
+    "end_date": "2019-02-28",
+    "end_reason": "reversal",
+    "seq_len": 95,
+    "similarity": 0.5426,
+    "start_date": "2018-09-27",
+    "ticker": "CQP",
+    "total_distance": 0.3057,
+    "trigger_date": "2018-10-24",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1803,
+    "actual_return": -0.0537,
+    "actual_upside": 0.0602,
+    "days_in_region": 96,
+    "end_date": "2015-10-22",
+    "end_reason": "reversal",
+    "seq_len": 96,
+    "similarity": 0.5346,
+    "start_date": "2015-01-16",
+    "ticker": "WELL",
+    "total_distance": 0.3131,
+    "trigger_date": "2015-03-10",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.2248,
+    "actual_return": 0.0713,
+    "actual_upside": 0.0713,
+    "days_in_region": 84,
+    "end_date": "2000-02-17",
+    "end_reason": "reversal",
+    "seq_len": 84,
+    "similarity": 0.5343,
+    "start_date": "1999-08-25",
+    "ticker": "CGP",
+    "total_distance": 0.3134,
+    "trigger_date": "1999-09-28",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1214,
+    "actual_return": -0.0165,
+    "actual_upside": 0.0482,
+    "days_in_region": 77,
+    "end_date": "2018-07-06",
+    "end_reason": "reversal",
+    "seq_len": 77,
+    "similarity": 0.5325,
+    "start_date": "2017-11-27",
+    "ticker": "FNV",
+    "total_distance": 0.315,
+    "trigger_date": "2017-12-19",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1105,
+    "actual_return": 0.0008,
+    "actual_upside": 0.1065,
+    "days_in_region": 88,
+    "end_date": "2015-08-20",
+    "end_reason": "reversal",
+    "seq_len": 88,
+    "similarity": 0.5325,
+    "start_date": "2015-01-29",
+    "ticker": "VTR",
+    "total_distance": 0.3151,
+    "trigger_date": "2015-03-10",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.067,
+    "actual_return": 0.0945,
+    "actual_upside": 0.0945,
+    "days_in_region": 89,
+    "end_date": "2018-09-05",
+    "end_reason": "reversal",
+    "seq_len": 89,
+    "similarity": 0.5297,
+    "start_date": "2017-11-14",
+    "ticker": "SRE",
+    "total_distance": 0.3177,
+    "trigger_date": "2017-12-26",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.253,
+    "actual_upside": 0.253,
+    "days_in_region": 84,
+    "end_date": "2002-10-03",
+    "end_reason": "reversal",
+    "seq_len": 84,
+    "similarity": 0.5258,
+    "start_date": "2002-06-19",
+    "ticker": "THC",
+    "total_distance": 0.3214,
+    "trigger_date": "2002-07-23",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0989,
+    "actual_return": 0.0097,
+    "actual_upside": 0.1056,
+    "days_in_region": 98,
+    "end_date": "2015-08-17",
+    "end_reason": "reversal",
+    "seq_len": 98,
+    "similarity": 0.5258,
+    "start_date": "2015-01-16",
+    "ticker": "DOC",
+    "total_distance": 0.3214,
+    "trigger_date": "2015-02-12",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0603,
+    "actual_return": 0.1963,
+    "actual_upside": 0.1963,
+    "days_in_region": 89,
+    "end_date": "2018-07-30",
+    "end_reason": "reversal",
+    "seq_len": 89,
+    "similarity": 0.5258,
+    "start_date": "2017-11-30",
+    "ticker": "EE",
+    "total_distance": 0.3214,
+    "trigger_date": "2018-01-11",
+    "trigger_type": "drawdown"
+   }
+  ],
+  "panel": {
+   "edge": 0.0067,
+   "hit_hi": 0.766,
+   "hit_lo": 0.55,
+   "hit_rate": 0.667,
+   "median_final": 0.0713,
+   "median_pain": 0.0912,
+   "n": 30,
+   "n_eff": 30.0,
+   "p25_final": -0.0165,
+   "p_pain_gt5": 0.7,
+   "return_to_pain": 0.641
+  },
+  "stats": {
+   "avg_similarity": 0.491,
+   "avg_trough": 0.0954,
+   "avg_upside": 0.1371,
+   "median_pain": 0.0674,
+   "median_return": 0.0923,
+   "n_matches": 200,
+   "p25_return": -0.0409,
+   "p_pain_gt5": 0.6,
+   "return_to_pain": 1.056,
+   "top5_avg_trough": 0.1197,
+   "top5_avg_upside": 0.1157,
+   "top_similarity": 0.569,
+   "win_rate": 0.695
+  },
+  "total_matches": 200
+ },
+ "ticker": "CVX",
+ "trending": {
+  "acceleration": -0.0064,
+  "avg_vol_20d": 7967035.2457,
+  "base_high_120": 235.52,
+  "breakout_confirmed": 0,
+  "close": 216.13,
+  "momentum_score": 0.6318,
+  "momentum_start": "2026-07-10",
+  "range_20": 0.141,
+  "range_50": 0.1652,
+  "rank": 1126,
+  "rank_down": null,
+  "rank_up": 413,
+  "ret_120": 0.1802,
+  "ret_20": -0.0424,
+  "ret_60": 0.0642,
+  "rundown_score": 0.7255,
+  "score_date": "2026-11-17",
+  "slope_20": -0.0049,
+  "slope_60": 0.0015,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "CVX",
+  "total_score": 0.3406,
+  "trend_ratio": 1.1049,
+  "vcp_detected": 0,
+  "vcp_score": 0.1465
+ }
+}

@@ -1,0 +1,4635 @@
+{
+ "as_of_date": "2026-12-07",
+ "date": "2026-12-07",
+ "groups": [
+  {
+   "description": "Latest-session US small/mid-cap momentum with persistent closing demand.",
+   "filter_funnel": [
+    {
+     "cumulative_passed": 1983,
+     "individual_passed": 1983,
+     "key": "latest_session",
+     "label": "Latest completed session"
+    },
+    {
+     "cumulative_passed": 85,
+     "individual_passed": 85,
+     "key": "return_1d",
+     "label": "1d return 2-8%"
+    },
+    {
+     "cumulative_passed": 44,
+     "individual_passed": 807,
+     "key": "attention",
+     "label": "20d gain shock >=6%"
+    },
+    {
+     "cumulative_passed": 34,
+     "individual_passed": 1440,
+     "key": "market_cap",
+     "label": "Market cap $0.3B-$20B"
+    },
+    {
+     "cumulative_passed": 28,
+     "individual_passed": 1581,
+     "key": "dollar_volume",
+     "label": "20d ADV >=$10M"
+    },
+    {
+     "cumulative_passed": 15,
+     "individual_passed": 710,
+     "key": "volume_ratio",
+     "label": "1d volume ratio >=1.0x"
+    },
+    {
+     "cumulative_passed": 15,
+     "individual_passed": 1679,
+     "key": "turnover",
+     "label": "Turnover 0.5-20%"
+    },
+    {
+     "cumulative_passed": 2,
+     "individual_passed": 216,
+     "key": "hot_sector",
+     "label": "Sector 5d return >0"
+    },
+    {
+     "cumulative_passed": 2,
+     "individual_passed": 869,
+     "key": "above_200d",
+     "label": "Above 200d MA"
+    }
+   ],
+   "filtered_size": 2,
+   "filters": [
+    "latest completed session",
+    "2% <= return_1d <= 8%",
+    "max daily gain in 20d >= 6%",
+    "$0.3B <= market cap <= $20B",
+    "20d ADV >= $10M",
+    "volume ratio 1d >= 1.0x",
+    "0.5% <= turnover <= 20%",
+    "sector return 5d > 0",
+    "above_200d_ma = 1"
+   ],
+   "formula": "S11 = 0.15 R1 + 0.10 R5 + 0.15 VolumeRatio1 + 0.10 TurnoverFit + 0.15 ClosePosition + 0.10 LowUpperWick + 0.15 SpikeRecency + 0.10 SectorRank",
+   "id": "g11",
+   "label": "G11",
+   "name": "Overnight Momentum",
+   "result_columns": [
+    "return_1d",
+    "return_5d",
+    "max_return_20d",
+    "days_since_attention_gain_20d",
+    "volume_ratio_1d",
+    "turnover_ratio",
+    "dollar_volume_20d_avg",
+    "close_position",
+    "upper_shadow_pct",
+    "sector_return_5d",
+    "sector_rank_20d",
+    "stock_vs_sector_1d",
+    "above_200d_ma",
+    "market_cap_m"
+   ],
+   "row_count": 2,
+   "rows": [
+    {
+     "above_200d_ma": 1.0,
+     "biopharma_downranked": false,
+     "close_position": 0.7514,
+     "days_since_attention_gain_20d": 3.0,
+     "description_tags": [
+      "Heart transplant gene expression testing",
+      "Kidney transplant dd-cfDNA testing",
+      "Histocompatibility and HLA testing"
+     ],
+     "dollar_volume_20d_avg": 80095478.9502,
+     "exchange": "NASDAQ",
+     "market_cap_m": 4400.6075,
+     "max_return_20d": 0.1007,
+     "rank": 1,
+     "return_1d": 0.0279,
+     "return_5d": 0.0854,
+     "revenue_driver": "Heart transplant gene expression testing",
+     "score": 0.825,
+     "sector_rank_20d": 0.3636,
+     "sector_return_5d": 0.0087,
+     "signal_rank": 1248,
+     "stock_vs_sector_1d": 0.038,
+     "ticker": "CDNA",
+     "turnover_ratio": 0.0399,
+     "upper_shadow_pct": 0.2486,
+     "volume_ratio_1d": 2.1464
+    },
+    {
+     "above_200d_ma": 1.0,
+     "biopharma_downranked": false,
+     "close_position": 0.7091,
+     "days_since_attention_gain_20d": 1.0,
+     "description_tags": [
+      "patient intake software",
+      "healthcare payment processing",
+      "life sciences patient engagement"
+     ],
+     "dollar_volume_20d_avg": 10133166.5831,
+     "exchange": "NYSE",
+     "market_cap_m": 696.3149,
+     "max_return_20d": 0.0747,
+     "rank": 2,
+     "return_1d": 0.0424,
+     "return_5d": -0.0602,
+     "revenue_driver": "patient intake software",
+     "score": 0.675,
+     "sector_rank_20d": 0.3636,
+     "sector_return_5d": 0.0087,
+     "signal_rank": 1189,
+     "stock_vs_sector_1d": 0.0526,
+     "ticker": "PHR",
+     "turnover_ratio": 0.0194,
+     "upper_shadow_pct": 0.2909,
+     "volume_ratio_1d": 1.4196
+    }
+   ],
+   "score_components": [
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "return_1d",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "return_5d",
+     "weight": 0.1
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "volume_ratio_1d",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "_turnover_fit",
+     "weight": 0.1
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "close_position",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": -1,
+     "key": "upper_shadow_pct",
+     "weight": 0.1
+    },
+    {
+     "condition": null,
+     "direction": -1,
+     "key": "days_since_attention_gain_20d",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": -1,
+     "key": "sector_rank_20d",
+     "weight": 0.1
+    }
+   ],
+   "universe_size": 1992
+  },
+  {
+   "description": "Breaking out near 52-week highs with trend confirmation; smoother trends rank higher.",
+   "filtered_size": 64,
+   "filters": [
+    "return_20d > 8%",
+    "return_60d (126d fallback) > 15%",
+    "above_200d_ma = 1",
+    "price_vs_high_52w >= 0.95"
+   ],
+   "formula": "S2 = 0.35 R20 + 0.25 R60 + 0.15 Near52WHigh + 0.10 VolumeRatio5 + 0.15 Smooth60",
+   "id": "g2",
+   "label": "G2",
+   "name": "Recent Momentum",
+   "result_columns": [
+    "return_20d",
+    "return_60d",
+    "return_126d",
+    "price_vs_high_52w",
+    "volume_ratio_5d",
+    "trend_smoothness_60",
+    "market_cap_m"
+   ],
+   "row_count": 64,
+   "rows": [
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "AI-native endpoint security",
+      "autonomous cybersecurity platform",
+      "extended detection and response"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 10739.0227,
+     "price_vs_high_52w": 1.0,
+     "rank": 1,
+     "return_126d": 1.0457,
+     "return_20d": 0.48,
+     "return_60d": 0.6314,
+     "revenue_driver": "AI-native endpoint security",
+     "score": 0.8504,
+     "signal_rank": 1134,
+     "ticker": "S",
+     "trend_smoothness_60": 3.7811,
+     "volume_ratio_5d": 1.761
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "urban apparel retail",
+      "lifestyle fashion brand",
+      "omnichannel retail"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1754.5518,
+     "price_vs_high_52w": 0.9997,
+     "rank": 2,
+     "return_126d": 0.616,
+     "return_20d": 0.25,
+     "return_60d": 0.6548,
+     "revenue_driver": "urban apparel retail",
+     "score": 0.7859,
+     "signal_rank": 1682,
+     "ticker": "UPBD",
+     "trend_smoothness_60": 5.2069,
+     "volume_ratio_5d": 0.9469
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "enterprise cybersecurity SaaS",
+      "vulnerability management platform",
+      "exposure management"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 6468.4448,
+     "price_vs_high_52w": 0.966,
+     "rank": 3,
+     "return_126d": 0.9666,
+     "return_20d": 0.2865,
+     "return_60d": 0.8001,
+     "revenue_driver": "enterprise cybersecurity SaaS",
+     "score": 0.7383,
+     "signal_rank": 1484,
+     "ticker": "TENB",
+     "trend_smoothness_60": 4.6632,
+     "volume_ratio_5d": 1.1344
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "application delivery controllers",
+      "load balancing software",
+      "ddos protection hardware"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 2629.4752,
+     "price_vs_high_52w": 0.962,
+     "rank": 4,
+     "return_126d": 0.1833,
+     "return_20d": 0.4806,
+     "return_60d": 0.4818,
+     "revenue_driver": "application delivery controllers",
+     "score": 0.7086,
+     "signal_rank": 1810,
+     "ticker": "ATEN",
+     "trend_smoothness_60": 3.9627,
+     "volume_ratio_5d": 1.5535
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "government consulting",
+      "cyber programs",
+      "analytics and engineering"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 12822.7287,
+     "price_vs_high_52w": 1.0,
+     "rank": 5,
+     "return_126d": 0.3342,
+     "return_20d": 0.2385,
+     "return_60d": 0.3928,
+     "revenue_driver": "government consulting",
+     "score": 0.7051,
+     "signal_rank": 905,
+     "ticker": "BAH",
+     "trend_smoothness_60": 3.4547,
+     "volume_ratio_5d": 1.6105
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "expedition cruise travel",
+      "adventure tourism experiences",
+      "eco-tourism voyages"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2239.8624,
+     "price_vs_high_52w": 0.9968,
+     "rank": 6,
+     "return_126d": 0.8901,
+     "return_20d": 0.1898,
+     "return_60d": 0.575,
+     "revenue_driver": "expedition cruise travel",
+     "score": 0.7,
+     "signal_rank": 847,
+     "ticker": "LIND",
+     "trend_smoothness_60": 3.3023,
+     "volume_ratio_5d": 1.8659
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "digital product analytics SaaS",
+      "product experimentation platform",
+      "behavioral data platform"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2015.2145,
+     "price_vs_high_52w": 0.9929,
+     "rank": 7,
+     "return_126d": 1.7127,
+     "return_20d": 0.1647,
+     "return_60d": 0.5449,
+     "revenue_driver": "digital product analytics SaaS",
+     "score": 0.6898,
+     "signal_rank": 873,
+     "ticker": "AMPL",
+     "trend_smoothness_60": 5.1761,
+     "volume_ratio_5d": 1.2956
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "IT consulting",
+      "digital transformation services",
+      "AI/ML engineering services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1261.8984,
+     "price_vs_high_52w": 1.0,
+     "rank": 8,
+     "return_126d": 1.2998,
+     "return_20d": 0.1359,
+     "return_60d": 0.8647,
+     "revenue_driver": "IT consulting",
+     "score": 0.6809,
+     "signal_rank": 1337,
+     "ticker": "GDYN",
+     "trend_smoothness_60": 3.9017,
+     "volume_ratio_5d": 1.2264
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cloud content management",
+      "collaboration software",
+      "workflow automation"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 7026.7657,
+     "price_vs_high_52w": 0.9787,
+     "rank": 9,
+     "return_126d": 0.8478,
+     "return_20d": 0.1695,
+     "return_60d": 0.4536,
+     "revenue_driver": "cloud content management",
+     "score": 0.6594,
+     "signal_rank": 1022,
+     "ticker": "BOX",
+     "trend_smoothness_60": 5.6916,
+     "volume_ratio_5d": 1.7009
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "economic litigation consulting",
+      "expert witness services",
+      "management consulting"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1531.3739,
+     "price_vs_high_52w": 0.9922,
+     "rank": 10,
+     "return_126d": 0.6078,
+     "return_20d": 0.1807,
+     "return_60d": 0.4416,
+     "revenue_driver": "economic litigation consulting",
+     "score": 0.6406,
+     "signal_rank": 1271,
+     "ticker": "CRAI",
+     "trend_smoothness_60": 7.1872,
+     "volume_ratio_5d": 0.8486
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "peripheral nerve repair products",
+      "nerve allografts",
+      "nerve conduits"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2907.0697,
+     "price_vs_high_52w": 0.9827,
+     "rank": 11,
+     "return_126d": 0.5203,
+     "return_20d": 0.2601,
+     "return_60d": 0.495,
+     "revenue_driver": "peripheral nerve repair products",
+     "score": 0.6102,
+     "signal_rank": 1753,
+     "ticker": "AXGN",
+     "trend_smoothness_60": 3.1101,
+     "volume_ratio_5d": 0.8504
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "network security",
+      "cloud security",
+      "security operations software"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 317232.58,
+     "price_vs_high_52w": 0.9754,
+     "rank": 12,
+     "return_126d": 0.7089,
+     "return_20d": 0.4502,
+     "return_60d": 0.3765,
+     "revenue_driver": "network security",
+     "score": 0.5992,
+     "signal_rank": 1657,
+     "ticker": "PANW",
+     "trend_smoothness_60": 2.4854,
+     "volume_ratio_5d": 1.1751
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "private lte spectrum licensing to utilities",
+      "utility grid communications infrastructure",
+      "cbrs band wireless access"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2075.5281,
+     "price_vs_high_52w": 0.9638,
+     "rank": 13,
+     "return_126d": 0.6741,
+     "return_20d": 0.4913,
+     "return_60d": 0.3494,
+     "revenue_driver": "private lte spectrum licensing to utilities",
+     "score": 0.5641,
+     "signal_rank": 1538,
+     "ticker": "ATEX",
+     "trend_smoothness_60": 1.5624,
+     "volume_ratio_5d": 1.1736
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cloud security platform",
+      "vulnerability management",
+      "compliance and risk management"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 8328.3791,
+     "price_vs_high_52w": 0.9526,
+     "rank": 14,
+     "return_126d": 1.1055,
+     "return_20d": 0.2198,
+     "return_60d": 0.5455,
+     "revenue_driver": "cloud security platform",
+     "score": 0.5437,
+     "signal_rank": 1417,
+     "ticker": "QLYS",
+     "trend_smoothness_60": 3.3536,
+     "volume_ratio_5d": 0.9143
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "restaurant meals",
+      "gift shop merchandise",
+      "highway location advantage"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1645.5736,
+     "price_vs_high_52w": 0.9609,
+     "rank": 15,
+     "return_126d": 1.1543,
+     "return_20d": 0.1372,
+     "return_60d": 0.4895,
+     "revenue_driver": "restaurant meals",
+     "score": 0.5266,
+     "signal_rank": 993,
+     "ticker": "CBRL",
+     "trend_smoothness_60": 4.1258,
+     "volume_ratio_5d": 1.4102
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "e-signature software",
+      "contract lifecycle management",
+      "digital transaction management"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 17618.1241,
+     "price_vs_high_52w": 0.9964,
+     "rank": 16,
+     "return_126d": 0.9055,
+     "return_20d": 0.1334,
+     "return_60d": 0.3398,
+     "revenue_driver": "e-signature software",
+     "score": 0.5227,
+     "signal_rank": 794,
+     "ticker": "DOCU",
+     "trend_smoothness_60": 3.4092,
+     "volume_ratio_5d": 1.8445
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "engineering consulting",
+      "failure analysis",
+      "litigation support services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4629.5136,
+     "price_vs_high_52w": 0.9868,
+     "rank": 17,
+     "return_126d": 0.5798,
+     "return_20d": 0.1045,
+     "return_60d": 0.3807,
+     "revenue_driver": "engineering consulting",
+     "score": 0.518,
+     "signal_rank": 1698,
+     "ticker": "EXPO",
+     "trend_smoothness_60": 7.3238,
+     "volume_ratio_5d": 1.1179
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "theme park admissions",
+      "streaming subscriptions",
+      "media advertising and licensing"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 237336.3197,
+     "price_vs_high_52w": 1.0,
+     "rank": 18,
+     "return_126d": 0.3446,
+     "return_20d": 0.1387,
+     "return_60d": 0.2477,
+     "revenue_driver": "theme park admissions",
+     "score": 0.516,
+     "signal_rank": 1992,
+     "ticker": "DIS",
+     "trend_smoothness_60": 4.6099,
+     "volume_ratio_5d": 1.0076
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "prestige and mass fragrances",
+      "color cosmetics",
+      "skin and body care"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3900.7963,
+     "price_vs_high_52w": 0.9802,
+     "rank": 19,
+     "return_126d": 1.299,
+     "return_20d": 0.1012,
+     "return_60d": 0.6519,
+     "revenue_driver": "prestige and mass fragrances",
+     "score": 0.5094,
+     "signal_rank": 1534,
+     "ticker": "COTY",
+     "trend_smoothness_60": 5.9011,
+     "volume_ratio_5d": 0.8755
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "surgical instruments",
+      "anesthesia consumables",
+      "vascular catheters"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 7478.5087,
+     "price_vs_high_52w": 1.0,
+     "rank": 20,
+     "return_126d": 0.2845,
+     "return_20d": 0.1216,
+     "return_60d": 0.2919,
+     "revenue_driver": "surgical instruments",
+     "score": 0.5043,
+     "signal_rank": 1185,
+     "ticker": "TFX",
+     "trend_smoothness_60": 5.7307,
+     "volume_ratio_5d": 0.9097
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "government IT solutions",
+      "defense engineering",
+      "mission support"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7515.0,
+     "price_vs_high_52w": 0.9843,
+     "rank": 21,
+     "return_126d": 0.4753,
+     "return_20d": 0.1415,
+     "return_60d": 0.2856,
+     "revenue_driver": "government IT solutions",
+     "score": 0.5039,
+     "signal_rank": 566,
+     "ticker": "SAIC",
+     "trend_smoothness_60": 3.4358,
+     "volume_ratio_5d": 1.8055
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "thyroid eye disease therapy",
+      "anti-IGF-1R antibodies",
+      "rare ophthalmic disease pipeline"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3721.2836,
+     "price_vs_high_52w": 1.0,
+     "rank": 22,
+     "return_126d": 1.4787,
+     "return_20d": 0.3686,
+     "return_60d": 0.8357,
+     "revenue_driver": "thyroid eye disease therapy",
+     "score": 0.4995,
+     "signal_rank": 1789,
+     "ticker": "VRDN",
+     "trend_smoothness_60": 5.9375,
+     "volume_ratio_5d": 0.8643
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "bioprocessing consumables",
+      "chromatography resins",
+      "filtration systems"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 25321.4004,
+     "price_vs_high_52w": 1.0,
+     "rank": 23,
+     "return_126d": 1.9989,
+     "return_20d": 0.2442,
+     "return_60d": 1.082,
+     "revenue_driver": "bioprocessing consumables",
+     "score": 0.4952,
+     "signal_rank": 1518,
+     "ticker": "REPL",
+     "trend_smoothness_60": 4.4048,
+     "volume_ratio_5d": 1.1802
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "franchise royalties",
+      "company-operated restaurants",
+      "quick service franchising"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5899.4474,
+     "price_vs_high_52w": 0.9979,
+     "rank": 24,
+     "return_126d": 0.4377,
+     "return_20d": 0.189,
+     "return_60d": 0.27,
+     "revenue_driver": "franchise royalties",
+     "score": 0.4922,
+     "signal_rank": 1707,
+     "ticker": "WEN",
+     "trend_smoothness_60": 2.3869,
+     "volume_ratio_5d": 1.0627
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cross-border receivables SaaS",
+      "education payment processing",
+      "healthcare revenue cycle software"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2877.6782,
+     "price_vs_high_52w": 0.9872,
+     "rank": 25,
+     "return_126d": 0.7241,
+     "return_20d": 0.1094,
+     "return_60d": 0.3391,
+     "revenue_driver": "cross-border receivables SaaS",
+     "score": 0.4906,
+     "signal_rank": 871,
+     "ticker": "FLYW",
+     "trend_smoothness_60": 4.2805,
+     "volume_ratio_5d": 1.4388
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "Heart transplant gene expression testing",
+      "Kidney transplant dd-cfDNA testing",
+      "Histocompatibility and HLA testing"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4400.6075,
+     "price_vs_high_52w": 0.9671,
+     "rank": 26,
+     "return_126d": 2.8979,
+     "return_20d": 0.0891,
+     "return_60d": 0.7023,
+     "revenue_driver": "Heart transplant gene expression testing",
+     "score": 0.4797,
+     "signal_rank": 1248,
+     "ticker": "CDNA",
+     "trend_smoothness_60": 4.4405,
+     "volume_ratio_5d": 1.4346
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "hypoglycemia therapeutics",
+      "endocrine disorder therapeutics",
+      "rare disease therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3126.0082,
+     "price_vs_high_52w": 0.9947,
+     "rank": 27,
+     "return_126d": 2.0192,
+     "return_20d": 0.2395,
+     "return_60d": 1.5289,
+     "revenue_driver": "hypoglycemia therapeutics",
+     "score": 0.4791,
+     "signal_rank": 1321,
+     "ticker": "XERS",
+     "trend_smoothness_60": 9.2503,
+     "volume_ratio_5d": 0.8772
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "ambulatory surgery center operations",
+      "surgical hospital services",
+      "physician partnership management"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3382.2933,
+     "price_vs_high_52w": 0.97,
+     "rank": 28,
+     "return_126d": 0.8874,
+     "return_20d": 0.1272,
+     "return_60d": 0.8185,
+     "revenue_driver": "ambulatory surgery center operations",
+     "score": 0.4703,
+     "signal_rank": 594,
+     "ticker": "SGRY",
+     "trend_smoothness_60": 3.7741,
+     "volume_ratio_5d": 0.4403
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "mission support",
+      "engineering and integration",
+      "cybersecurity solutions"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 15876.4032,
+     "price_vs_high_52w": 1.0,
+     "rank": 29,
+     "return_126d": 0.3851,
+     "return_20d": 0.1765,
+     "return_60d": 0.1576,
+     "revenue_driver": "mission support",
+     "score": 0.4652,
+     "signal_rank": 1254,
+     "ticker": "CACI",
+     "trend_smoothness_60": 1.7594,
+     "volume_ratio_5d": 1.4204
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "fuel dispenser technology",
+      "fleet telematics systems",
+      "vehicle service equipment"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 6667.345,
+     "price_vs_high_52w": 0.9927,
+     "rank": 30,
+     "return_126d": 0.6174,
+     "return_20d": 0.0881,
+     "return_60d": 0.4283,
+     "revenue_driver": "fuel dispenser technology",
+     "score": 0.4516,
+     "signal_rank": 783,
+     "ticker": "VNT",
+     "trend_smoothness_60": 5.9768,
+     "volume_ratio_5d": 0.9649
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "uniform rental services",
+      "workwear laundry operations",
+      "facility apparel programs"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 2130.9707,
+     "price_vs_high_52w": 0.9776,
+     "rank": 31,
+     "return_126d": 0.297,
+     "return_20d": 0.138,
+     "return_60d": 0.246,
+     "revenue_driver": "uniform rental services",
+     "score": 0.4422,
+     "signal_rank": 499,
+     "ticker": "VSTS",
+     "trend_smoothness_60": 3.5513,
+     "volume_ratio_5d": 1.8054
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "glaucoma surgical devices",
+      "corneal cross-linking",
+      "ophthalmic drug delivery"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 15515.4909,
+     "price_vs_high_52w": 1.0,
+     "rank": 32,
+     "return_126d": 1.215,
+     "return_20d": 0.2038,
+     "return_60d": 0.6152,
+     "revenue_driver": "glaucoma surgical devices",
+     "score": 0.4385,
+     "signal_rank": 793,
+     "ticker": "GKOS",
+     "trend_smoothness_60": 3.9109,
+     "volume_ratio_5d": 1.1027
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "IT hardware reseller",
+      "technology solutions provider",
+      "cloud infrastructure services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 23960.9038,
+     "price_vs_high_52w": 1.0,
+     "rank": 33,
+     "return_126d": 0.3652,
+     "return_20d": 0.1722,
+     "return_60d": 0.1967,
+     "revenue_driver": "IT hardware reseller",
+     "score": 0.434,
+     "signal_rank": 1217,
+     "ticker": "CDW",
+     "trend_smoothness_60": 1.9758,
+     "volume_ratio_5d": 0.9642
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "C. difficile infection drug",
+      "gonorrhea antibiotic candidate",
+      "broad-spectrum antibiotic pipeline"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5302.2953,
+     "price_vs_high_52w": 0.9807,
+     "rank": 34,
+     "return_126d": 1.0191,
+     "return_20d": 0.7446,
+     "return_60d": 0.6234,
+     "revenue_driver": "C. difficile infection drug",
+     "score": 0.4247,
+     "signal_rank": 1989,
+     "ticker": "SMMT",
+     "trend_smoothness_60": 1.289,
+     "volume_ratio_5d": 1.3413
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "discount variety retail",
+      "consumables merchandising",
+      "fixed-price retail"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 30137.6173,
+     "price_vs_high_52w": 0.971,
+     "rank": 35,
+     "return_126d": 0.3945,
+     "return_20d": 0.1451,
+     "return_60d": 0.2708,
+     "revenue_driver": "discount variety retail",
+     "score": 0.4109,
+     "signal_rank": 1375,
+     "ticker": "DLTR",
+     "trend_smoothness_60": 3.9003,
+     "volume_ratio_5d": 0.8987
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "corporate restructuring advisory",
+      "forensic accounting and litigation consulting",
+      "strategic communications"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 6542.9332,
+     "price_vs_high_52w": 0.9907,
+     "rank": 36,
+     "return_126d": 0.3354,
+     "return_20d": 0.0828,
+     "return_60d": 0.4311,
+     "revenue_driver": "corporate restructuring advisory",
+     "score": 0.4102,
+     "signal_rank": 1370,
+     "ticker": "FCN",
+     "trend_smoothness_60": 5.0289,
+     "volume_ratio_5d": 0.9498
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "quick-lube oil change services",
+      "automotive lubricants",
+      "preventive car maintenance"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 5028.6038,
+     "price_vs_high_52w": 0.9814,
+     "rank": 37,
+     "return_126d": 0.0923,
+     "return_20d": 0.1353,
+     "return_60d": 0.2936,
+     "revenue_driver": "quick-lube oil change services",
+     "score": 0.3992,
+     "signal_rank": 1191,
+     "ticker": "VVV",
+     "trend_smoothness_60": 3.4844,
+     "volume_ratio_5d": 0.8708
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "wireless smart speakers",
+      "home theater systems",
+      "connected audio hardware"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2286.9838,
+     "price_vs_high_52w": 0.9927,
+     "rank": 38,
+     "return_126d": 0.2714,
+     "return_20d": 0.159,
+     "return_60d": 0.2579,
+     "revenue_driver": "wireless smart speakers",
+     "score": 0.3969,
+     "signal_rank": 1336,
+     "ticker": "SONO",
+     "trend_smoothness_60": 2.6386,
+     "volume_ratio_5d": 0.8251
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "biopharma sample management",
+      "lab automation systems",
+      "genomics sequencing"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2242.0125,
+     "price_vs_high_52w": 0.9797,
+     "rank": 39,
+     "return_126d": 1.1466,
+     "return_20d": 0.2449,
+     "return_60d": 0.5802,
+     "revenue_driver": "biopharma sample management",
+     "score": 0.3928,
+     "signal_rank": 789,
+     "ticker": "AZTA",
+     "trend_smoothness_60": 4.5499,
+     "volume_ratio_5d": 0.6769
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "property insurance premiums",
+      "casualty insurance premiums",
+      "investment income"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4521.7712,
+     "price_vs_high_52w": 1.0,
+     "rank": 40,
+     "return_126d": 0.5977,
+     "return_20d": 0.0958,
+     "return_60d": 0.2765,
+     "revenue_driver": "property insurance premiums",
+     "score": 0.3824,
+     "signal_rank": 756,
+     "ticker": "PLMR",
+     "trend_smoothness_60": 4.1081,
+     "volume_ratio_5d": 0.8858
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "programmatic advertising SSP",
+      "publisher ad monetization",
+      "CTV ad technology"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4345.352,
+     "price_vs_high_52w": 1.0,
+     "rank": 41,
+     "return_126d": 1.0677,
+     "return_20d": 0.1044,
+     "return_60d": 0.2726,
+     "revenue_driver": "programmatic advertising SSP",
+     "score": 0.3777,
+     "signal_rank": 1496,
+     "ticker": "MGNI",
+     "trend_smoothness_60": 1.8002,
+     "volume_ratio_5d": 1.2013
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "passenger ticket sales",
+      "ancillary fee revenue",
+      "cargo and mail revenue"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1889.7444,
+     "price_vs_high_52w": 0.965,
+     "rank": 42,
+     "return_126d": 0.3823,
+     "return_20d": 0.1144,
+     "return_60d": 0.4733,
+     "revenue_driver": "passenger ticket sales",
+     "score": 0.3766,
+     "signal_rank": 1322,
+     "ticker": "ULCC",
+     "trend_smoothness_60": 2.7499,
+     "volume_ratio_5d": 0.9579
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "workers compensation claims management",
+      "medical bill review software",
+      "third party administration"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4680.3885,
+     "price_vs_high_52w": 0.977,
+     "rank": 43,
+     "return_126d": 0.5252,
+     "return_20d": 0.0982,
+     "return_60d": 0.3185,
+     "revenue_driver": "workers compensation claims management",
+     "score": 0.3727,
+     "signal_rank": 914,
+     "ticker": "CRVL",
+     "trend_smoothness_60": 7.6355,
+     "volume_ratio_5d": 0.8619
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "neurology therapeutics",
+      "Alzheimer's disease drugs",
+      "multiple sclerosis treatments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 43275.623,
+     "price_vs_high_52w": 0.957,
+     "rank": 44,
+     "return_126d": 0.5315,
+     "return_20d": 0.1878,
+     "return_60d": 0.3585,
+     "revenue_driver": "neurology therapeutics",
+     "score": 0.3516,
+     "signal_rank": 1420,
+     "ticker": "BIIB",
+     "trend_smoothness_60": 4.6589,
+     "volume_ratio_5d": 1.6202
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "autologous cell therapies",
+      "knee cartilage repair",
+      "severe burn treatments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3142.6684,
+     "price_vs_high_52w": 0.9857,
+     "rank": 45,
+     "return_126d": 0.7372,
+     "return_20d": 0.1377,
+     "return_60d": 0.6208,
+     "revenue_driver": "autologous cell therapies",
+     "score": 0.3417,
+     "signal_rank": 1722,
+     "ticker": "VCEL",
+     "trend_smoothness_60": 4.6128,
+     "volume_ratio_5d": 0.7989
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "immunology biologics",
+      "ophthalmology therapeutics",
+      "monoclonal antibodies"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 106920.6249,
+     "price_vs_high_52w": 1.0,
+     "rank": 46,
+     "return_126d": 0.6934,
+     "return_20d": 0.1447,
+     "return_60d": 0.3247,
+     "revenue_driver": "immunology biologics",
+     "score": 0.3368,
+     "signal_rank": 1695,
+     "ticker": "REGN",
+     "trend_smoothness_60": 3.8963,
+     "volume_ratio_5d": 1.0926
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "liquefied natural gas export",
+      "LNG tolling contracts",
+      "natural gas processing"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 68995.7316,
+     "price_vs_high_52w": 0.9705,
+     "rank": 47,
+     "return_126d": 0.3548,
+     "return_20d": 0.1533,
+     "return_60d": 0.1517,
+     "revenue_driver": "liquefied natural gas export",
+     "score": 0.3336,
+     "signal_rank": 1047,
+     "ticker": "LNG",
+     "trend_smoothness_60": 1.6108,
+     "volume_ratio_5d": 1.4604
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "ophthalmology drug development",
+      "wet age-related macular degeneration",
+      "diabetic retinopathy treatments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 30863.3264,
+     "price_vs_high_52w": 0.9608,
+     "rank": 48,
+     "return_126d": 2.9298,
+     "return_20d": 0.1718,
+     "return_60d": 2.5379,
+     "revenue_driver": "ophthalmology drug development",
+     "score": 0.3309,
+     "signal_rank": 1388,
+     "ticker": "KOD",
+     "trend_smoothness_60": 3.2116,
+     "volume_ratio_5d": 0.8793
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "data protection software",
+      "cyber resilience platform",
+      "cloud backup and recovery"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7674.5607,
+     "price_vs_high_52w": 0.9655,
+     "rank": 49,
+     "return_126d": 0.4256,
+     "return_20d": 0.0991,
+     "return_60d": 0.3381,
+     "revenue_driver": "data protection software",
+     "score": 0.3273,
+     "signal_rank": 1369,
+     "ticker": "CVLT",
+     "trend_smoothness_60": 3.3116,
+     "volume_ratio_5d": 1.2031
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "eeg monitoring systems",
+      "acute care neuro diagnostics",
+      "brain monitoring disposables"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1091.3643,
+     "price_vs_high_52w": 0.9807,
+     "rank": 50,
+     "return_126d": 0.6218,
+     "return_20d": 0.1064,
+     "return_60d": 0.245,
+     "revenue_driver": "eeg monitoring systems",
+     "score": 0.3117,
+     "signal_rank": 1497,
+     "ticker": "CBLL",
+     "trend_smoothness_60": 3.4,
+     "volume_ratio_5d": 0.9764
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "global advertising agency",
+      "media buying",
+      "marketing and PR"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 29711.2018,
+     "price_vs_high_52w": 1.0,
+     "rank": 51,
+     "return_126d": 0.258,
+     "return_20d": 0.0934,
+     "return_60d": 0.1953,
+     "revenue_driver": "global advertising agency",
+     "score": 0.3035,
+     "signal_rank": 1489,
+     "ticker": "OMC",
+     "trend_smoothness_60": 3.614,
+     "volume_ratio_5d": 0.9317
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "Building envelope materials",
+      "Commercial roofing systems",
+      "Architectural sealants and coatings"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 17294.3897,
+     "price_vs_high_52w": 0.9834,
+     "rank": 52,
+     "return_126d": 0.2242,
+     "return_20d": 0.1015,
+     "return_60d": 0.2346,
+     "revenue_driver": "Building envelope materials",
+     "score": 0.2953,
+     "signal_rank": 904,
+     "ticker": "CSL",
+     "trend_smoothness_60": 3.3383,
+     "volume_ratio_5d": 1.0248
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "generic drug sales",
+      "specialty pharmaceutical sales",
+      "biosimilar sales"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7183.1946,
+     "price_vs_high_52w": 0.974,
+     "rank": 53,
+     "return_126d": 0.6667,
+     "return_20d": 0.1346,
+     "return_60d": 0.3433,
+     "revenue_driver": "generic drug sales",
+     "score": 0.2934,
+     "signal_rank": 1202,
+     "ticker": "AMRX",
+     "trend_smoothness_60": 4.5916,
+     "volume_ratio_5d": 1.2402
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "enterprise SaaS platform",
+      "business process automation",
+      "workflow automation software"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3901.3161,
+     "price_vs_high_52w": 0.9923,
+     "rank": 54,
+     "return_126d": 0.9661,
+     "return_20d": 0.0891,
+     "return_60d": 0.2791,
+     "revenue_driver": "enterprise SaaS platform",
+     "score": 0.2906,
+     "signal_rank": 606,
+     "ticker": "INTA",
+     "trend_smoothness_60": 2.8903,
+     "volume_ratio_5d": 1.0524
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "antisense oligonucleotides",
+      "rare genetic disease medicine",
+      "RNA therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2098.4786,
+     "price_vs_high_52w": 0.958,
+     "rank": 55,
+     "return_126d": 0.2669,
+     "return_20d": 0.3843,
+     "return_60d": 0.2656,
+     "revenue_driver": "antisense oligonucleotides",
+     "score": 0.2855,
+     "signal_rank": 1769,
+     "ticker": "STOK",
+     "trend_smoothness_60": 1.6466,
+     "volume_ratio_5d": 1.3065
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "commercial truck leasing",
+      "dedicated contract carriage",
+      "contract logistics"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 11945.1317,
+     "price_vs_high_52w": 0.9776,
+     "rank": 56,
+     "return_126d": 0.0919,
+     "return_20d": 0.1106,
+     "return_60d": 0.2159,
+     "revenue_driver": "commercial truck leasing",
+     "score": 0.282,
+     "signal_rank": 919,
+     "ticker": "R",
+     "trend_smoothness_60": 3.0711,
+     "volume_ratio_5d": 1.0686
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "therapeutic drug pipeline",
+      "partner licensing revenue",
+      "grant and funding income"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 49125.0011,
+     "price_vs_high_52w": 0.978,
+     "rank": 57,
+     "return_126d": 0.5514,
+     "return_20d": 0.4152,
+     "return_60d": 0.1743,
+     "revenue_driver": "therapeutic drug pipeline",
+     "score": 0.2695,
+     "signal_rank": 1917,
+     "ticker": "PRAX",
+     "trend_smoothness_60": 1.0779,
+     "volume_ratio_5d": 1.1304
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "home services SaaS",
+      "contractor lead gen",
+      "home insurance platform"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2271.6862,
+     "price_vs_high_52w": 0.9753,
+     "rank": 58,
+     "return_126d": 1.277,
+     "return_20d": 0.0998,
+     "return_60d": 0.3191,
+     "revenue_driver": "home services SaaS",
+     "score": 0.2633,
+     "signal_rank": 368,
+     "ticker": "PRCH",
+     "trend_smoothness_60": 2.973,
+     "volume_ratio_5d": 0.7842
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "precision genetic medicines",
+      "orphan drug development",
+      "small molecule therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 69221.0728,
+     "price_vs_high_52w": 0.9855,
+     "rank": 59,
+     "return_126d": 0.3329,
+     "return_20d": 0.2088,
+     "return_60d": 0.2396,
+     "revenue_driver": "precision genetic medicines",
+     "score": 0.2625,
+     "signal_rank": 1469,
+     "ticker": "BBIO",
+     "trend_smoothness_60": 2.6189,
+     "volume_ratio_5d": 0.9027
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "genomic testing",
+      "diagnostic products and testing",
+      "biomarker-driven clinical trials"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4831.8472,
+     "price_vs_high_52w": 1.0,
+     "rank": 60,
+     "return_126d": 0.8952,
+     "return_20d": 0.1312,
+     "return_60d": 0.3079,
+     "revenue_driver": "genomic testing",
+     "score": 0.2388,
+     "signal_rank": 825,
+     "ticker": "ADPT",
+     "trend_smoothness_60": 2.744,
+     "volume_ratio_5d": 0.7966
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "biologics contract manufacturing",
+      "cell therapy manufacturing",
+      "fill-finish services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3901.4651,
+     "price_vs_high_52w": 0.9653,
+     "rank": 61,
+     "return_126d": 0.6929,
+     "return_20d": 0.0924,
+     "return_60d": 0.4281,
+     "revenue_driver": "biologics contract manufacturing",
+     "score": 0.2297,
+     "signal_rank": 470,
+     "ticker": "AVPT",
+     "trend_smoothness_60": 5.5173,
+     "volume_ratio_5d": 0.9508
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "aluminum foil and wraps",
+      "plastic trash and storage bags",
+      "foodservice disposable products"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5487.5097,
+     "price_vs_high_52w": 0.9599,
+     "rank": 62,
+     "return_126d": 0.1621,
+     "return_20d": 0.0821,
+     "return_60d": 0.1995,
+     "revenue_driver": "aluminum foil and wraps",
+     "score": 0.2234,
+     "signal_rank": 443,
+     "ticker": "REYN",
+     "trend_smoothness_60": 5.1226,
+     "volume_ratio_5d": 1.152
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "vacation ownership resorts",
+      "travel club memberships",
+      "timeshare exchange services"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 11907.4675,
+     "price_vs_high_52w": 0.9553,
+     "rank": 63,
+     "return_126d": 0.1501,
+     "return_20d": 0.0871,
+     "return_60d": 0.227,
+     "revenue_driver": "vacation ownership resorts",
+     "score": 0.1836,
+     "signal_rank": 1001,
+     "ticker": "TNL",
+     "trend_smoothness_60": 3.4589,
+     "volume_ratio_5d": 1.1516
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "veterinary pharmaceuticals",
+      "animal vaccines",
+      "veterinary parasiticides"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 13922.1013,
+     "price_vs_high_52w": 1.0,
+     "rank": 64,
+     "return_126d": 0.1833,
+     "return_20d": 0.0886,
+     "return_60d": 0.2093,
+     "revenue_driver": "veterinary pharmaceuticals",
+     "score": 0.1835,
+     "signal_rank": 1637,
+     "ticker": "ELAN",
+     "trend_smoothness_60": 3.0822,
+     "volume_ratio_5d": 1.3411
+    }
+   ],
+   "score_components": [
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "return_20d",
+     "weight": 0.35
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "_ret60",
+     "weight": 0.25
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "price_vs_high_52w",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "volume_ratio_5d",
+     "weight": 0.1
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "trend_smoothness_60",
+     "weight": 0.15
+    }
+   ],
+   "universe_size": 1500
+  },
+  {
+   "description": "Deeply off the 3-year peak and turning up over both 20d and 60d.",
+   "filtered_size": 41,
+   "filters": [
+    "vs_peak_3y < -40%",
+    "return_20d > 3%",
+    "return_60d (126d fallback) > 0"
+   ],
+   "formula": "S6 = 0.35 PeakDistance + 0.40 Bounce + 0.25 Stability",
+   "id": "g6",
+   "label": "G6",
+   "name": "Turnaround",
+   "result_columns": [
+    "vs_peak_3y",
+    "return_20d",
+    "return_60d",
+    "return_126d",
+    "return_252d",
+    "volatility_20d",
+    "market_cap_m"
+   ],
+   "row_count": 41,
+   "rows": [
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "indirect tax software",
+      "sales tax automation",
+      "tax determination engine"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1446.8564,
+     "rank": 1,
+     "return_126d": 0.4485,
+     "return_20d": 0.0948,
+     "return_252d": -0.0386,
+     "return_60d": 0.5253,
+     "revenue_driver": "indirect tax software",
+     "score": 0.8463,
+     "signal_rank": 842,
+     "ticker": "VERX",
+     "volatility_20d": 0.0218,
+     "vs_peak_3y": -0.6828
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "prestige and mass fragrances",
+      "color cosmetics",
+      "skin and body care"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3900.7963,
+     "rank": 2,
+     "return_126d": 1.299,
+     "return_20d": 0.1012,
+     "return_252d": 0.3156,
+     "return_60d": 0.6519,
+     "revenue_driver": "prestige and mass fragrances",
+     "score": 0.7951,
+     "signal_rank": 1534,
+     "ticker": "COTY",
+     "volatility_20d": 0.028,
+     "vs_peak_3y": -0.6637
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "ready-to-drink protein shakes",
+      "protein powder nutrition",
+      "sports nutrition products"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 2070.069,
+     "rank": 3,
+     "return_126d": 1.2127,
+     "return_20d": 0.9083,
+     "return_252d": -0.4426,
+     "return_60d": 0.9125,
+     "revenue_driver": "ready-to-drink protein shakes",
+     "score": 0.7476,
+     "signal_rank": 1506,
+     "ticker": "BRBR",
+     "volatility_20d": 0.0588,
+     "vs_peak_3y": -0.7798
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "company operated restaurant sales",
+      "digital ordering revenue",
+      "catering sales"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 1425.7672,
+     "rank": 4,
+     "return_126d": 0.783,
+     "return_20d": 0.1149,
+     "return_252d": 0.9406,
+     "return_60d": 0.8859,
+     "revenue_driver": "company operated restaurant sales",
+     "score": 0.739,
+     "signal_rank": 1573,
+     "ticker": "SG",
+     "volatility_20d": 0.0517,
+     "vs_peak_3y": -0.6955
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "franchise royalties",
+      "company-operated restaurants",
+      "quick service franchising"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5899.4474,
+     "rank": 5,
+     "return_126d": 0.4377,
+     "return_20d": 0.189,
+     "return_252d": 0.1347,
+     "return_60d": 0.27,
+     "revenue_driver": "franchise royalties",
+     "score": 0.6756,
+     "signal_rank": 1707,
+     "ticker": "WEN",
+     "volatility_20d": 0.0199,
+     "vs_peak_3y": -0.5257
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "airport vehicle rental",
+      "fleet management",
+      "commercial truck rental"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 30597.4038,
+     "rank": 6,
+     "return_126d": -0.2277,
+     "return_20d": 0.164,
+     "return_252d": 0.0334,
+     "return_60d": 0.1362,
+     "revenue_driver": "airport vehicle rental",
+     "score": 0.6659,
+     "signal_rank": 1838,
+     "ticker": "CAR",
+     "volatility_20d": 0.0332,
+     "vs_peak_3y": -0.8063
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "civil infrastructure construction",
+      "residential construction",
+      "government-funded construction"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3972.4423,
+     "rank": 7,
+     "return_126d": 0.5035,
+     "return_20d": 0.0669,
+     "return_252d": -0.3384,
+     "return_60d": 0.3217,
+     "revenue_driver": "civil infrastructure construction",
+     "score": 0.6268,
+     "signal_rank": 1766,
+     "ticker": "KD",
+     "volatility_20d": 0.0266,
+     "vs_peak_3y": -0.6
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cable broadband operator",
+      "mobile MVNO service",
+      "commercial internet services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 20708.0282,
+     "rank": 8,
+     "return_126d": 0.2104,
+     "return_20d": 0.3553,
+     "return_252d": -0.1998,
+     "return_60d": 0.0978,
+     "revenue_driver": "cable broadband operator",
+     "score": 0.6232,
+     "signal_rank": 1854,
+     "ticker": "CHTR",
+     "volatility_20d": 0.0413,
+     "vs_peak_3y": -0.6255
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "federal solutions",
+      "critical infrastructure",
+      "cybersecurity"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 6056.0294,
+     "rank": 9,
+     "return_126d": -0.0166,
+     "return_20d": 0.163,
+     "return_252d": -0.3267,
+     "return_60d": 0.2431,
+     "revenue_driver": "federal solutions",
+     "score": 0.6061,
+     "signal_rank": 1434,
+     "ticker": "PSN",
+     "volatility_20d": 0.0226,
+     "vs_peak_3y": -0.4981
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "virtual economy",
+      "developer revenue sharing",
+      "advertising platform"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 42238.1475,
+     "rank": 10,
+     "return_126d": 0.5252,
+     "return_20d": 0.3083,
+     "return_252d": -0.3226,
+     "return_60d": 0.4176,
+     "revenue_driver": "virtual economy",
+     "score": 0.6024,
+     "signal_rank": 1947,
+     "ticker": "RBLX",
+     "volatility_20d": 0.0451,
+     "vs_peak_3y": -0.5444
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "CRM and sales automation SaaS",
+      "enterprise marketing platform",
+      "customer engagement platform"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3126.5741,
+     "rank": 11,
+     "return_126d": 0.4901,
+     "return_20d": 0.0951,
+     "return_252d": -0.2435,
+     "return_60d": 0.3863,
+     "revenue_driver": "CRM and sales automation SaaS",
+     "score": 0.5915,
+     "signal_rank": 1762,
+     "ticker": "KVYO",
+     "volatility_20d": 0.0287,
+     "vs_peak_3y": -0.5389
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "commercial mortgage origination",
+      "loan servicing fees",
+      "investment sales advisory"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 1510.0571,
+     "rank": 12,
+     "return_126d": -0.144,
+     "return_20d": 0.1352,
+     "return_252d": -0.3065,
+     "return_60d": 0.0938,
+     "revenue_driver": "commercial mortgage origination",
+     "score": 0.5902,
+     "signal_rank": 1495,
+     "ticker": "WD",
+     "volatility_20d": 0.0267,
+     "vs_peak_3y": -0.6189
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "customer experience outsourcing",
+      "BPO digital services",
+      "contact center operations"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2050.7456,
+     "rank": 13,
+     "return_126d": 0.2031,
+     "return_20d": 0.0864,
+     "return_252d": -0.1088,
+     "return_60d": 0.1664,
+     "revenue_driver": "customer experience outsourcing",
+     "score": 0.5902,
+     "signal_rank": 1648,
+     "ticker": "CNXC",
+     "volatility_20d": 0.0368,
+     "vs_peak_3y": -0.6846
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "fitness energy drinks",
+      "functional beverages",
+      "liquid supplements"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 9200.3466,
+     "rank": 14,
+     "return_126d": 0.2746,
+     "return_20d": 0.1098,
+     "return_252d": -0.1634,
+     "return_60d": 0.3112,
+     "revenue_driver": "fitness energy drinks",
+     "score": 0.5866,
+     "signal_rank": 1825,
+     "ticker": "CELH",
+     "volatility_20d": 0.0424,
+     "vs_peak_3y": -0.6287
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "digital engineering services",
+      "IT consulting",
+      "custom software development"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 9117.3047,
+     "rank": 15,
+     "return_126d": 0.7064,
+     "return_20d": 0.036,
+     "return_252d": -0.1809,
+     "return_60d": 0.3997,
+     "revenue_driver": "digital engineering services",
+     "score": 0.5695,
+     "signal_rank": 1661,
+     "ticker": "EPAM",
+     "volatility_20d": 0.0204,
+     "vs_peak_3y": -0.4754
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "government consulting",
+      "cyber programs",
+      "analytics and engineering"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 12822.7287,
+     "rank": 16,
+     "return_126d": 0.3342,
+     "return_20d": 0.2385,
+     "return_252d": 0.206,
+     "return_60d": 0.3928,
+     "revenue_driver": "government consulting",
+     "score": 0.4841,
+     "signal_rank": 905,
+     "ticker": "BAH",
+     "volatility_20d": 0.0309,
+     "vs_peak_3y": -0.4317
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "real estate information services",
+      "property data analytics",
+      "real estate marketing platform"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 14087.8765,
+     "rank": 17,
+     "return_126d": -0.0045,
+     "return_20d": 0.0881,
+     "return_252d": -0.5125,
+     "return_60d": 0.0913,
+     "revenue_driver": "real estate information services",
+     "score": 0.4683,
+     "signal_rank": 1363,
+     "ticker": "CSGP",
+     "volatility_20d": 0.0318,
+     "vs_peak_3y": -0.6599
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "interventional medical devices",
+      "cardiac rhythm management",
+      "endoscopic surgical instruments"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 65523.9364,
+     "rank": 18,
+     "return_126d": -0.0924,
+     "return_20d": 0.0339,
+     "return_252d": -0.5477,
+     "return_60d": 0.0284,
+     "revenue_driver": "interventional medical devices",
+     "score": 0.4671,
+     "signal_rank": 1464,
+     "ticker": "BSX",
+     "volatility_20d": 0.0181,
+     "vs_peak_3y": -0.5913
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "premium imported beer",
+      "Corona and Modelo distribution",
+      "premium wine and spirits"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 25481.1964,
+     "rank": 19,
+     "return_126d": 0.0395,
+     "return_20d": 0.0313,
+     "return_252d": 0.0607,
+     "return_60d": 0.1957,
+     "revenue_driver": "premium imported beer",
+     "score": 0.4537,
+     "signal_rank": 900,
+     "ticker": "STZ",
+     "volatility_20d": 0.0146,
+     "vs_peak_3y": -0.4618
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "gene therapy programs",
+      "cell therapy platforms",
+      "licensing revenue"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1498.116,
+     "rank": 20,
+     "return_126d": -0.0543,
+     "return_20d": 0.3002,
+     "return_252d": -0.2433,
+     "return_60d": 0.3155,
+     "revenue_driver": "gene therapy programs",
+     "score": 0.4529,
+     "signal_rank": 1274,
+     "ticker": "PRCT",
+     "volatility_20d": 0.038,
+     "vs_peak_3y": -0.7304
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "rare disease therapeutics",
+      "gene therapy platform",
+      "rare disease commercial portfolio"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1859.1311,
+     "rank": 21,
+     "return_126d": -0.1075,
+     "return_20d": 0.2489,
+     "return_252d": -0.4726,
+     "return_60d": 0.3476,
+     "revenue_driver": "rare disease therapeutics",
+     "score": 0.4463,
+     "signal_rank": 1709,
+     "ticker": "RARE",
+     "volatility_20d": 0.0316,
+     "vs_peak_3y": -0.6754
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "virtual school enrollment",
+      "online K-12 education",
+      "career learning programs"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3635.0339,
+     "rank": 22,
+     "return_126d": -0.1432,
+     "return_20d": 0.1051,
+     "return_252d": 0.3582,
+     "return_60d": 0.0107,
+     "revenue_driver": "virtual school enrollment",
+     "score": 0.4427,
+     "signal_rank": 1126,
+     "ticker": "LRN",
+     "volatility_20d": 0.019,
+     "vs_peak_3y": -0.5119
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "rooftop HVAC units",
+      "data center cooling",
+      "air handling systems"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 6653.9873,
+     "rank": 23,
+     "return_126d": -0.3827,
+     "return_20d": 0.4252,
+     "return_252d": -0.0614,
+     "return_60d": 0.0215,
+     "revenue_driver": "rooftop HVAC units",
+     "score": 0.3939,
+     "signal_rank": 1545,
+     "ticker": "AAON",
+     "volatility_20d": 0.0577,
+     "vs_peak_3y": -0.4502
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "HR outsourcing for SMBs",
+      "payroll and benefits administration",
+      "workforce management"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 1938.7397,
+     "rank": 24,
+     "return_126d": 0.481,
+     "return_20d": 0.0321,
+     "return_252d": 0.4307,
+     "return_60d": 0.0348,
+     "revenue_driver": "HR outsourcing for SMBs",
+     "score": 0.3902,
+     "signal_rank": 546,
+     "ticker": "NSP",
+     "volatility_20d": 0.0237,
+     "vs_peak_3y": -0.567
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "children's apparel wholesale",
+      "OshKosh and Carter's brands",
+      "direct retail stores"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 1208.9802,
+     "rank": 25,
+     "return_126d": -0.153,
+     "return_20d": 0.0362,
+     "return_252d": 0.0631,
+     "return_60d": 0.09,
+     "revenue_driver": "children's apparel wholesale",
+     "score": 0.3817,
+     "signal_rank": 304,
+     "ticker": "CRI",
+     "volatility_20d": 0.0339,
+     "vs_peak_3y": -0.6227
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "fast-casual restaurant sales",
+      "digital orders",
+      "new unit openings"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 50854.8119,
+     "rank": 26,
+     "return_126d": 0.314,
+     "return_20d": 0.117,
+     "return_252d": 0.1262,
+     "return_60d": 0.0624,
+     "revenue_driver": "fast-casual restaurant sales",
+     "score": 0.3732,
+     "signal_rank": 1250,
+     "ticker": "CMG",
+     "volatility_20d": 0.0193,
+     "vs_peak_3y": -0.439
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "RV interior components",
+      "marine building products",
+      "manufactured housing supply"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2797.5133,
+     "rank": 27,
+     "return_126d": -0.0118,
+     "return_20d": 0.067,
+     "return_252d": -0.2141,
+     "return_60d": 0.1454,
+     "revenue_driver": "RV interior components",
+     "score": 0.3707,
+     "signal_rank": 1290,
+     "ticker": "PATK",
+     "volatility_20d": 0.0197,
+     "vs_peak_3y": -0.4232
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "affordable color cosmetics",
+      "mass beauty retail",
+      "value skincare products"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 7142.7235,
+     "rank": 28,
+     "return_126d": 1.2909,
+     "return_20d": 0.0313,
+     "return_252d": 0.4674,
+     "return_60d": 0.2359,
+     "revenue_driver": "affordable color cosmetics",
+     "score": 0.3439,
+     "signal_rank": 1579,
+     "ticker": "ELF",
+     "volatility_20d": 0.0315,
+     "vs_peak_3y": -0.4506
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "fast-casual restaurant sales",
+      "company-operated restaurants",
+      "restaurant traffic"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 7077.4657,
+     "rank": 29,
+     "return_126d": -0.1711,
+     "return_20d": 0.0316,
+     "return_252d": 0.12,
+     "return_60d": 0.092,
+     "revenue_driver": "fast-casual restaurant sales",
+     "score": 0.328,
+     "signal_rank": 1553,
+     "ticker": "CAVA",
+     "volatility_20d": 0.0374,
+     "vs_peak_3y": -0.5956
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "frozen beverages and slushies",
+      "soft pretzels and churros",
+      "frozen novelties"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1794.0632,
+     "rank": 30,
+     "return_126d": 0.227,
+     "return_20d": 0.0325,
+     "return_252d": 0.017,
+     "return_60d": 0.1136,
+     "revenue_driver": "frozen beverages and slushies",
+     "score": 0.328,
+     "signal_rank": 1360,
+     "ticker": "JJSF",
+     "volatility_20d": 0.0265,
+     "vs_peak_3y": -0.4819
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "plasma-derived immunoglobulin therapies",
+      "intravenous immunoglobulin products",
+      "hepatitis B immune globulin"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3129.6737,
+     "rank": 31,
+     "return_126d": 0.6315,
+     "return_20d": 0.033,
+     "return_252d": -0.3461,
+     "return_60d": 0.4247,
+     "revenue_driver": "plasma-derived immunoglobulin therapies",
+     "score": 0.3227,
+     "signal_rank": 319,
+     "ticker": "ADMA",
+     "volatility_20d": 0.0227,
+     "vs_peak_3y": -0.4635
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "HVAC controls & thermostats",
+      "residential security systems",
+      "HVAC & security distribution"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3200.9067,
+     "rank": 32,
+     "return_126d": -0.2888,
+     "return_20d": 0.1021,
+     "return_252d": -0.3758,
+     "return_60d": 0.1188,
+     "revenue_driver": "HVAC controls & thermostats",
+     "score": 0.3195,
+     "signal_rank": 1425,
+     "ticker": "REZI",
+     "volatility_20d": 0.053,
+     "vs_peak_3y": -0.5196
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "CRM and sales automation SaaS",
+      "IT service management SaaS",
+      "customer support helpdesk software"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3116.9886,
+     "rank": 33,
+     "return_126d": 0.3411,
+     "return_20d": 0.0421,
+     "return_252d": 0.0016,
+     "return_60d": 0.0614,
+     "revenue_driver": "CRM and sales automation SaaS",
+     "score": 0.3134,
+     "signal_rank": 524,
+     "ticker": "FRSH",
+     "volatility_20d": 0.026,
+     "vs_peak_3y": -0.4845
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "organ preservation",
+      "transplant consumables",
+      "organ transport systems"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3228.076,
+     "rank": 34,
+     "return_126d": 0.3278,
+     "return_20d": 0.0705,
+     "return_252d": -0.3186,
+     "return_60d": 0.1494,
+     "revenue_driver": "organ preservation",
+     "score": 0.3134,
+     "signal_rank": 1699,
+     "ticker": "TMDX",
+     "volatility_20d": 0.0369,
+     "vs_peak_3y": -0.4636
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "writing instruments",
+      "outdoor recreation gear",
+      "small kitchen appliances"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2728.992,
+     "rank": 35,
+     "return_126d": 0.5463,
+     "return_20d": 0.1901,
+     "return_252d": 0.7642,
+     "return_60d": 0.1128,
+     "revenue_driver": "writing instruments",
+     "score": 0.3134,
+     "signal_rank": 812,
+     "ticker": "NWL",
+     "volatility_20d": 0.0499,
+     "vs_peak_3y": -0.4402
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "generic injectables",
+      "specialty injectable",
+      "inhalation drugs"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1352.8269,
+     "rank": 36,
+     "return_126d": 0.5183,
+     "return_20d": 0.0333,
+     "return_252d": 0.0843,
+     "return_60d": 0.238,
+     "revenue_driver": "generic injectables",
+     "score": 0.3051,
+     "signal_rank": 184,
+     "ticker": "AMPH",
+     "volatility_20d": 0.0258,
+     "vs_peak_3y": -0.536
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "therapeutic drug pipeline",
+      "licensing partnerships",
+      "grant funding"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3620.5431,
+     "rank": 37,
+     "return_126d": 0.0954,
+     "return_20d": 0.1934,
+     "return_252d": -0.1696,
+     "return_60d": 0.0016,
+     "revenue_driver": "therapeutic drug pipeline",
+     "score": 0.2985,
+     "signal_rank": 1834,
+     "ticker": "VKTX",
+     "volatility_20d": 0.0513,
+     "vs_peak_3y": -0.6611
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "veterinary medicine",
+      "animal health diagnostics",
+      "livestock vaccines"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 36718.5408,
+     "rank": 38,
+     "return_126d": 0.0572,
+     "return_20d": 0.0494,
+     "return_252d": -0.308,
+     "return_60d": 0.1418,
+     "revenue_driver": "veterinary medicine",
+     "score": 0.2963,
+     "signal_rank": 682,
+     "ticker": "ZTS",
+     "volatility_20d": 0.0223,
+     "vs_peak_3y": -0.5836
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "clinical-stage biotechnology",
+      "engineered cell therapy",
+      "oncology therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2644.9632,
+     "rank": 39,
+     "return_126d": 0.7133,
+     "return_20d": 0.1454,
+     "return_252d": 1.7335,
+     "return_60d": 0.0211,
+     "revenue_driver": "clinical-stage biotechnology",
+     "score": 0.2612,
+     "signal_rank": 1101,
+     "ticker": "VOR",
+     "volatility_20d": 0.0289,
+     "vs_peak_3y": -0.5736
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "dermatological OTC brands",
+      "women's health OTC brands",
+      "gastrointestinal and throat care"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 2414.7785,
+     "rank": 40,
+     "return_126d": 0.0524,
+     "return_20d": 0.1685,
+     "return_252d": -0.1638,
+     "return_60d": 0.0696,
+     "revenue_driver": "dermatological OTC brands",
+     "score": 0.2502,
+     "signal_rank": 1206,
+     "ticker": "PBH",
+     "volatility_20d": 0.0251,
+     "vs_peak_3y": -0.4363
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "inhaled insulin",
+      "inhaled therapeutics",
+      "diabetes therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1265.1284,
+     "rank": 41,
+     "return_126d": 0.2153,
+     "return_20d": 0.0564,
+     "return_252d": -0.2785,
+     "return_60d": 0.0987,
+     "revenue_driver": "inhaled insulin",
+     "score": 0.1617,
+     "signal_rank": 1665,
+     "ticker": "MNKD",
+     "volatility_20d": 0.0272,
+     "vs_peak_3y": -0.4462
+    }
+   ],
+   "score_components": [
+    {
+     "condition": null,
+     "direction": -1,
+     "key": "vs_peak_3y",
+     "weight": 0.35
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "_bounce",
+     "weight": 0.4
+    },
+    {
+     "condition": null,
+     "direction": -1,
+     "key": "volatility_20d",
+     "weight": 0.25
+    }
+   ],
+   "universe_size": 1500
+  },
+  {
+   "description": "Expensive on earnings or sales, in an uptrend with sustained strength.",
+   "filtered_size": 70,
+   "filters": [
+    "80 < PE < 500; or PE < 0 and PS > 10",
+    "return_252d (126d fallback) > 10%",
+    "above_200d_ma = 1"
+   ],
+   "formula": "S9 = 0.25 PE + 0.25 PS + 0.30 R252 + 0.20 R20",
+   "id": "g9",
+   "label": "G9",
+   "name": "Narrative Premium",
+   "result_columns": [
+    "pe_ratio",
+    "ps_ratio",
+    "return_252d",
+    "return_126d",
+    "return_20d",
+    "market_cap_m"
+   ],
+   "row_count": 70,
+   "rows": [
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "low power programmable chips",
+      "FPGA semiconductors",
+      "edge AI processors"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 19140.465,
+     "pe_ratio": 427.8442,
+     "ps_ratio": 17.9134,
+     "rank": 1,
+     "return_126d": -0.0208,
+     "return_20d": 0.3324,
+     "return_252d": 0.8453,
+     "revenue_driver": "low power programmable chips",
+     "score": 0.8029,
+     "signal_rank": 1772,
+     "ticker": "LSCC"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "network security and CDN",
+      "SASE platform",
+      "edge developer platform"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 114215.075,
+     "pe_ratio": -359.8911,
+     "ps_ratio": 28.2058,
+     "rank": 2,
+     "return_126d": 0.4621,
+     "return_20d": 0.3481,
+     "return_252d": 0.7747,
+     "revenue_driver": "network security and CDN",
+     "score": 0.7581,
+     "signal_rank": 1793,
+     "ticker": "NET"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "enterprise cybersecurity SaaS",
+      "vulnerability management platform",
+      "exposure management"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 6468.4448,
+     "pe_ratio": 409.8881,
+     "ps_ratio": 5.4469,
+     "rank": 3,
+     "return_126d": 0.9666,
+     "return_20d": 0.2865,
+     "return_252d": 1.0338,
+     "revenue_driver": "enterprise cybersecurity SaaS",
+     "score": 0.7361,
+     "signal_rank": 1484,
+     "ticker": "TENB"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "expedition cruise travel",
+      "adventure tourism experiences",
+      "eco-tourism voyages"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2239.8624,
+     "pe_ratio": 387.5865,
+     "ps_ratio": 2.1114,
+     "rank": 4,
+     "return_126d": 0.8901,
+     "return_20d": 0.1898,
+     "return_252d": 2.3776,
+     "revenue_driver": "expedition cruise travel",
+     "score": 0.7341,
+     "signal_rank": 847,
+     "ticker": "LIND"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "pulsed electric field devices",
+      "aesthetic skin treatment systems",
+      "non-thermal medical tech"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3397.2098,
+     "pe_ratio": -44.225,
+     "ps_ratio": 100.0,
+     "rank": 5,
+     "return_126d": 1.0181,
+     "return_20d": -0.0593,
+     "return_252d": 2.7777,
+     "revenue_driver": "pulsed electric field devices",
+     "score": 0.7119,
+     "signal_rank": 1166,
+     "ticker": "PLSE"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "identity and access management SaaS",
+      "CIAM platform",
+      "zero trust identity"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 35372.4542,
+     "pe_ratio": 94.5788,
+     "ps_ratio": 11.2618,
+     "rank": 6,
+     "return_126d": 0.7864,
+     "return_20d": 0.2374,
+     "return_252d": 1.43,
+     "revenue_driver": "identity and access management SaaS",
+     "score": 0.6264,
+     "signal_rank": 1039,
+     "ticker": "OKTA"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "home services SaaS",
+      "contractor lead gen",
+      "home insurance platform"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2271.6862,
+     "pe_ratio": 211.6883,
+     "ps_ratio": 3.2186,
+     "rank": 7,
+     "return_126d": 1.277,
+     "return_20d": 0.0998,
+     "return_252d": 1.251,
+     "revenue_driver": "home services SaaS",
+     "score": 0.6182,
+     "signal_rank": 368,
+     "ticker": "PRCH"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "RAS/MAPK pathway inhibitors",
+      "precision oncology candidates",
+      "clinical stage oncology"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5330.9485,
+     "pe_ratio": -16.268,
+     "ps_ratio": 100.0,
+     "rank": 8,
+     "return_126d": 0.46,
+     "return_20d": 0.304,
+     "return_252d": 4.8903,
+     "revenue_driver": "RAS/MAPK pathway inhibitors",
+     "score": 0.5723,
+     "signal_rank": 1735,
+     "ticker": "ERAS"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "liquid biopsy tests",
+      "oncology genomic profiling",
+      "cancer screening tests"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 20452.6731,
+     "pe_ratio": -41.6929,
+     "ps_ratio": 15.1214,
+     "rank": 9,
+     "return_126d": 0.2993,
+     "return_20d": 0.0756,
+     "return_252d": 0.4953,
+     "revenue_driver": "liquid biopsy tests",
+     "score": 0.5476,
+     "signal_rank": 1349,
+     "ticker": "GH"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "titanium aerospace materials",
+      "nickel alloys for defense",
+      "specialty metals for medical"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 54273.7035,
+     "pe_ratio": 97.6849,
+     "ps_ratio": 9.5803,
+     "rank": 10,
+     "return_126d": 0.0978,
+     "return_20d": 0.1249,
+     "return_252d": 0.9696,
+     "revenue_driver": "titanium aerospace materials",
+     "score": 0.5413,
+     "signal_rank": 1555,
+     "ticker": "ATI"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "targeted protein degraders",
+      "small molecule therapeutics",
+      "biopharmaceutical research"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 11883.0968,
+     "pe_ratio": -33.7741,
+     "ps_ratio": 86.2895,
+     "rank": 11,
+     "return_126d": 1.2334,
+     "return_20d": 0.2538,
+     "return_252d": 1.4937,
+     "revenue_driver": "targeted protein degraders",
+     "score": 0.528,
+     "signal_rank": 1052,
+     "ticker": "KYMR"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "specialty electronic materials",
+      "water filtration membranes",
+      "protective materials"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 79830.3855,
+     "pe_ratio": 265.2172,
+     "ps_ratio": 11.0186,
+     "rank": 12,
+     "return_126d": 0.117,
+     "return_20d": 0.0747,
+     "return_252d": 0.3181,
+     "revenue_driver": "specialty electronic materials",
+     "score": 0.5271,
+     "signal_rank": 1472,
+     "ticker": "DD"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "IT consulting",
+      "digital transformation services",
+      "AI/ML engineering services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1261.8984,
+     "pe_ratio": 160.7719,
+     "ps_ratio": 2.6184,
+     "rank": 13,
+     "return_126d": 1.2998,
+     "return_20d": 0.1359,
+     "return_252d": 0.5404,
+     "revenue_driver": "IT consulting",
+     "score": 0.5209,
+     "signal_rank": 1337,
+     "ticker": "GDYN"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cardiac ablation devices",
+      "left atrial appendage management devices",
+      "electrophysiology devices"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3058.0927,
+     "pe_ratio": 205.4756,
+     "ps_ratio": 5.5238,
+     "rank": 14,
+     "return_126d": 1.2849,
+     "return_20d": 0.0507,
+     "return_252d": 0.5671,
+     "revenue_driver": "cardiac ablation devices",
+     "score": 0.5129,
+     "signal_rank": 536,
+     "ticker": "ATRC"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "mobile and crawler cranes",
+      "tower cranes",
+      "crane aftermarket parts"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 3737.2952,
+     "pe_ratio": 142.6449,
+     "ps_ratio": 1.5266,
+     "rank": 15,
+     "return_126d": 0.9983,
+     "return_20d": 0.0647,
+     "return_252d": 0.967,
+     "revenue_driver": "mobile and crawler cranes",
+     "score": 0.5125,
+     "signal_rank": 366,
+     "ticker": "MTW"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "digital media platform",
+      "content production and distribution",
+      "online publishing"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2894.3146,
+     "pe_ratio": 320.3447,
+     "ps_ratio": 0.8056,
+     "rank": 16,
+     "return_126d": 0.7826,
+     "return_20d": -0.0137,
+     "return_252d": 1.0427,
+     "revenue_driver": "digital media platform",
+     "score": 0.4959,
+     "signal_rank": 696,
+     "ticker": "STGW"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "AI drug creation platform",
+      "biologic drug design",
+      "pharma research collaborations"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1631.5362,
+     "pe_ratio": -11.5696,
+     "ps_ratio": 100.0,
+     "rank": 17,
+     "return_126d": 0.6565,
+     "return_20d": 0.0669,
+     "return_252d": 1.9088,
+     "revenue_driver": "AI drug creation platform",
+     "score": 0.4854,
+     "signal_rank": 1897,
+     "ticker": "ABSI"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "uniform rental services",
+      "workwear laundry operations",
+      "facility apparel programs"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 2130.9707,
+     "pe_ratio": 92.9581,
+     "ps_ratio": 0.7863,
+     "rank": 18,
+     "return_126d": 0.297,
+     "return_20d": 0.138,
+     "return_252d": 1.4634,
+     "revenue_driver": "uniform rental services",
+     "score": 0.4827,
+     "signal_rank": 499,
+     "ticker": "VSTS"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "zero trust network access",
+      "SASE platform",
+      "cloud-delivered security"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 43671.1333,
+     "pe_ratio": -540.6939,
+     "ps_ratio": 12.0243,
+     "rank": 19,
+     "return_126d": 1.1188,
+     "return_20d": 0.3855,
+     "return_252d": 0.1323,
+     "revenue_driver": "zero trust network access",
+     "score": 0.4781,
+     "signal_rank": 1616,
+     "ticker": "ZS"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "concert promotion",
+      "ticketing platform",
+      "venue operations"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 44437.8363,
+     "pe_ratio": 294.1403,
+     "ps_ratio": 1.5097,
+     "rank": 20,
+     "return_126d": 0.1997,
+     "return_20d": 0.092,
+     "return_252d": 0.3701,
+     "revenue_driver": "concert promotion",
+     "score": 0.4775,
+     "signal_rank": 810,
+     "ticker": "LYV"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "media rights",
+      "race promotion fees",
+      "sponsorship revenue"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 67928.23,
+     "pe_ratio": 207.7316,
+     "ps_ratio": 14.5279,
+     "rank": 21,
+     "return_126d": 0.2778,
+     "return_20d": 0.0439,
+     "return_252d": 0.1901,
+     "revenue_driver": "media rights",
+     "score": 0.4705,
+     "signal_rank": 1265,
+     "ticker": "FWONK"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "glaucoma surgical devices",
+      "corneal cross-linking",
+      "ophthalmic drug delivery"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 15515.4909,
+     "pe_ratio": -61.7109,
+     "ps_ratio": 15.0948,
+     "rank": 22,
+     "return_126d": 1.215,
+     "return_20d": 0.2038,
+     "return_252d": 1.4818,
+     "revenue_driver": "glaucoma surgical devices",
+     "score": 0.4697,
+     "signal_rank": 793,
+     "ticker": "GKOS"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "autoimmune disease therapies",
+      "FcRn targeted biologics",
+      "immunology drug development"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7594.3447,
+     "pe_ratio": -13.7305,
+     "ps_ratio": 100.0,
+     "rank": 23,
+     "return_126d": 0.2166,
+     "return_20d": 0.2273,
+     "return_252d": 0.6355,
+     "revenue_driver": "autoimmune disease therapies",
+     "score": 0.4603,
+     "signal_rank": 1551,
+     "ticker": "IMVT"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "oncology pipeline assets",
+      "targeted cancer therapies",
+      "clinical stage drug candidates"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 6824.3436,
+     "pe_ratio": -27.4332,
+     "ps_ratio": 100.0,
+     "rank": 24,
+     "return_126d": 0.5551,
+     "return_20d": 0.1133,
+     "return_252d": 0.8913,
+     "revenue_driver": "oncology pipeline assets",
+     "score": 0.4569,
+     "signal_rank": 1676,
+     "ticker": "CGON"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "low earth orbit communications",
+      "satellite IoT connectivity",
+      "licensed terrestrial spectrum"
+     ],
+     "exchange": "AMEX",
+     "market_cap_m": 10949.9245,
+     "pe_ratio": -130.5156,
+     "ps_ratio": 38.1519,
+     "rank": 25,
+     "return_126d": 0.0633,
+     "return_20d": 0.0238,
+     "return_252d": 0.2642,
+     "revenue_driver": "low earth orbit communications",
+     "score": 0.4562,
+     "signal_rank": 898,
+     "ticker": "GSAT"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "computational drug discovery",
+      "targeted oncology pipeline",
+      "clinical-stage small molecules"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3334.7153,
+     "pe_ratio": -11.9404,
+     "ps_ratio": 100.0,
+     "rank": 26,
+     "return_126d": 0.4085,
+     "return_20d": 0.0344,
+     "return_252d": 1.405,
+     "revenue_driver": "computational drug discovery",
+     "score": 0.4454,
+     "signal_rank": 1136,
+     "ticker": "RLAY"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "mRNA vaccine platform",
+      "respiratory vaccine portfolio",
+      "personalized oncology therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 100947.8052,
+     "pe_ratio": -35.8519,
+     "ps_ratio": 39.3295,
+     "rank": 27,
+     "return_126d": 4.4284,
+     "return_20d": 0.0165,
+     "return_252d": 9.1369,
+     "revenue_driver": "mRNA vaccine platform",
+     "score": 0.4411,
+     "signal_rank": 1517,
+     "ticker": "MRNA"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "pharmaceutical and biologic drugs",
+      "branded prescription medicine",
+      "drug pipeline"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7915.1599,
+     "pe_ratio": -36.3626,
+     "ps_ratio": 85.1168,
+     "rank": 28,
+     "return_126d": 0.4168,
+     "return_20d": -0.0178,
+     "return_252d": 2.0442,
+     "revenue_driver": "pharmaceutical and biologic drugs",
+     "score": 0.4063,
+     "signal_rank": 1256,
+     "ticker": "SYRE"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cloud data warehousing",
+      "consumption-based analytics platform",
+      "AI data cloud"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 96681.766,
+     "pe_ratio": -99.0507,
+     "ps_ratio": 16.842,
+     "rank": 29,
+     "return_126d": 0.175,
+     "return_20d": 0.0241,
+     "return_252d": 0.2034,
+     "revenue_driver": "cloud data warehousing",
+     "score": 0.4,
+     "signal_rank": 989,
+     "ticker": "SNOW"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "thyroid eye disease therapy",
+      "anti-IGF-1R antibodies",
+      "rare ophthalmic disease pipeline"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3721.2836,
+     "pe_ratio": -7.2637,
+     "ps_ratio": 100.0,
+     "rank": 30,
+     "return_126d": 1.4787,
+     "return_20d": 0.3686,
+     "return_252d": 0.2012,
+     "revenue_driver": "thyroid eye disease therapy",
+     "score": 0.394,
+     "signal_rank": 1789,
+     "ticker": "VRDN"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "specialty surfactants",
+      "polyurethane polyols",
+      "specialty chemical ingredients"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 1500.9968,
+     "pe_ratio": 347.2922,
+     "ps_ratio": 0.6305,
+     "rank": 31,
+     "return_126d": 0.2903,
+     "return_20d": -0.0087,
+     "return_252d": 0.4743,
+     "revenue_driver": "specialty surfactants",
+     "score": 0.3929,
+     "signal_rank": 1006,
+     "ticker": "SCL"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "RAS-targeted cancer therapies",
+      "oncology pipeline assets",
+      "clinical-stage drug candidates"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 35702.3376,
+     "pe_ratio": -21.8251,
+     "ps_ratio": 100.0,
+     "rank": 32,
+     "return_126d": 0.2437,
+     "return_20d": -0.0395,
+     "return_252d": 1.3532,
+     "revenue_driver": "RAS-targeted cancer therapies",
+     "score": 0.3917,
+     "signal_rank": 1679,
+     "ticker": "RVMD"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "data protection software",
+      "cyber resilience platform",
+      "cloud backup and recovery"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7674.5607,
+     "pe_ratio": 92.8213,
+     "ps_ratio": 6.0768,
+     "rank": 33,
+     "return_126d": 0.4256,
+     "return_20d": 0.0991,
+     "return_252d": 0.4344,
+     "revenue_driver": "data protection software",
+     "score": 0.39,
+     "signal_rank": 1369,
+     "ticker": "CVLT"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "engineered antibody therapeutics",
+      "clinical-stage biopharma",
+      "collaboration and licensing revenue"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2763.567,
+     "pe_ratio": -22.0314,
+     "ps_ratio": 12.4766,
+     "rank": 34,
+     "return_126d": 2.3918,
+     "return_20d": 0.0825,
+     "return_252d": 1.1334,
+     "revenue_driver": "engineered antibody therapeutics",
+     "score": 0.3863,
+     "signal_rank": 711,
+     "ticker": "XNCR"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "less-than-truckload shipping",
+      "asset-light logistics",
+      "managed transportation services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2982.4824,
+     "pe_ratio": 103.9845,
+     "ps_ratio": 0.7181,
+     "rank": 35,
+     "return_126d": -0.2029,
+     "return_20d": 0.0358,
+     "return_252d": 0.905,
+     "revenue_driver": "less-than-truckload shipping",
+     "score": 0.3846,
+     "signal_rank": 212,
+     "ticker": "ARCB"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "SMB financial operations SaaS",
+      "B2B payments automation",
+      "accounts payable platform"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 6168.6696,
+     "pe_ratio": 118.6876,
+     "ps_ratio": 3.258,
+     "rank": 36,
+     "return_126d": 0.7527,
+     "return_20d": 0.1752,
+     "return_252d": 0.1694,
+     "revenue_driver": "SMB financial operations SaaS",
+     "score": 0.3825,
+     "signal_rank": 1277,
+     "ticker": "BILL"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "natural gas pipelines",
+      "natural gas processing",
+      "LNG export infrastructure"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 265944.8616,
+     "pe_ratio": 83.815,
+     "ps_ratio": 20.8586,
+     "rank": 37,
+     "return_126d": 0.014,
+     "return_20d": 0.1328,
+     "return_252d": 0.1403,
+     "revenue_driver": "natural gas pipelines",
+     "score": 0.3807,
+     "signal_rank": 1244,
+     "ticker": "WMB"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "outpatient physical therapy",
+      "industrial injury prevention",
+      "occupational therapy"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 1515.2306,
+     "pe_ratio": 249.8319,
+     "ps_ratio": 1.9373,
+     "rank": 38,
+     "return_126d": 0.6258,
+     "return_20d": 0.0017,
+     "return_252d": 0.3062,
+     "revenue_driver": "outpatient physical therapy",
+     "score": 0.3795,
+     "signal_rank": 1471,
+     "ticker": "USPH"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "branded coffee products",
+      "peanut butter and spreads",
+      "pet food brands"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 28967.473,
+     "pe_ratio": 122.2772,
+     "ps_ratio": 3.0783,
+     "rank": 39,
+     "return_126d": 0.3281,
+     "return_20d": 0.0353,
+     "return_252d": 0.3569,
+     "revenue_driver": "branded coffee products",
+     "score": 0.3779,
+     "signal_rank": 1020,
+     "ticker": "SJM"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "genomic testing",
+      "diagnostic products and testing",
+      "biomarker-driven clinical trials"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 4831.8472,
+     "pe_ratio": -59.3556,
+     "ps_ratio": 13.683,
+     "rank": 40,
+     "return_126d": 0.8952,
+     "return_20d": 0.1312,
+     "return_252d": 0.8127,
+     "revenue_driver": "genomic testing",
+     "score": 0.3749,
+     "signal_rank": 825,
+     "ticker": "ADPT"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "oncology residual disease testing",
+      "prenatal cell-free dna tests",
+      "hereditary cancer screening"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 41912.0915,
+     "pe_ratio": -319.0877,
+     "ps_ratio": 17.2589,
+     "rank": 41,
+     "return_126d": 0.4226,
+     "return_20d": -0.0225,
+     "return_252d": 0.2546,
+     "revenue_driver": "oncology residual disease testing",
+     "score": 0.359,
+     "signal_rank": 1515,
+     "ticker": "NTRA"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "precision genetic medicines",
+      "orphan drug development",
+      "small molecule therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 69221.0728,
+     "pe_ratio": -23.2664,
+     "ps_ratio": 66.1279,
+     "rank": 42,
+     "return_126d": 0.3329,
+     "return_20d": 0.2088,
+     "return_252d": 0.2012,
+     "revenue_driver": "precision genetic medicines",
+     "score": 0.3577,
+     "signal_rank": 1469,
+     "ticker": "BBIO"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "industrial gas supply",
+      "hydrogen infrastructure",
+      "process gas equipment"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 69900.5658,
+     "pe_ratio": 131.3673,
+     "ps_ratio": 5.3029,
+     "rank": 43,
+     "return_126d": 0.1346,
+     "return_20d": 0.0301,
+     "return_252d": 0.2003,
+     "revenue_driver": "industrial gas supply",
+     "score": 0.3554,
+     "signal_rank": 959,
+     "ticker": "APD"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "antisense oligonucleotides",
+      "rare genetic disease medicine",
+      "RNA therapeutics"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2098.4786,
+     "pe_ratio": -7.1214,
+     "ps_ratio": 54.6449,
+     "rank": 44,
+     "return_126d": 0.2669,
+     "return_20d": 0.3843,
+     "return_252d": 0.1833,
+     "revenue_driver": "antisense oligonucleotides",
+     "score": 0.3549,
+     "signal_rank": 1769,
+     "ticker": "STOK"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "single-cell analysis consumables",
+      "spatial genomics instruments",
+      "single-cell analysis instruments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 6950.0036,
+     "pe_ratio": -114.0,
+     "ps_ratio": 11.1621,
+     "rank": 45,
+     "return_126d": 1.0449,
+     "return_20d": 0.0066,
+     "return_252d": 2.2876,
+     "revenue_driver": "single-cell analysis consumables",
+     "score": 0.3537,
+     "signal_rank": 1705,
+     "ticker": "TXG"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "SMA muscle growth modulators",
+      "anti-myostatin antibody",
+      "neuromuscular disease antibodies"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5491.0368,
+     "pe_ratio": -14.9068,
+     "ps_ratio": 100.0,
+     "rank": 46,
+     "return_126d": 0.229,
+     "return_20d": 0.1468,
+     "return_252d": 0.1909,
+     "revenue_driver": "SMA muscle growth modulators",
+     "score": 0.3517,
+     "signal_rank": 1790,
+     "ticker": "SRRK"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "synthetic dna products",
+      "NGS library preparation",
+      "antibody discovery"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 6651.068,
+     "pe_ratio": -50.5,
+     "ps_ratio": 13.9802,
+     "rank": 47,
+     "return_126d": 0.553,
+     "return_20d": -0.0995,
+     "return_252d": 2.3151,
+     "revenue_driver": "synthetic dna products",
+     "score": 0.3509,
+     "signal_rank": 1893,
+     "ticker": "TWST"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "natural gas production",
+      "oil production",
+      "NGL sales"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 114590.5895,
+     "pe_ratio": 86.7453,
+     "ps_ratio": 12.0947,
+     "rank": 48,
+     "return_126d": 0.0635,
+     "return_20d": 0.0177,
+     "return_252d": 0.4567,
+     "revenue_driver": "natural gas production",
+     "score": 0.3482,
+     "signal_rank": 591,
+     "ticker": "OVV"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "contract research operations",
+      "laboratory animal models",
+      "preclinical safety testing"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 16929.96,
+     "pe_ratio": 421.2795,
+     "ps_ratio": 4.0379,
+     "rank": 49,
+     "return_126d": 0.8451,
+     "return_20d": 0.0192,
+     "return_252d": 0.8692,
+     "revenue_driver": "contract research operations",
+     "score": 0.3481,
+     "signal_rank": 666,
+     "ticker": "CRL"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "gpcr targeted therapies",
+      "licensing revenue",
+      "milestone payments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 2208.7014,
+     "pe_ratio": -39.6406,
+     "ps_ratio": 23.599,
+     "rank": 50,
+     "return_126d": 0.6222,
+     "return_20d": 0.0098,
+     "return_252d": 0.8857,
+     "revenue_driver": "gpcr targeted therapies",
+     "score": 0.3457,
+     "signal_rank": 1219,
+     "ticker": "SEPN"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "RAIN RFID semiconductors",
+      "item-level tracking chips",
+      "RFID reader integrated circuits"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5342.2399,
+     "pe_ratio": -538.3771,
+     "ps_ratio": 13.7107,
+     "rank": 51,
+     "return_126d": 0.3719,
+     "return_20d": 0.0374,
+     "return_252d": 0.1316,
+     "revenue_driver": "RAIN RFID semiconductors",
+     "score": 0.34,
+     "signal_rank": 1461,
+     "ticker": "PI"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "B-cell therapy product sales",
+      "Immunology drug royalties",
+      "Collaboration and licensing revenue"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 10506.6706,
+     "pe_ratio": 115.7097,
+     "ps_ratio": 10.6419,
+     "rank": 52,
+     "return_126d": 0.6161,
+     "return_20d": 0.1061,
+     "return_252d": 1.109,
+     "revenue_driver": "B-cell therapy product sales",
+     "score": 0.337,
+     "signal_rank": 318,
+     "ticker": "TGTX"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "medicare advantage premiums",
+      "pharmacy benefit revenue",
+      "primary care clinics"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 146791.9048,
+     "pe_ratio": 117.9051,
+     "ps_ratio": 0.9658,
+     "rank": 53,
+     "return_126d": 0.2011,
+     "return_20d": -0.0142,
+     "return_252d": 0.6898,
+     "revenue_driver": "medicare advantage premiums",
+     "score": 0.337,
+     "signal_rank": 805,
+     "ticker": "HUM"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "flavor ingredients",
+      "fragrance ingredients",
+      "food ingredients"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 21755.3552,
+     "pe_ratio": 119.5349,
+     "ps_ratio": 2.5587,
+     "rank": 54,
+     "return_126d": 0.1701,
+     "return_20d": 0.0282,
+     "return_252d": 0.2776,
+     "revenue_driver": "flavor ingredients",
+     "score": 0.3359,
+     "signal_rank": 945,
+     "ticker": "IFF"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "enzyme replacement therapies",
+      "small molecule neurotherapeutics",
+      "biotech collaboration revenue"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3539.8896,
+     "pe_ratio": 133.0635,
+     "ps_ratio": 100.0,
+     "rank": 55,
+     "return_126d": 0.1627,
+     "return_20d": 0.132,
+     "return_252d": 0.1298,
+     "revenue_driver": "enzyme replacement therapies",
+     "score": 0.3235,
+     "signal_rank": 1550,
+     "ticker": "DNLI"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "neurology therapeutics",
+      "Alzheimer's disease drugs",
+      "multiple sclerosis treatments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 43275.623,
+     "pe_ratio": 124.3592,
+     "ps_ratio": 3.4769,
+     "rank": 56,
+     "return_126d": 0.5315,
+     "return_20d": 0.1878,
+     "return_252d": 0.621,
+     "revenue_driver": "neurology therapeutics",
+     "score": 0.3213,
+     "signal_rank": 1420,
+     "ticker": "BIIB"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "industrial MRO supplies",
+      "mro distribution",
+      "test and measurement distribution"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1624.9142,
+     "pe_ratio": 142.5739,
+     "ps_ratio": 0.7668,
+     "rank": 57,
+     "return_126d": 0.2796,
+     "return_20d": 0.0043,
+     "return_252d": 0.2866,
+     "revenue_driver": "industrial MRO supplies",
+     "score": 0.312,
+     "signal_rank": 186,
+     "ticker": "DSGR"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "Medicare Advantage plans",
+      "provider enablement platform",
+      "care management services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1676.0048,
+     "pe_ratio": 134.6189,
+     "ps_ratio": 0.7466,
+     "rank": 58,
+     "return_126d": 0.0077,
+     "return_20d": -0.1805,
+     "return_252d": 0.485,
+     "revenue_driver": "Medicare Advantage plans",
+     "score": 0.3007,
+     "signal_rank": 962,
+     "ticker": "CLOV"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "autologous cell therapies",
+      "knee cartilage repair",
+      "severe burn treatments"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3142.6684,
+     "pe_ratio": 94.3518,
+     "ps_ratio": 8.0782,
+     "rank": 59,
+     "return_126d": 0.7372,
+     "return_20d": 0.1377,
+     "return_252d": 0.689,
+     "revenue_driver": "autologous cell therapies",
+     "score": 0.298,
+     "signal_rank": 1722,
+     "ticker": "VCEL"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "industrial fasteners",
+      "mro supplies",
+      "onsite vending and inventory services"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 121783.6589,
+     "pe_ratio": 85.8659,
+     "ps_ratio": 12.9025,
+     "rank": 60,
+     "return_126d": 0.153,
+     "return_20d": 0.0009,
+     "return_252d": 0.2704,
+     "revenue_driver": "industrial fasteners",
+     "score": 0.2977,
+     "signal_rank": 864,
+     "ticker": "FAST"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "earns royalties on partnered products",
+      "milestone payments",
+      "Captisol sales"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 5982.9344,
+     "pe_ratio": 116.2593,
+     "ps_ratio": 25.0264,
+     "rank": 61,
+     "return_126d": 0.2786,
+     "return_20d": -0.0073,
+     "return_252d": 0.6126,
+     "revenue_driver": "earns royalties on partnered products",
+     "score": 0.2893,
+     "signal_rank": 1309,
+     "ticker": "LGND"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "affordable color cosmetics",
+      "mass beauty retail",
+      "value skincare products"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 7142.7235,
+     "pe_ratio": 82.4414,
+     "ps_ratio": 3.3786,
+     "rank": 62,
+     "return_126d": 1.2909,
+     "return_20d": 0.0313,
+     "return_252d": 0.4674,
+     "revenue_driver": "affordable color cosmetics",
+     "score": 0.2875,
+     "signal_rank": 1579,
+     "ticker": "ELF"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "employment background screening",
+      "identity verification services",
+      "criminal background checks"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3978.5278,
+     "pe_ratio": 92.4379,
+     "ps_ratio": 2.3418,
+     "rank": 63,
+     "return_126d": 0.4499,
+     "return_20d": -0.0289,
+     "return_252d": 0.6451,
+     "revenue_driver": "employment background screening",
+     "score": 0.2859,
+     "signal_rank": 303,
+     "ticker": "FA"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "genomic testing",
+      "molecular data services",
+      "immunotherapy biomarker testing"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1356.0371,
+     "pe_ratio": -13.4957,
+     "ps_ratio": 24.0052,
+     "rank": 64,
+     "return_126d": 0.4165,
+     "return_20d": -0.0305,
+     "return_252d": 0.5775,
+     "revenue_driver": "genomic testing",
+     "score": 0.2834,
+     "signal_rank": 578,
+     "ticker": "PSNL"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "laboratory consumables",
+      "liquid chromatography systems",
+      "mass spectrometry systems"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 28681.2942,
+     "pe_ratio": 292.0286,
+     "ps_ratio": 4.8805,
+     "rank": 65,
+     "return_126d": 0.3256,
+     "return_20d": 0.0526,
+     "return_252d": 0.2152,
+     "revenue_driver": "laboratory consumables",
+     "score": 0.278,
+     "signal_rank": 1060,
+     "ticker": "WAT"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "PYRUKYND sales",
+      "pyruvate kinase activators",
+      "rare hematology drugs"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 1908.6172,
+     "pe_ratio": -4.4731,
+     "ps_ratio": 11.7048,
+     "rank": 66,
+     "return_126d": 0.1928,
+     "return_20d": 0.1129,
+     "return_252d": 0.1937,
+     "revenue_driver": "PYRUKYND sales",
+     "score": 0.2474,
+     "signal_rank": 1167,
+     "ticker": "AGIO"
+    },
+    {
+     "biopharma_downranked": true,
+     "description_tags": [
+      "rare disease therapeutics",
+      "obesity pharmacotherapy",
+      "peptide drug development"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 7950.927,
+     "pe_ratio": -29.8069,
+     "ps_ratio": 20.5475,
+     "rank": 67,
+     "return_126d": 0.3866,
+     "return_20d": 0.0611,
+     "return_252d": 0.1272,
+     "revenue_driver": "rare disease therapeutics",
+     "score": 0.2314,
+     "signal_rank": 1381,
+     "ticker": "RYTM"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "cash logistics",
+      "atm cash services",
+      "secure payment handling"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 12829.2534,
+     "pe_ratio": 80.6364,
+     "ps_ratio": 2.0433,
+     "rank": 68,
+     "return_126d": 0.2683,
+     "return_20d": 0.1658,
+     "return_252d": 0.1036,
+     "revenue_driver": "cash logistics",
+     "score": 0.2184,
+     "signal_rank": 1861,
+     "ticker": "BCO"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "acute care hospitals",
+      "behavioral health hospitals",
+      "outpatient surgery centers"
+     ],
+     "exchange": "NASDAQ",
+     "market_cap_m": 3255.8629,
+     "pe_ratio": 93.6939,
+     "ps_ratio": 1.2095,
+     "rank": 69,
+     "return_126d": 0.2363,
+     "return_20d": 0.0839,
+     "return_252d": 0.1029,
+     "revenue_driver": "acute care hospitals",
+     "score": 0.2096,
+     "signal_rank": 1572,
+     "ticker": "PRVA"
+    },
+    {
+     "biopharma_downranked": false,
+     "description_tags": [
+      "supermarkets",
+      "grocery retail",
+      "fuel retail"
+     ],
+     "exchange": "NYSE",
+     "market_cap_m": 255646.0322,
+     "pe_ratio": 83.3538,
+     "ps_ratio": 1.6383,
+     "rank": 70,
+     "return_126d": 0.1169,
+     "return_20d": 0.0387,
+     "return_252d": 0.1137,
+     "revenue_driver": "supermarkets",
+     "score": 0.1566,
+     "signal_rank": 1344,
+     "ticker": "KR"
+    }
+   ],
+   "score_components": [
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "_pe_score",
+     "weight": 0.25
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "ps_ratio",
+     "weight": 0.25
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "_long_return",
+     "weight": 0.3
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "return_20d",
+     "weight": 0.2
+    }
+   ],
+   "universe_size": 1500
+  },
+  {
+   "description": "High-range relative-strength leaders in a stacked EMA uptrend with accelerating quarterly growth.",
+   "filtered_size": 24,
+   "filters": [
+    "close > $10",
+    "20d average daily range >= 4%",
+    "RS rating > 90 (IBD-weighted 12-month return, cross-sectional percentile)",
+    "close > EMA50 and EMA10 > EMA20",
+    "close >= 1.7x 52-week low",
+    "close >= 80% of 52-week high",
+    "latest-quarter EPS YoY >= 25%",
+    "latest-quarter revenue YoY >= 20%"
+   ],
+   "formula": "S13 = 0.35 RS + 0.20 ADR20 + 0.15 EPSq + 0.15 RevQ + 0.15 NearHigh",
+   "id": "g13",
+   "label": "G13",
+   "name": "Growth Leaders",
+   "result_columns": [
+    "rs_rating",
+    "adr_pct_20d",
+    "price_vs_high_52w",
+    "price_vs_low_52w",
+    "ema_10",
+    "ema_20",
+    "ema_50",
+    "eps_growth_yoy_sq",
+    "revenue_growth_yoy_sq",
+    "return_20d",
+    "market_cap_m"
+   ],
+   "row_count": 24,
+   "rows": [
+    {
+     "adr_pct_20d": 0.0576,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "Heart transplant gene expression testing",
+      "Kidney transplant dd-cfDNA testing",
+      "Histocompatibility and HLA testing"
+     ],
+     "ema_10": 81.4063,
+     "ema_20": 79.1571,
+     "ema_50": 72.646,
+     "eps_growth_yoy_sq": 10.0,
+     "exchange": "NASDAQ",
+     "market_cap_m": 4400.6075,
+     "price_vs_high_52w": 0.9671,
+     "price_vs_low_52w": 5.3308,
+     "rank": 1,
+     "return_20d": 0.0891,
+     "revenue_driver": "Heart transplant gene expression testing",
+     "revenue_growth_yoy_sq": 0.3929,
+     "rs_rating": 99.0,
+     "score": 0.7448,
+     "signal_rank": 1248,
+     "ticker": "CDNA"
+    },
+    {
+     "adr_pct_20d": 0.0612,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "outpatient mental health clinics",
+      "psychiatry and therapy services",
+      "telehealth mental health services"
+     ],
+     "ema_10": 14.0873,
+     "ema_20": 13.9553,
+     "ema_50": 13.3999,
+     "eps_growth_yoy_sq": 10.0,
+     "exchange": "NASDAQ",
+     "market_cap_m": 5691.07,
+     "price_vs_high_52w": 1.0,
+     "price_vs_low_52w": 2.3446,
+     "rank": 2,
+     "return_20d": 0.0625,
+     "revenue_driver": "outpatient mental health clinics",
+     "revenue_growth_yoy_sq": 0.253,
+     "rs_rating": 97.0,
+     "score": 0.6521,
+     "signal_rank": 350,
+     "ticker": "LFST"
+    },
+    {
+     "adr_pct_20d": 0.0612,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "AI-native endpoint security",
+      "autonomous cybersecurity platform",
+      "extended detection and response"
+     ],
+     "ema_10": 27.3736,
+     "ema_20": 25.7705,
+     "ema_50": 24.2259,
+     "eps_growth_yoy_sq": 0.3333,
+     "exchange": "NYSE",
+     "market_cap_m": 10739.0227,
+     "price_vs_high_52w": 1.0,
+     "price_vs_low_52w": 2.6985,
+     "rank": 3,
+     "return_20d": 0.48,
+     "revenue_driver": "AI-native endpoint security",
+     "revenue_growth_yoy_sq": 0.2154,
+     "rs_rating": 98.0,
+     "score": 0.5417,
+     "signal_rank": 1134,
+     "ticker": "S"
+    },
+    {
+     "adr_pct_20d": 0.048,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "home services SaaS",
+      "contractor lead gen",
+      "home insurance platform"
+     ],
+     "ema_10": 21.6438,
+     "ema_20": 21.193,
+     "ema_50": 19.7556,
+     "eps_growth_yoy_sq": 2.0,
+     "exchange": "NASDAQ",
+     "market_cap_m": 2271.6862,
+     "price_vs_high_52w": 0.9753,
+     "price_vs_low_52w": 3.3906,
+     "rank": 4,
+     "return_20d": 0.0998,
+     "revenue_driver": "home services SaaS",
+     "revenue_growth_yoy_sq": 0.2183,
+     "rs_rating": 98.0,
+     "score": 0.5396,
+     "signal_rank": 368,
+     "ticker": "PRCH"
+    },
+    {
+     "adr_pct_20d": 0.0678,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "buy now pay later platform fees",
+      "merchant network revenue",
+      "consumer financing revenue"
+     ],
+     "ema_10": 152.1979,
+     "ema_20": 148.9703,
+     "ema_50": 140.9807,
+     "eps_growth_yoy_sq": 0.84,
+     "exchange": "NASDAQ",
+     "market_cap_m": 5439.5483,
+     "price_vs_high_52w": 0.8447,
+     "price_vs_low_52w": 2.8189,
+     "rank": 5,
+     "return_20d": 0.0659,
+     "revenue_driver": "buy now pay later platform fees",
+     "revenue_growth_yoy_sq": 0.4256,
+     "rs_rating": 97.0,
+     "score": 0.5365,
+     "signal_rank": 1193,
+     "ticker": "SEZL"
+    },
+    {
+     "adr_pct_20d": 0.0644,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "industrial manufacturing marketplace",
+      "custom parts fabrication platform",
+      "AI-powered procurement"
+     ],
+     "ema_10": 113.2879,
+     "ema_20": 112.0411,
+     "ema_50": 107.0499,
+     "eps_growth_yoy_sq": 1.1304,
+     "exchange": "NASDAQ",
+     "market_cap_m": 5599.35,
+     "price_vs_high_52w": 0.9186,
+     "price_vs_low_52w": 3.1163,
+     "rank": 6,
+     "return_20d": -0.0213,
+     "revenue_driver": "industrial manufacturing marketplace",
+     "revenue_growth_yoy_sq": 0.3969,
+     "rs_rating": 96.0,
+     "score": 0.4969,
+     "signal_rank": 1119,
+     "ticker": "XMTR"
+    },
+    {
+     "adr_pct_20d": 0.0556,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "specialty apparel retail",
+      "young adult apparel retail",
+      "multi-brand apparel retail"
+     ],
+     "ema_10": 176.3957,
+     "ema_20": 168.7021,
+     "ema_50": 156.6169,
+     "eps_growth_yoy_sq": 1.5986,
+     "exchange": "NYSE",
+     "market_cap_m": 8264.0702,
+     "price_vs_high_52w": 0.9417,
+     "price_vs_low_52w": 2.5536,
+     "rank": 7,
+     "return_20d": 0.2051,
+     "revenue_driver": "specialty apparel retail",
+     "revenue_growth_yoy_sq": 0.2888,
+     "rs_rating": 97.0,
+     "score": 0.4948,
+     "signal_rank": 1352,
+     "ticker": "ANF"
+    },
+    {
+     "adr_pct_20d": 0.0757,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "specialty pharmaceutical sales",
+      "hospital injectable drugs",
+      "rare disease treatments"
+     ],
+     "ema_10": 65.6348,
+     "ema_20": 63.6412,
+     "ema_50": 59.3931,
+     "eps_growth_yoy_sq": 10.0,
+     "exchange": "NASDAQ",
+     "market_cap_m": 1650.3797,
+     "price_vs_high_52w": 0.8528,
+     "price_vs_low_52w": 4.2885,
+     "rank": 8,
+     "return_20d": 0.09,
+     "revenue_driver": "specialty pharmaceutical sales",
+     "revenue_growth_yoy_sq": 1.5791,
+     "rs_rating": 99.0,
+     "score": 0.4756,
+     "signal_rank": 649,
+     "ticker": "ETON"
+    },
+    {
+     "adr_pct_20d": 0.0605,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "low-code development SaaS",
+      "business process automation",
+      "enterprise application platform"
+     ],
+     "ema_10": 55.1272,
+     "ema_20": 53.9151,
+     "ema_50": 49.1439,
+     "eps_growth_yoy_sq": 0.7,
+     "exchange": "NASDAQ",
+     "market_cap_m": 2302.5618,
+     "price_vs_high_52w": 0.934,
+     "price_vs_low_52w": 2.8782,
+     "rank": 9,
+     "return_20d": 0.0442,
+     "revenue_driver": "low-code development SaaS",
+     "revenue_growth_yoy_sq": 0.2547,
+     "rs_rating": 97.0,
+     "score": 0.4635,
+     "signal_rank": 1079,
+     "ticker": "APPN"
+    },
+    {
+     "adr_pct_20d": 0.0453,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "peripheral nerve repair products",
+      "nerve allografts",
+      "nerve conduits"
+     ],
+     "ema_10": 61.3311,
+     "ema_20": 58.1084,
+     "ema_50": 51.9202,
+     "eps_growth_yoy_sq": 3.0,
+     "exchange": "NASDAQ",
+     "market_cap_m": 2907.0697,
+     "price_vs_high_52w": 0.9827,
+     "price_vs_low_52w": 2.2077,
+     "rank": 10,
+     "return_20d": 0.2601,
+     "revenue_driver": "peripheral nerve repair products",
+     "revenue_growth_yoy_sq": 0.2622,
+     "rs_rating": 96.0,
+     "score": 0.4573,
+     "signal_rank": 1753,
+     "ticker": "AXGN"
+    },
+    {
+     "adr_pct_20d": 0.0711,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "mRNA vaccine platform",
+      "respiratory vaccine portfolio",
+      "personalized oncology therapeutics"
+     ],
+     "ema_10": 241.2369,
+     "ema_20": 233.6369,
+     "ema_50": 213.9063,
+     "eps_growth_yoy_sq": 1.7451,
+     "exchange": "NASDAQ",
+     "market_cap_m": 100947.8052,
+     "price_vs_high_52w": 0.9606,
+     "price_vs_low_52w": 9.3282,
+     "rank": 11,
+     "return_20d": 0.0165,
+     "revenue_driver": "mRNA vaccine platform",
+     "revenue_growth_yoy_sq": 0.2923,
+     "rs_rating": 99.0,
+     "score": 0.4562,
+     "signal_rank": 1517,
+     "ticker": "MRNA"
+    },
+    {
+     "adr_pct_20d": 0.0596,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "bioprocessing consumables",
+      "chromatography resins",
+      "filtration systems"
+     ],
+     "ema_10": 24.5402,
+     "ema_20": 22.6557,
+     "ema_50": 19.1263,
+     "eps_growth_yoy_sq": 0.4,
+     "exchange": "NASDAQ",
+     "market_cap_m": 25321.4004,
+     "price_vs_high_52w": 1.0,
+     "price_vs_low_52w": 16.9538,
+     "rank": 12,
+     "return_20d": 0.2442,
+     "revenue_driver": "bioprocessing consumables",
+     "revenue_growth_yoy_sq": 10.0,
+     "rs_rating": 99.0,
+     "score": 0.4437,
+     "signal_rank": 1518,
+     "ticker": "REPL"
+    },
+    {
+     "adr_pct_20d": 0.0476,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "affordable color cosmetics",
+      "mass beauty retail",
+      "value skincare products"
+     ],
+     "ema_10": 118.0561,
+     "ema_20": 115.7622,
+     "ema_50": 111.1399,
+     "eps_growth_yoy_sq": 9.0,
+     "exchange": "NYSE",
+     "market_cap_m": 7142.7235,
+     "price_vs_high_52w": 0.9564,
+     "price_vs_low_52w": 2.4162,
+     "rank": 13,
+     "return_20d": 0.0313,
+     "revenue_driver": "affordable color cosmetics",
+     "revenue_growth_yoy_sq": 0.5143,
+     "rs_rating": 94.0,
+     "score": 0.4219,
+     "signal_rank": 1579,
+     "ticker": "ELF"
+    },
+    {
+     "adr_pct_20d": 0.0659,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "endpoint detection and response",
+      "extended detection and response",
+      "cloud security platform"
+     ],
+     "ema_10": 242.2404,
+     "ema_20": 237.7053,
+     "ema_50": 235.9755,
+     "eps_growth_yoy_sq": 1.5714,
+     "exchange": "NASDAQ",
+     "market_cap_m": 247510.3466,
+     "price_vs_high_52w": 0.8803,
+     "price_vs_low_52w": 2.8034,
+     "rank": 14,
+     "return_20d": 0.1317,
+     "revenue_driver": "endpoint detection and response",
+     "revenue_growth_yoy_sq": 0.2829,
+     "rs_rating": 95.0,
+     "score": 0.4167,
+     "signal_rank": 1516,
+     "ticker": "CRWD"
+    },
+    {
+     "adr_pct_20d": 0.054,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "engineered antibody therapeutics",
+      "clinical-stage biopharma",
+      "collaboration and licensing revenue"
+     ],
+     "ema_10": 39.2871,
+     "ema_20": 37.4474,
+     "ema_50": 32.932,
+     "eps_growth_yoy_sq": 7.25,
+     "exchange": "NASDAQ",
+     "market_cap_m": 2763.567,
+     "price_vs_high_52w": 0.9025,
+     "price_vs_low_52w": 3.7176,
+     "rank": 15,
+     "return_20d": 0.0825,
+     "revenue_driver": "engineered antibody therapeutics",
+     "revenue_growth_yoy_sq": 4.5488,
+     "rs_rating": 99.0,
+     "score": 0.3912,
+     "signal_rank": 711,
+     "ticker": "XNCR"
+    },
+    {
+     "adr_pct_20d": 0.057,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "application delivery controllers",
+      "load balancing software",
+      "ddos protection hardware"
+     ],
+     "ema_10": 33.7051,
+     "ema_20": 31.8012,
+     "ema_50": 29.4371,
+     "eps_growth_yoy_sq": 0.3529,
+     "exchange": "NYSE",
+     "market_cap_m": 2629.4752,
+     "price_vs_high_52w": 0.962,
+     "price_vs_low_52w": 2.1628,
+     "rank": 16,
+     "return_20d": 0.4806,
+     "revenue_driver": "application delivery controllers",
+     "revenue_growth_yoy_sq": 0.2258,
+     "rs_rating": 96.0,
+     "score": 0.3844,
+     "signal_rank": 1810,
+     "ticker": "ATEN"
+    },
+    {
+     "adr_pct_20d": 0.0569,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "game engine software",
+      "mobile app monetization",
+      "real-time 3D tools"
+     ],
+     "ema_10": 50.3697,
+     "ema_20": 49.2048,
+     "ema_50": 46.3374,
+     "eps_growth_yoy_sq": 1.8333,
+     "exchange": "NYSE",
+     "market_cap_m": 21588.2108,
+     "price_vs_high_52w": 0.9411,
+     "price_vs_low_52w": 2.9451,
+     "rank": 17,
+     "return_20d": -0.0202,
+     "revenue_driver": "game engine software",
+     "revenue_growth_yoy_sq": 0.3219,
+     "rs_rating": 94.0,
+     "score": 0.376,
+     "signal_rank": 1634,
+     "ticker": "U"
+    },
+    {
+     "adr_pct_20d": 0.0633,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "targeted protein degraders",
+      "small molecule therapeutics",
+      "biopharmaceutical research"
+     ],
+     "ema_10": 165.6084,
+     "ema_20": 154.1537,
+     "ema_50": 136.7056,
+     "eps_growth_yoy_sq": 0.3474,
+     "exchange": "NASDAQ",
+     "market_cap_m": 11883.0968,
+     "price_vs_high_52w": 0.9241,
+     "price_vs_low_52w": 2.4791,
+     "rank": 18,
+     "return_20d": 0.2538,
+     "revenue_driver": "targeted protein degraders",
+     "revenue_growth_yoy_sq": 4.664,
+     "rs_rating": 98.0,
+     "score": 0.3663,
+     "signal_rank": 1052,
+     "ticker": "KYMR"
+    },
+    {
+     "adr_pct_20d": 0.0615,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "myostatin inhibition therapeutics",
+      "spinal muscular atrophy drugs",
+      "clinical stage biotechnology"
+     ],
+     "ema_10": 46.9631,
+     "ema_20": 45.5382,
+     "ema_50": 43.4279,
+     "eps_growth_yoy_sq": 10.0,
+     "exchange": "NASDAQ",
+     "market_cap_m": 4909.0992,
+     "price_vs_high_52w": 0.9473,
+     "price_vs_low_52w": 2.2144,
+     "rank": 19,
+     "return_20d": 0.0295,
+     "revenue_driver": "myostatin inhibition therapeutics",
+     "revenue_growth_yoy_sq": 10.0,
+     "rs_rating": 92.0,
+     "score": 0.3244,
+     "signal_rank": 552,
+     "ticker": "EWTX"
+    },
+    {
+     "adr_pct_20d": 0.0663,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "clinical-stage biotechnology",
+      "engineered cell therapy",
+      "oncology therapeutics"
+     ],
+     "ema_10": 21.3332,
+     "ema_20": 20.6207,
+     "ema_50": 20.157,
+     "eps_growth_yoy_sq": 0.9881,
+     "exchange": "NASDAQ",
+     "market_cap_m": 2644.9632,
+     "price_vs_high_52w": 0.9072,
+     "price_vs_low_52w": 2.7836,
+     "rank": 20,
+     "return_20d": 0.1454,
+     "revenue_driver": "clinical-stage biotechnology",
+     "revenue_growth_yoy_sq": 10.0,
+     "rs_rating": 95.0,
+     "score": 0.3037,
+     "signal_rank": 1101,
+     "ticker": "VOR"
+    },
+    {
+     "adr_pct_20d": 0.0721,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "oncology therapeutics",
+      "clinical-stage biopharma",
+      "synthetic lethality drugs"
+     ],
+     "ema_10": 26.1507,
+     "ema_20": 25.1609,
+     "ema_50": 24.4156,
+     "eps_growth_yoy_sq": 1.4815,
+     "exchange": "NASDAQ",
+     "market_cap_m": 3732.2916,
+     "price_vs_high_52w": 0.8429,
+     "price_vs_low_52w": 3.2778,
+     "rank": 21,
+     "return_20d": 0.2898,
+     "revenue_driver": "oncology therapeutics",
+     "revenue_growth_yoy_sq": 3.6365,
+     "rs_rating": 95.0,
+     "score": 0.2887,
+     "signal_rank": 1319,
+     "ticker": "TNGX"
+    },
+    {
+     "adr_pct_20d": 0.0423,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "insurance performance marketing",
+      "digital lead generation",
+      "online customer acquisition"
+     ],
+     "ema_10": 19.2698,
+     "ema_20": 18.9135,
+     "ema_50": 18.1355,
+     "eps_growth_yoy_sq": 2.625,
+     "exchange": "NASDAQ",
+     "market_cap_m": 1149.7955,
+     "price_vs_high_52w": 0.9201,
+     "price_vs_low_52w": 1.9186,
+     "rank": 22,
+     "return_20d": -0.0194,
+     "revenue_driver": "insurance performance marketing",
+     "revenue_growth_yoy_sq": 0.4576,
+     "rs_rating": 91.0,
+     "score": 0.2854,
+     "signal_rank": 411,
+     "ticker": "QNST"
+    },
+    {
+     "adr_pct_20d": 0.0578,
+     "biopharma_downranked": true,
+     "description_tags": [
+      "B-cell therapy product sales",
+      "Immunology drug royalties",
+      "Collaboration and licensing revenue"
+     ],
+     "ema_10": 68.1198,
+     "ema_20": 66.2012,
+     "ema_50": 61.8551,
+     "eps_growth_yoy_sq": 1.5,
+     "exchange": "NASDAQ",
+     "market_cap_m": 10506.6706,
+     "price_vs_high_52w": 0.939,
+     "price_vs_low_52w": 2.4566,
+     "rank": 23,
+     "return_20d": 0.1061,
+     "revenue_driver": "B-cell therapy product sales",
+     "revenue_growth_yoy_sq": 0.3498,
+     "rs_rating": 96.0,
+     "score": 0.2781,
+     "signal_rank": 318,
+     "ticker": "TGTX"
+    },
+    {
+     "adr_pct_20d": 0.0506,
+     "biopharma_downranked": false,
+     "description_tags": [
+      "network security hardware",
+      "cybersecurity operations software",
+      "secure SD-WAN"
+     ],
+     "ema_10": 153.0725,
+     "ema_20": 146.8597,
+     "ema_50": 150.3902,
+     "eps_growth_yoy_sq": 0.3871,
+     "exchange": "NASDAQ",
+     "market_cap_m": 125222.8867,
+     "price_vs_high_52w": 0.8646,
+     "price_vs_low_52w": 2.2383,
+     "rank": 24,
+     "return_20d": 0.4169,
+     "revenue_driver": "network security hardware",
+     "revenue_growth_yoy_sq": 0.2049,
+     "rs_rating": 93.0,
+     "score": 0.1417,
+     "signal_rank": 1488,
+     "ticker": "FTNT"
+    }
+   ],
+   "score_components": [
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "rs_rating",
+     "weight": 0.35
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "adr_pct_20d",
+     "weight": 0.2
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "eps_growth_yoy_sq",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "revenue_growth_yoy_sq",
+     "weight": 0.15
+    },
+    {
+     "condition": null,
+     "direction": 1,
+     "key": "price_vs_high_52w",
+     "weight": 0.15
+    }
+   ],
+   "universe_size": 1500
+  }
+ ]
+}

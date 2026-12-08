@@ -1,0 +1,1121 @@
+{
+ "date": "2026-12-07",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 108,
+   "region_start": "2026-09-30",
+   "trigger_date": "2026-10-07",
+   "trigger_type": "runup"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.771,
+    "downside_q50": -0.0407,
+    "ev_score": 0.1285,
+    "region_start": "2026-07-29",
+    "seq_len": 152,
+    "trigger_date": "2026-09-25",
+    "trigger_type": "drawdown",
+    "upside_q25": 0.0862,
+    "upside_q50": 0.165,
+    "upside_q75": 0.2725
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 15,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 48526784.0,
+    "importance": 0.0003,
+    "importance_pct": 0.2702,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0121,
+    "importance": 0.0002,
+    "importance_pct": 0.2108,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.7708,
+    "importance": 0.0002,
+    "importance_pct": 0.1902,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "sector_rank_1d",
+    "feature_value": 0.6364,
+    "importance": 0.0002,
+    "importance_pct": 0.1661,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "correlation_spy_60d",
+    "feature_value": -0.0979,
+    "importance": 0.0002,
+    "importance_pct": 0.1627,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0097,
+  "adx_14": 17.1387,
+  "altman_z_score": 1.8342,
+  "amihud_illiquidity": 0.0003,
+  "avg_volume": 1490081.7885,
+  "beta_252d": -0.0566,
+  "book_value_per_share": 34.9188,
+  "correlation_spy_60d": -0.0979,
+  "current_liabilities": 3477.143,
+  "current_ratio": 2.4263,
+  "daily_earnings_yield": 0.1116,
+  "daily_fcf_yield": -0.0633,
+  "daily_pb": 1.0764,
+  "daily_pe": 8.9588,
+  "daily_ps": 2.5452,
+  "days_since_52w_high": 91.0,
+  "debt_ebitda": 1.7587,
+  "debt_to_equity": 0.2516,
+  "dividend_yield": 0.0156,
+  "dollar_volume_20d_avg": 37497766.4505,
+  "earnings_quality": -1.449,
+  "ebitda_growth_yoy": null,
+  "enterprise_value": -847.2113,
+  "eps_basic": 1.23,
+  "eps_cagr_3y": 0.0166,
+  "eps_cagr_5y": 0.0738,
+  "eps_diluted": 1.22,
+  "eps_growth_accel": 0.0209,
+  "eps_growth_qoq": 0.4471,
+  "eps_growth_yoy": -0.0526,
+  "eps_growth_yoy_q2": -0.0736,
+  "eps_growth_yoy_q3": -0.0183,
+  "eps_growth_yoy_q4": 0.0231,
+  "eps_growth_yoy_q5": 0.0505,
+  "eps_growth_yoy_q6": 0.0741,
+  "eps_growth_yoy_q7": 0.1466,
+  "eps_growth_yoy_q8": 0.1305,
+  "eps_history_8q": [
+   1.08,
+   1.03,
+   1.11,
+   1.11,
+   1.15,
+   0.9,
+   0.85,
+   1.22
+  ],
+  "eps_ttm": 4.1233,
+  "ev_to_ebitda": -1.4714,
+  "ev_to_fcf": 3.566,
+  "ev_to_sales": -1.3575,
+  "fcf_growth_yoy": -1.6638,
+  "fcf_margin": -0.3807,
+  "fcf_per_share": -1.7842,
+  "gross_margin": 0.9385,
+  "gross_margin_change_yoy": 0.2593,
+  "gross_margin_history": [
+   0.7411,
+   0.7377,
+   0.7836,
+   0.7897,
+   0.8787,
+   0.9385
+  ],
+  "inc_roic": -0.0223,
+  "interest_coverage": 10.3384,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 5004.9637,
+  "net_income": 163.655,
+  "net_margin": 0.2841,
+  "operating_income": 172.207,
+  "operating_margin": 0.3382,
+  "operating_margin_change_yoy": -0.4647,
+  "pb_ratio": 1.0579,
+  "pe_percentile_1y": 0.3016,
+  "pe_ratio": 8.9588,
+  "peg_trailing": -1.8002,
+  "piotroski_f_score": 2.0,
+  "price_vs_high_52w": 0.9302,
+  "price_vs_sma200": 1.0363,
+  "ps_percentile_1y": 0.9405,
+  "ps_ratio": 2.4784,
+  "quarter_labels_8q": [
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": 0.0991,
+  "quarterly_eps_growth_yoy_8q": [
+   0.1868,
+   0.051,
+   -0.0263,
+   0.0183,
+   0.0648,
+   -0.1262,
+   -0.2342,
+   0.0991
+  ],
+  "quarterly_revenue_growth_yoy": 1.0585,
+  "quarterly_revenue_growth_yoy_8q": [
+   -0.1095,
+   -0.077,
+   0.0631,
+   -0.0325,
+   0.0285,
+   0.5817,
+   0.9258,
+   1.0585
+  ],
+  "revenue_cagr_3y": 0.1703,
+  "revenue_cagr_5y": 0.0763,
+  "revenue_growth_accel": 0.2816,
+  "revenue_growth_qoq": 0.0855,
+  "revenue_growth_yoy": 0.6535,
+  "revenue_growth_yoy_q2": 0.3719,
+  "revenue_growth_yoy_q3": 0.1585,
+  "revenue_growth_yoy_q4": -0.0072,
+  "revenue_growth_yoy_q5": -0.0427,
+  "revenue_growth_yoy_q6": -0.0338,
+  "revenue_growth_yoy_q7": -0.0547,
+  "revenue_growth_yoy_q8": -0.0276,
+  "revenue_history_8q": [
+   292.669,
+   294.835,
+   298.551,
+   303.186,
+   301.0,
+   466.337,
+   574.959,
+   624.111
+  ],
+  "revenue_per_share": 4.6869,
+  "roa": 0.0531,
+  "roce": 0.0832,
+  "roe": 0.1181,
+  "roic": 0.0807,
+  "rsi_14": 55.9096,
+  "sector_momentum": 0.0129,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.0833,
+  "stock_vs_spy_20d": 0.0482,
+  "total_assets": 10403.902,
+  "vol_regime": 0.6827,
+  "volatility_20d": 0.0121,
+  "volatility_60d": 0.0178,
+  "w52_high": 41.05,
+  "w52_low": 30.53
+ },
+ "market_characters": [
+  {
+   "id": "g5",
+   "name": "Quality Compressed"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.0435,
+    "actual_return": 0.1261,
+    "actual_upside": 0.1261,
+    "days_in_region": 325,
+    "end_date": "2006-06-02",
+    "end_reason": "reversal",
+    "similarity": 0.9517,
+    "start_date": "2005-07-12",
+    "ticker": "BANF",
+    "trigger_date": "2005-10-20",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1651,
+    "actual_upside": 0.1651,
+    "days_in_region": 198,
+    "end_date": "2006-02-16",
+    "end_reason": "reversal",
+    "similarity": 0.9461,
+    "start_date": "2005-08-02",
+    "ticker": "NWE",
+    "trigger_date": "2005-11-16",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0731,
+    "actual_return": -0.0731,
+    "actual_upside": 0.0687,
+    "days_in_region": 277,
+    "end_date": "2013-04-26",
+    "end_reason": "reversal",
+    "similarity": 0.9447,
+    "start_date": "2012-07-23",
+    "ticker": "STBZ",
+    "trigger_date": "2012-09-10",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0176,
+    "actual_return": 0.4096,
+    "actual_upside": 0.4451,
+    "days_in_region": 335,
+    "end_date": "2013-06-24",
+    "end_reason": "reversal",
+    "similarity": 0.9446,
+    "start_date": "2012-07-24",
+    "ticker": "RYAAY",
+    "trigger_date": "2012-09-17",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0131,
+    "actual_return": 0.3529,
+    "actual_upside": 0.4824,
+    "days_in_region": 469,
+    "end_date": "2013-09-16",
+    "end_reason": "reversal",
+    "similarity": 0.9442,
+    "start_date": "2012-06-04",
+    "ticker": "PACW",
+    "trigger_date": "2012-11-23",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0093,
+    "actual_return": 0.1209,
+    "actual_upside": 0.1209,
+    "days_in_region": 274,
+    "end_date": "2006-04-28",
+    "end_reason": "reversal",
+    "similarity": 0.9441,
+    "start_date": "2005-07-28",
+    "ticker": "COKE",
+    "trigger_date": "2005-10-06",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0472,
+    "actual_return": 0.2094,
+    "actual_upside": 0.2094,
+    "days_in_region": 318,
+    "end_date": "2013-05-16",
+    "end_reason": "reversal",
+    "similarity": 0.9441,
+    "start_date": "2012-07-02",
+    "ticker": "WP",
+    "trigger_date": "2012-12-18",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0044,
+    "actual_return": 0.2821,
+    "actual_upside": 0.2821,
+    "days_in_region": 251,
+    "end_date": "2013-03-27",
+    "end_reason": "reversal",
+    "similarity": 0.9434,
+    "start_date": "2012-07-19",
+    "ticker": "TXRH",
+    "trigger_date": "2012-11-15",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1531,
+    "actual_upside": 0.1531,
+    "days_in_region": 359,
+    "end_date": "2006-03-02",
+    "end_reason": "reversal",
+    "similarity": 0.9425,
+    "start_date": "2005-03-08",
+    "ticker": "ETP",
+    "trigger_date": "2005-05-18",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0162,
+    "actual_return": 0.0432,
+    "actual_upside": 0.1082,
+    "days_in_region": 320,
+    "end_date": "2013-04-17",
+    "end_reason": "reversal",
+    "similarity": 0.9418,
+    "start_date": "2012-06-01",
+    "ticker": "WSFS",
+    "trigger_date": "2012-07-16",
+    "trigger_type": "runup"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.03,
+   "avg_similarity": 0.94,
+   "avg_trough": 0.03,
+   "avg_upside": 0.2042,
+   "best_return": 0.6347,
+   "downside_range": [
+    -0.2026,
+    0.0
+   ],
+   "median_return": 0.128,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": 0.0608,
+   "return_p5": -0.0471,
+   "return_p75": 0.2132,
+   "return_p95": 0.3776,
+   "sim_weighted_win_rate": 0.88,
+   "top5_avg_trough": 0.0295,
+   "top5_avg_upside": 0.2575,
+   "top_similarity": 0.952,
+   "upside_range": [
+    0.0444,
+    0.6972
+   ],
+   "win_rate": 0.88,
+   "worst_return": -0.1233,
+   "years_span": 6
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Holding Companies, Treasury Assets & Investment Income",
+   "Mortgage, Title & Real Estate Transaction Finance",
+   "Property & Casualty Insurance Premiums"
+  ],
+  "groups": {
+   "Holding Companies, Treasury Assets & Investment Income": [
+    {
+     "market_cap_m": 4126.6264,
+     "price_vs_sma200": 1.3072,
+     "return_30d": 0.2034,
+     "return_7d": 0.0172,
+     "revenue_driver": "property insurance premiums",
+     "signal_rank": 756,
+     "stock_vs_spy_20d": 0.1169,
+     "ticker": "PLMR"
+    },
+    {
+     "market_cap_m": 9087.4583,
+     "price_vs_sma200": 1.1542,
+     "return_30d": 0.1138,
+     "return_7d": -0.0253,
+     "revenue_driver": "property insurance premiums",
+     "signal_rank": 1200,
+     "stock_vs_spy_20d": 0.0792,
+     "ticker": "KNSL"
+    },
+    {
+     "market_cap_m": 4873.5393,
+     "price_vs_sma200": 1.0363,
+     "return_30d": 0.0333,
+     "return_7d": -0.0073,
+     "revenue_driver": "private mortgage insurance premiums",
+     "signal_rank": 325,
+     "stock_vs_spy_20d": 0.0482,
+     "ticker": "RDN"
+    },
+    {
+     "market_cap_m": 12873.8823,
+     "price_vs_sma200": 0.9597,
+     "return_30d": 0.0021,
+     "return_7d": -0.0038,
+     "revenue_driver": "life insurance premiums",
+     "signal_rank": 274,
+     "stock_vs_spy_20d": 0.008,
+     "ticker": "GL"
+    },
+    {
+     "market_cap_m": 132266.2649,
+     "price_vs_sma200": 1.0199,
+     "return_30d": -0.0272,
+     "return_7d": -0.0387,
+     "revenue_driver": "commercial insurance premiums",
+     "signal_rank": 287,
+     "stock_vs_spy_20d": 0.0379,
+     "ticker": "AIG"
+    },
+    {
+     "market_cap_m": 941.4486,
+     "price_vs_sma200": 1.215,
+     "return_30d": -0.0432,
+     "return_7d": 0.0197,
+     "revenue_driver": "homeowners insurance premiums",
+     "signal_rank": 757,
+     "stock_vs_spy_20d": 0.0754,
+     "ticker": "HIPO"
+    },
+    {
+     "market_cap_m": 588.9924,
+     "price_vs_sma200": 0.9781,
+     "return_30d": -0.0579,
+     "return_7d": -0.0688,
+     "revenue_driver": "property insurance premiums",
+     "signal_rank": 98,
+     "stock_vs_spy_20d": -0.0322,
+     "ticker": "DGICA"
+    },
+    {
+     "market_cap_m": 6897.7969,
+     "price_vs_sma200": 0.9815,
+     "return_30d": -0.0802,
+     "return_7d": -0.0248,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": 62,
+     "stock_vs_spy_20d": -0.0301,
+     "ticker": "ACT"
+    },
+    {
+     "market_cap_m": 1026.8634,
+     "price_vs_sma200": 1.0726,
+     "return_30d": -0.1393,
+     "return_7d": 0.0048,
+     "revenue_driver": "homeowners insurance premiums",
+     "signal_rank": 269,
+     "stock_vs_spy_20d": -0.0249,
+     "ticker": "HRTG"
+    },
+    {
+     "market_cap_m": 490.5779,
+     "price_vs_sma200": 0.8998,
+     "return_30d": -0.1659,
+     "return_7d": -0.1179,
+     "revenue_driver": "title insurance premiums",
+     "signal_rank": 282,
+     "stock_vs_spy_20d": -0.0622,
+     "ticker": "ITIC"
+    }
+   ],
+   "Mortgage, Title & Real Estate Transaction Finance": [
+    {
+     "market_cap_m": 16335.8776,
+     "price_vs_sma200": 0.9165,
+     "return_30d": 0.0556,
+     "return_7d": -0.0553,
+     "revenue_driver": "title insurance premiums",
+     "signal_rank": 326,
+     "stock_vs_spy_20d": -0.005,
+     "ticker": "FNF"
+    },
+    {
+     "market_cap_m": 4873.5393,
+     "price_vs_sma200": 1.0363,
+     "return_30d": 0.0333,
+     "return_7d": -0.0073,
+     "revenue_driver": "private mortgage insurance premiums",
+     "signal_rank": 325,
+     "stock_vs_spy_20d": 0.0482,
+     "ticker": "RDN"
+    },
+    {
+     "market_cap_m": 1409.4204,
+     "price_vs_sma200": 0.6526,
+     "return_30d": 0.0268,
+     "return_7d": -0.0635,
+     "revenue_driver": "title insurance premiums",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.1798,
+     "ticker": "STC"
+    },
+    {
+     "market_cap_m": 2375.2146,
+     "price_vs_sma200": 0.9617,
+     "return_30d": -0.0419,
+     "return_7d": -0.0535,
+     "revenue_driver": "mortgage banking",
+     "signal_rank": 170,
+     "stock_vs_spy_20d": -0.0723,
+     "ticker": "MBIN"
+    },
+    {
+     "market_cap_m": 6594.968,
+     "price_vs_sma200": 0.903,
+     "return_30d": -0.0587,
+     "return_7d": -0.0772,
+     "revenue_driver": "title insurance premiums",
+     "signal_rank": 142,
+     "stock_vs_spy_20d": -0.0697,
+     "ticker": "FAF"
+    },
+    {
+     "market_cap_m": 2229.9224,
+     "price_vs_sma200": 0.9077,
+     "return_30d": -0.0649,
+     "return_7d": -0.0423,
+     "revenue_driver": "mortgage banking",
+     "signal_rank": 116,
+     "stock_vs_spy_20d": -0.0447,
+     "ticker": "HTH"
+    },
+    {
+     "market_cap_m": 6897.7969,
+     "price_vs_sma200": 0.9815,
+     "return_30d": -0.0802,
+     "return_7d": -0.0248,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": 62,
+     "stock_vs_spy_20d": -0.0301,
+     "ticker": "ACT"
+    },
+    {
+     "market_cap_m": 19552.726,
+     "price_vs_sma200": 0.9507,
+     "return_30d": -0.0806,
+     "return_7d": -0.0413,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": 311,
+     "stock_vs_spy_20d": -0.0529,
+     "ticker": "MTG"
+    },
+    {
+     "market_cap_m": 3000.158,
+     "price_vs_sma200": 0.9671,
+     "return_30d": -0.1123,
+     "return_7d": -0.0428,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0308,
+     "ticker": "NMIH"
+    },
+    {
+     "market_cap_m": 490.5779,
+     "price_vs_sma200": 0.8998,
+     "return_30d": -0.1659,
+     "return_7d": -0.1179,
+     "revenue_driver": "title insurance premiums",
+     "signal_rank": 282,
+     "stock_vs_spy_20d": -0.0622,
+     "ticker": "ITIC"
+    }
+   ],
+   "Property & Casualty Insurance Premiums": [
+    {
+     "market_cap_m": 9087.4583,
+     "price_vs_sma200": 1.1542,
+     "return_30d": 0.1138,
+     "return_7d": -0.0253,
+     "revenue_driver": "property insurance premiums",
+     "signal_rank": 1200,
+     "stock_vs_spy_20d": 0.0792,
+     "ticker": "KNSL"
+    },
+    {
+     "market_cap_m": 4873.5393,
+     "price_vs_sma200": 1.0363,
+     "return_30d": 0.0333,
+     "return_7d": -0.0073,
+     "revenue_driver": "private mortgage insurance premiums",
+     "signal_rank": 325,
+     "stock_vs_spy_20d": 0.0482,
+     "ticker": "RDN"
+    },
+    {
+     "market_cap_m": 137169.9862,
+     "price_vs_sma200": 1.0782,
+     "return_30d": 0.0052,
+     "return_7d": -0.0395,
+     "revenue_driver": "auto insurance premiums",
+     "signal_rank": 870,
+     "stock_vs_spy_20d": 0.0277,
+     "ticker": "PGR"
+    },
+    {
+     "market_cap_m": 132266.2649,
+     "price_vs_sma200": 1.0199,
+     "return_30d": -0.0272,
+     "return_7d": -0.0387,
+     "revenue_driver": "commercial insurance premiums",
+     "signal_rank": 287,
+     "stock_vs_spy_20d": 0.0379,
+     "ticker": "AIG"
+    },
+    {
+     "market_cap_m": 941.4486,
+     "price_vs_sma200": 1.215,
+     "return_30d": -0.0432,
+     "return_7d": 0.0197,
+     "revenue_driver": "homeowners insurance premiums",
+     "signal_rank": 757,
+     "stock_vs_spy_20d": 0.0754,
+     "ticker": "HIPO"
+    },
+    {
+     "market_cap_m": 588.9924,
+     "price_vs_sma200": 0.9781,
+     "return_30d": -0.0579,
+     "return_7d": -0.0688,
+     "revenue_driver": "property insurance premiums",
+     "signal_rank": 98,
+     "stock_vs_spy_20d": -0.0322,
+     "ticker": "DGICA"
+    },
+    {
+     "market_cap_m": 6897.7969,
+     "price_vs_sma200": 0.9815,
+     "return_30d": -0.0802,
+     "return_7d": -0.0248,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": 62,
+     "stock_vs_spy_20d": -0.0301,
+     "ticker": "ACT"
+    },
+    {
+     "market_cap_m": 19552.726,
+     "price_vs_sma200": 0.9507,
+     "return_30d": -0.0806,
+     "return_7d": -0.0413,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": 311,
+     "stock_vs_spy_20d": -0.0529,
+     "ticker": "MTG"
+    },
+    {
+     "market_cap_m": 3000.158,
+     "price_vs_sma200": 0.9671,
+     "return_30d": -0.1123,
+     "return_7d": -0.0428,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0308,
+     "ticker": "NMIH"
+    },
+    {
+     "market_cap_m": 1026.8634,
+     "price_vs_sma200": 1.0726,
+     "return_30d": -0.1393,
+     "return_7d": 0.0048,
+     "revenue_driver": "homeowners insurance premiums",
+     "signal_rank": 269,
+     "stock_vs_spy_20d": -0.0249,
+     "ticker": "HRTG"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 1,
+  "confidence_score": 0.8231,
+  "conviction_label": "HIGH CONVICTION",
+  "data_quality_flags": [],
+  "ev_score": 0.1414,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.1411,
+   "downside_q25": -0.0648,
+   "downside_q50": -0.0323,
+   "downside_q75": -0.005,
+   "downside_q90": 0.0038,
+   "path_volatility": 0.0172,
+   "risk_reward": 5.2422,
+   "uncertainty": 0.3447,
+   "upside_q10": 0.034,
+   "upside_q25": 0.0905,
+   "upside_q50": 0.1694,
+   "upside_q75": 0.2744,
+   "upside_q90": 0.3787
+  },
+  "rank": 325,
+  "rank_score": 0.1837,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0156,
+   "eps_growth_yoy": -0.0526,
+   "pe_ratio": 8.7306,
+   "revenue_growth_yoy": 0.6535,
+   "roe": 0.1181
+  },
+  "beta": 0.653,
+  "betaTTM": null,
+  "ceo": "Michael S. Weinbach",
+  "companyName": "Radian Group Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Operating across the United States, Radian Group Inc. and its various subsidiaries are key players in the mortgage and real estate services sector. Through its Mortgage segment, the company delivers crucial credit-related insurance, predominantly private mortgage insurance for primary residential loans. This division also furnishes a suite of credit risk management, contract underwriting, and fulfillment services. Its principal clientele includes a broad spectrum of mortgage originators, ranging from large mortgage and commercial banks to savings institutions, credit unions, and community banks. Radian's Homegenius segment provides an extensive array of services. These encompass comprehensive title services, such as both insured and uninsured title solutions, tax and title data management, centralized document recording, retrieval, and default curative actions, along with deed and property reports. Furthermore, it offers closing and settlement services, facilitating both electronic and traditional signings. The segment also specializes in real estate valuation and asset management. Complementing these offerings, Homegenius delivers advanced real estate technology products and services, including SaaS solutions, designed to streamline real estate transactions. This diverse segment caters to a wide base of clients, including individual consumers, mortgage lenders, various real estate investors, government-sponsored enterprises, and real estate brokers and agents. Established in 1977, Radian Group Inc. maintains its corporate headquarters in Wayne, Pennsylvania.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NYSE",
+  "fullTimeEmployees": "900",
+  "industry": "Insurance - Specialty",
+  "ipoDate": "1992-10-30",
+  "latest_earnings_date": "2026-11-06",
+  "marketCapTTM": null,
+  "mktCap": 4670599551,
+  "peRatioTTM": null,
+  "price": 36.94,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.1173,
+  "revenue_description": "Radian provides private mortgage insurance and related services. Revenue is driven mainly by insurance premiums and investment income, while earnings depend on underwriting margins, claims severity, and catastrophe losses.",
+  "revenue_description_themes": [
+   "pricing cycle",
+   "credit risk trends",
+   "investment income"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Mortgage, Title & Real Estate Transaction Finance",
+    "matched_tags": [
+     "private mortgage insurance premiums"
+    ],
+    "path": "Financials › Banking Lending & Payments › Mortgage, Title & Real Estate Transaction Finance",
+    "sector": "Financials",
+    "segment": "Banking Lending & Payments"
+   },
+   {
+    "bucket": "Holding Companies, Treasury Assets & Investment Income",
+    "matched_tags": [
+     "net investment income"
+    ],
+    "path": "Financials › Capital Markets Insurance & Investments › Holding Companies, Treasury Assets & Investment Income",
+    "sector": "Financials",
+    "segment": "Capital Markets Insurance & Investments"
+   },
+   {
+    "bucket": "Property & Casualty Insurance Premiums",
+    "matched_tags": [
+     "mortgage insurance underwriting fees"
+    ],
+    "path": "Financials › Capital Markets Insurance & Investments › Property & Casualty Insurance Premiums",
+    "sector": "Financials",
+    "segment": "Capital Markets Insurance & Investments"
+   }
+  ],
+  "revenue_themes": [
+   "private mortgage insurance premiums",
+   "net investment income",
+   "mortgage insurance underwriting fees"
+  ],
+  "sector": "Financial Services",
+  "website": "https://www.radian.com"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "wait",
+  "lane_rank": 55,
+  "setup_label": "vol_compression",
+  "why_now": "Model analogs leads the readiness mix (+8.2); tight consolidation setup"
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 73,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Financials",
+    "sector_n": 301,
+    "sector_pct": 62,
+    "universe_n": 1968,
+    "universe_pct": 60,
+    "value": 0.2516
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Financials",
+    "sector_n": 139,
+    "sector_pct": 26,
+    "universe_n": 1791,
+    "universe_pct": 31,
+    "value": -0.0526
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Financials",
+    "sector_n": 300,
+    "sector_pct": 95,
+    "universe_n": 1914,
+    "universe_pct": 96,
+    "value": 0.9385
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Financials",
+    "sector_n": 300,
+    "sector_pct": 84,
+    "universe_n": 1914,
+    "universe_pct": 92,
+    "value": 0.3382
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Financials",
+    "sector_n": 292,
+    "sector_pct": 89,
+    "universe_n": 1427,
+    "universe_pct": 91,
+    "value": 8.7306
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Financials",
+    "sector_n": 138,
+    "sector_pct": 98,
+    "universe_n": 1742,
+    "universe_pct": 94,
+    "value": 0.6535
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Financials",
+    "sector_n": 301,
+    "sector_pct": 47,
+    "universe_n": 1984,
+    "universe_pct": 56,
+    "value": 0.1181
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Financials",
+    "sector_n": 298,
+    "sector_pct": 69,
+    "universe_n": 1952,
+    "universe_pct": 65,
+    "value": 0.0236
+   }
+  }
+ },
+ "signal_rank": 325,
+ "structural_analogs": {
+  "gp_core_pct": 59.8,
+  "gp_core_ratio": 1.4419,
+  "matches": [
+   {
+    "actual_downside": -0.0706,
+    "actual_return": 0.0903,
+    "actual_upside": 0.0903,
+    "days_in_region": 175,
+    "end_date": "2019-02-22",
+    "end_reason": "reversal",
+    "seq_len": 175,
+    "similarity": 0.6335,
+    "start_date": "2018-07-06",
+    "ticker": "MDU",
+    "total_distance": 0.2282,
+    "trigger_date": "2018-09-21",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1711,
+    "actual_return": -0.1711,
+    "actual_upside": 0.0,
+    "days_in_region": 105,
+    "end_date": "2021-12-14",
+    "end_reason": "reversal",
+    "seq_len": 105,
+    "similarity": 0.6335,
+    "start_date": "2021-08-04",
+    "ticker": "NOMD",
+    "total_distance": 0.2282,
+    "trigger_date": "2021-10-06",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.2523,
+    "actual_return": -0.2523,
+    "actual_upside": 0.0736,
+    "days_in_region": 114,
+    "end_date": "2008-02-29",
+    "end_reason": "reversal",
+    "seq_len": 114,
+    "similarity": 0.6245,
+    "start_date": "2007-08-09",
+    "ticker": "MDP",
+    "total_distance": 0.2354,
+    "trigger_date": "2007-10-03",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0239,
+    "actual_return": 0.1374,
+    "actual_upside": 0.2123,
+    "days_in_region": 106,
+    "end_date": "2005-05-13",
+    "end_reason": "reversal",
+    "seq_len": 106,
+    "similarity": 0.6224,
+    "start_date": "2004-06-14",
+    "ticker": "TRP",
+    "total_distance": 0.2371,
+    "trigger_date": "2004-08-17",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.1188,
+    "actual_return": -0.1188,
+    "actual_upside": 0.0038,
+    "days_in_region": 94,
+    "end_date": "2021-12-20",
+    "end_reason": "reversal",
+    "seq_len": 94,
+    "similarity": 0.622,
+    "start_date": "2021-07-08",
+    "ticker": "HMN",
+    "total_distance": 0.2374,
+    "trigger_date": "2021-08-24",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.013,
+    "actual_return": 0.1967,
+    "actual_upside": 0.1967,
+    "days_in_region": 161,
+    "end_date": "2015-05-14",
+    "end_reason": "reversal",
+    "seq_len": 161,
+    "similarity": 0.6205,
+    "start_date": "2014-08-27",
+    "ticker": "KALU",
+    "total_distance": 0.2386,
+    "trigger_date": "2014-10-23",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.025,
+    "actual_return": 0.1164,
+    "actual_upside": 0.1542,
+    "days_in_region": 116,
+    "end_date": "2019-01-24",
+    "end_reason": "reversal",
+    "seq_len": 116,
+    "similarity": 0.6205,
+    "start_date": "2018-02-08",
+    "ticker": "SUI",
+    "total_distance": 0.2386,
+    "trigger_date": "2018-04-30",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0784,
+    "actual_return": -0.0784,
+    "actual_upside": 0.0933,
+    "days_in_region": 109,
+    "end_date": "1997-02-07",
+    "end_reason": "reversal",
+    "seq_len": 109,
+    "similarity": 0.6196,
+    "start_date": "1996-07-30",
+    "ticker": "WMX",
+    "total_distance": 0.2394,
+    "trigger_date": "1996-10-07",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0566,
+    "actual_return": 0.037,
+    "actual_upside": 0.0932,
+    "days_in_region": 105,
+    "end_date": "2006-10-02",
+    "end_reason": "reversal",
+    "seq_len": 105,
+    "similarity": 0.6193,
+    "start_date": "2005-11-04",
+    "ticker": "RX",
+    "total_distance": 0.2396,
+    "trigger_date": "2006-01-10",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0408,
+    "actual_return": -0.0408,
+    "actual_upside": 0.1278,
+    "days_in_region": 116,
+    "end_date": "2005-11-04",
+    "end_reason": "reversal",
+    "seq_len": 116,
+    "similarity": 0.6187,
+    "start_date": "2005-05-16",
+    "ticker": "B",
+    "total_distance": 0.2401,
+    "trigger_date": "2005-06-17",
+    "trigger_type": "shallow_runup"
+   }
+  ],
+  "panel": {
+   "edge": -0.0291,
+   "hit_hi": 0.617,
+   "hit_lo": 0.44,
+   "hit_rate": 0.529,
+   "median_final": 0.0121,
+   "median_pain": 0.0566,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.1188,
+   "p_pain_gt5": 0.569,
+   "return_to_pain": 0.157
+  },
+  "stats": {
+   "avg_similarity": 0.582,
+   "avg_trough": 0.0884,
+   "avg_upside": 0.1266,
+   "median_pain": 0.0629,
+   "median_return": 0.0264,
+   "n_matches": 200,
+   "p25_return": -0.0993,
+   "p_pain_gt5": 0.58,
+   "return_to_pain": 0.318,
+   "top5_avg_trough": 0.1273,
+   "top5_avg_upside": 0.076,
+   "top_similarity": 0.634,
+   "win_rate": 0.54
+  },
+  "total_matches": 200
+ },
+ "ticker": "RDN",
+ "trending": {
+  "acceleration": 0.001,
+  "avg_vol_20d": 1303941.5465,
+  "base_high_120": 39.71,
+  "breakout_confirmed": 0,
+  "close": 39.64,
+  "momentum_score": 0.4911,
+  "momentum_start": "2026-06-16",
+  "range_20": 0.1302,
+  "range_50": 0.1953,
+  "rank": 1178,
+  "rank_down": null,
+  "rank_up": 618,
+  "ret_120": 0.1998,
+  "ret_20": 0.0423,
+  "ret_60": 0.0537,
+  "rundown_score": 0.1594,
+  "score_date": "2026-08-04",
+  "slope_20": 0.0025,
+  "slope_60": 0.0016,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "RDN",
+  "total_score": 0.3964,
+  "trend_ratio": 1.1161,
+  "vcp_detected": 0,
+  "vcp_score": 0.3333
+ }
+}

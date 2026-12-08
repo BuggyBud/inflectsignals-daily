@@ -1,0 +1,1121 @@
+{
+ "date": "2026-12-07",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 108,
+   "region_start": "2026-09-30",
+   "trigger_date": "2026-11-05",
+   "trigger_type": "runup"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.7972,
+    "downside_q50": -0.0448,
+    "ev_score": 0.1185,
+    "region_start": "2026-08-06",
+    "seq_len": 146,
+    "trigger_date": "2026-09-25",
+    "trigger_type": "drawdown",
+    "upside_q25": 0.0834,
+    "upside_q50": 0.1574,
+    "upside_q75": 0.2592
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 15,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0093,
+    "importance": 0.0003,
+    "importance_pct": 0.2526,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "correlation_spy_60d",
+    "feature_value": -0.1988,
+    "importance": 0.0002,
+    "importance_pct": 0.2133,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.8241,
+    "importance": 0.0002,
+    "importance_pct": 0.1976,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "beta_252d",
+    "feature_value": -0.1642,
+    "importance": 0.0002,
+    "importance_pct": 0.1748,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "sector_rank_1d",
+    "feature_value": 0.6364,
+    "importance": 0.0002,
+    "importance_pct": 0.1617,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0232,
+  "adx_14": 36.8449,
+  "altman_z_score": 0.7665,
+  "amihud_illiquidity": 0.0006,
+  "avg_volume": 313260.2993,
+  "beta_252d": -0.1642,
+  "book_value_per_share": 34.2549,
+  "correlation_spy_60d": -0.1988,
+  "current_liabilities": 0.0,
+  "current_ratio": null,
+  "daily_earnings_yield": 0.0855,
+  "daily_fcf_yield": 0.0719,
+  "daily_pb": 1.4614,
+  "daily_pe": 11.7012,
+  "daily_ps": 1.189,
+  "days_since_52w_high": 85.0,
+  "debt_ebitda": 1.5396,
+  "debt_to_equity": 0.4184,
+  "dividend_yield": 0.0132,
+  "dollar_volume_20d_avg": 14015817.0,
+  "earnings_quality": 1.9145,
+  "ebitda_growth_yoy": 1.0401,
+  "enterprise_value": -2998.0308,
+  "eps_basic": 1.41,
+  "eps_cagr_3y": 1.5159,
+  "eps_cagr_5y": 0.0373,
+  "eps_diluted": 1.41,
+  "eps_growth_accel": -0.19,
+  "eps_growth_qoq": 0.3824,
+  "eps_growth_yoy": 0.0777,
+  "eps_growth_yoy_q2": 0.2676,
+  "eps_growth_yoy_q3": 0.4388,
+  "eps_growth_yoy_q4": 0.5783,
+  "eps_growth_yoy_q5": 0.5833,
+  "eps_growth_yoy_q6": 0.7259,
+  "eps_growth_yoy_q7": 0.7707,
+  "eps_growth_yoy_q8": 1.2844,
+  "eps_history_8q": [
+   0.92,
+   0.92,
+   0.71,
+   1.4,
+   0.87,
+   1.0,
+   1.01,
+   1.41
+  ],
+  "eps_ttm": 4.3628,
+  "ev_to_ebitda": -7.5311,
+  "ev_to_fcf": -26.7681,
+  "ev_to_sales": -6.8261,
+  "fcf_growth_yoy": -0.2593,
+  "fcf_margin": 0.255,
+  "fcf_per_share": 2.6995,
+  "gross_margin": 0.899,
+  "gross_margin_change_yoy": 0.8425,
+  "gross_margin_history": [
+   0.1057,
+   0.1184,
+   0.3512,
+   0.4683,
+   0.694,
+   0.899
+  ],
+  "inc_roic": -0.0829,
+  "interest_coverage": 13.2715,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 2076.9693,
+  "net_income": 58.5,
+  "net_margin": 0.1016,
+  "operating_income": 0.0,
+  "operating_margin": 0.2173,
+  "operating_margin_change_yoy": -0.1415,
+  "pb_ratio": 1.4903,
+  "pe_percentile_1y": 0.3016,
+  "pe_ratio": 11.7012,
+  "peg_trailing": 1.4421,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.9433,
+  "price_vs_sma200": 1.0639,
+  "ps_percentile_1y": 0.2937,
+  "ps_ratio": 1.2403,
+  "quarter_labels_8q": [
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": 0.0071,
+  "quarterly_eps_growth_yoy_8q": [
+   -0.0316,
+   0.4375,
+   6.8889,
+   0.6867,
+   -0.0543,
+   0.087,
+   0.4225,
+   0.0071
+  ],
+  "quarterly_revenue_growth_yoy": 0.053,
+  "quarterly_revenue_growth_yoy_8q": [
+   0.0226,
+   0.0534,
+   0.0226,
+   0.049,
+   0.1061,
+   0.073,
+   0.1416,
+   0.053
+  ],
+  "revenue_cagr_3y": 0.0803,
+  "revenue_cagr_5y": 0.0636,
+  "revenue_growth_accel": 0.0005,
+  "revenue_growth_qoq": -0.0097,
+  "revenue_growth_yoy": 0.0926,
+  "revenue_growth_yoy_q2": 0.0921,
+  "revenue_growth_yoy_q3": 0.063,
+  "revenue_growth_yoy_q4": 0.0581,
+  "revenue_growth_yoy_q5": 0.037,
+  "revenue_growth_yoy_q6": 0.0513,
+  "revenue_growth_yoy_q7": 0.0735,
+  "revenue_growth_yoy_q8": 0.0821,
+  "revenue_history_8q": [
+   393.1,
+   400.1,
+   388.5,
+   417.1,
+   434.8,
+   429.3,
+   443.5,
+   439.2
+  ],
+  "revenue_per_share": 10.5859,
+  "roa": 0.0114,
+  "roce": 0.0245,
+  "roe": 0.1214,
+  "roic": 0.0115,
+  "rsi_14": 41.1031,
+  "sector_momentum": 0.0129,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.015,
+  "stock_vs_spy_20d": -0.0201,
+  "total_assets": 15400.5,
+  "vol_regime": 0.6101,
+  "volatility_20d": 0.0093,
+  "volatility_60d": 0.0152,
+  "w52_high": 55.56,
+  "w52_low": 41.29
+ },
+ "market_characters": [
+  {
+   "id": "g5",
+   "name": "Quality Compressed"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.0435,
+    "actual_return": 0.1261,
+    "actual_upside": 0.1261,
+    "days_in_region": 325,
+    "end_date": "2006-06-02",
+    "end_reason": "reversal",
+    "similarity": 0.9594,
+    "start_date": "2005-07-12",
+    "ticker": "BANF",
+    "trigger_date": "2005-10-20",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0419,
+    "actual_return": 0.2183,
+    "actual_upside": 0.2183,
+    "days_in_region": 210,
+    "end_date": "2006-02-17",
+    "end_reason": "reversal",
+    "similarity": 0.9554,
+    "start_date": "2005-07-22",
+    "ticker": "FMC",
+    "trigger_date": "2005-09-22",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0093,
+    "actual_return": 0.1209,
+    "actual_upside": 0.1209,
+    "days_in_region": 274,
+    "end_date": "2006-04-28",
+    "end_reason": "reversal",
+    "similarity": 0.9532,
+    "start_date": "2005-07-28",
+    "ticker": "COKE",
+    "trigger_date": "2005-10-12",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0159,
+    "actual_return": 0.0945,
+    "actual_upside": 0.1714,
+    "days_in_region": 429,
+    "end_date": "2006-08-10",
+    "end_reason": "reversal",
+    "similarity": 0.9525,
+    "start_date": "2005-06-07",
+    "ticker": "ACGL",
+    "trigger_date": "2005-11-14",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1651,
+    "actual_upside": 0.1651,
+    "days_in_region": 198,
+    "end_date": "2006-02-16",
+    "end_reason": "reversal",
+    "similarity": 0.9525,
+    "start_date": "2005-08-02",
+    "ticker": "NWE",
+    "trigger_date": "2005-11-16",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0697,
+    "actual_return": -0.0697,
+    "actual_upside": 0.0741,
+    "days_in_region": 291,
+    "end_date": "2006-02-13",
+    "end_reason": "reversal",
+    "similarity": 0.9524,
+    "start_date": "2005-04-28",
+    "ticker": "BWA",
+    "trigger_date": "2005-05-06",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0215,
+    "actual_return": 0.2994,
+    "actual_upside": 0.2994,
+    "days_in_region": 241,
+    "end_date": "2006-03-31",
+    "end_reason": "reversal",
+    "similarity": 0.9521,
+    "start_date": "2005-08-02",
+    "ticker": "KOF",
+    "trigger_date": "2005-11-14",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0643,
+    "actual_return": 0.2873,
+    "actual_upside": 0.2873,
+    "days_in_region": 279,
+    "end_date": "2017-05-04",
+    "end_reason": "reversal",
+    "similarity": 0.9519,
+    "start_date": "2016-07-29",
+    "ticker": "VWR",
+    "trigger_date": "2016-08-26",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.029,
+    "actual_return": 0.114,
+    "actual_upside": 0.114,
+    "days_in_region": 281,
+    "end_date": "2005-09-09",
+    "end_reason": "reversal",
+    "similarity": 0.9517,
+    "start_date": "2004-12-02",
+    "ticker": "OZK",
+    "trigger_date": "2005-01-20",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.021,
+    "actual_return": 0.2467,
+    "actual_upside": 0.2467,
+    "days_in_region": 214,
+    "end_date": "2005-08-02",
+    "end_reason": "reversal",
+    "similarity": 0.9514,
+    "start_date": "2004-12-31",
+    "ticker": "IDR",
+    "trigger_date": "2005-01-31",
+    "trigger_type": "drawdown"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0307,
+   "avg_similarity": 0.948,
+   "avg_trough": 0.0307,
+   "avg_upside": 0.2266,
+   "best_return": 0.5276,
+   "downside_range": [
+    -0.2026,
+    0.0
+   ],
+   "median_return": 0.1607,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": 0.0938,
+   "return_p5": -0.0652,
+   "return_p75": 0.2589,
+   "return_p95": 0.4106,
+   "sim_weighted_win_rate": 0.9,
+   "top5_avg_trough": 0.0221,
+   "top5_avg_upside": 0.1604,
+   "top_similarity": 0.959,
+   "upside_range": [
+    0.0067,
+    0.7582
+   ],
+   "win_rate": 0.9,
+   "worst_return": -0.1233,
+   "years_span": 6
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Asset & Wealth Management Fees",
+   "Life, Health & Supplemental Insurance Premiums",
+   "Property & Casualty Insurance Premiums"
+  ],
+  "groups": {
+   "Asset & Wealth Management Fees": [
+    {
+     "market_cap_m": 2166.4763,
+     "price_vs_sma200": 1.0639,
+     "return_30d": 0.1026,
+     "return_7d": -0.033,
+     "revenue_driver": "teacher focused insurance",
+     "signal_rank": 362,
+     "stock_vs_spy_20d": -0.0201,
+     "ticker": "HMN"
+    },
+    {
+     "market_cap_m": 18687.2298,
+     "price_vs_sma200": 1.0775,
+     "return_30d": 0.0818,
+     "return_7d": 0.0,
+     "revenue_driver": "active asset management",
+     "signal_rank": 370,
+     "stock_vs_spy_20d": 0.0173,
+     "ticker": "BEN"
+    },
+    {
+     "market_cap_m": 29053.831,
+     "price_vs_sma200": 1.0691,
+     "return_30d": 0.0812,
+     "return_7d": -0.0146,
+     "revenue_driver": "Credit asset management",
+     "signal_rank": 986,
+     "stock_vs_spy_20d": 0.0063,
+     "ticker": "ARES"
+    },
+    {
+     "market_cap_m": 94030.5392,
+     "price_vs_sma200": 1.1895,
+     "return_30d": 0.0575,
+     "return_7d": -0.0155,
+     "revenue_driver": "custody and asset servicing",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0498,
+     "ticker": "BK"
+    },
+    {
+     "market_cap_m": 68066.2052,
+     "price_vs_sma200": 0.9673,
+     "return_30d": 0.0454,
+     "return_7d": -0.021,
+     "revenue_driver": "management fees",
+     "signal_rank": 471,
+     "stock_vs_spy_20d": 0.0315,
+     "ticker": "APO"
+    },
+    {
+     "market_cap_m": 10777.6264,
+     "price_vs_sma200": 1.1704,
+     "return_30d": 0.0404,
+     "return_7d": 0.0851,
+     "revenue_driver": "AUM-linked fees",
+     "signal_rank": 947,
+     "stock_vs_spy_20d": 0.1212,
+     "ticker": "AMG"
+    },
+    {
+     "market_cap_m": 2564.1122,
+     "price_vs_sma200": 0.9329,
+     "return_30d": 0.0396,
+     "return_7d": 0.0184,
+     "revenue_driver": "active equity strategies",
+     "signal_rank": 275,
+     "stock_vs_spy_20d": -0.0869,
+     "ticker": "APAM"
+    },
+    {
+     "market_cap_m": 45601.052,
+     "price_vs_sma200": 1.0002,
+     "return_30d": 0.0015,
+     "return_7d": -0.0238,
+     "revenue_driver": "wealth management",
+     "signal_rank": 722,
+     "stock_vs_spy_20d": 0.0041,
+     "ticker": "AMP"
+    },
+    {
+     "market_cap_m": 365197.825,
+     "price_vs_sma200": 0.8551,
+     "return_30d": -0.0795,
+     "return_7d": -0.0412,
+     "revenue_driver": "consumer banking and credit cards",
+     "signal_rank": 123,
+     "stock_vs_spy_20d": -0.0371,
+     "ticker": "BAC"
+    },
+    {
+     "market_cap_m": 1493.507,
+     "price_vs_sma200": 0.9959,
+     "return_30d": -0.1107,
+     "return_7d": -0.0679,
+     "revenue_driver": "commercial lending",
+     "signal_rank": 137,
+     "stock_vs_spy_20d": -0.0726,
+     "ticker": "AMAL"
+    }
+   ],
+   "Life, Health & Supplemental Insurance Premiums": [
+    {
+     "market_cap_m": 2166.4763,
+     "price_vs_sma200": 1.0639,
+     "return_30d": 0.1026,
+     "return_7d": -0.033,
+     "revenue_driver": "teacher focused insurance",
+     "signal_rank": 362,
+     "stock_vs_spy_20d": -0.0201,
+     "ticker": "HMN"
+    },
+    {
+     "market_cap_m": 12873.8823,
+     "price_vs_sma200": 0.9597,
+     "return_30d": 0.0021,
+     "return_7d": -0.0038,
+     "revenue_driver": "life insurance premiums",
+     "signal_rank": 274,
+     "stock_vs_spy_20d": 0.008,
+     "ticker": "GL"
+    },
+    {
+     "market_cap_m": 1334.0104,
+     "price_vs_sma200": 1.1571,
+     "return_30d": -0.027,
+     "return_7d": -0.009,
+     "revenue_driver": "homeowners insurance premiums",
+     "signal_rank": 670,
+     "stock_vs_spy_20d": 0.0377,
+     "ticker": "UVE"
+    },
+    {
+     "market_cap_m": 2488.7088,
+     "price_vs_sma200": 1.0524,
+     "return_30d": -0.1014,
+     "return_7d": -0.0122,
+     "revenue_driver": "property & casualty insurance premiums",
+     "signal_rank": 200,
+     "stock_vs_spy_20d": 0.0069,
+     "ticker": "HCI"
+    },
+    {
+     "market_cap_m": 12514.6855,
+     "price_vs_sma200": 0.9484,
+     "return_30d": -0.1107,
+     "return_7d": -0.015,
+     "revenue_driver": "disability insurance",
+     "signal_rank": 549,
+     "stock_vs_spy_20d": 0.0673,
+     "ticker": "UNM"
+    },
+    {
+     "market_cap_m": 80533.1465,
+     "price_vs_sma200": 0.9557,
+     "return_30d": -0.1216,
+     "return_7d": -0.0066,
+     "revenue_driver": "health insurance premiums",
+     "signal_rank": 625,
+     "stock_vs_spy_20d": -0.0604,
+     "ticker": "CI"
+    },
+    {
+     "market_cap_m": 96480.6171,
+     "price_vs_sma200": 1.0121,
+     "return_30d": -0.1264,
+     "return_7d": -0.0138,
+     "revenue_driver": "medical insurance premiums",
+     "signal_rank": 504,
+     "stock_vs_spy_20d": -0.0758,
+     "ticker": "ELV"
+    },
+    {
+     "market_cap_m": 342189.7406,
+     "price_vs_sma200": 0.9641,
+     "return_30d": -0.1423,
+     "return_7d": 0.0358,
+     "revenue_driver": "health insurance premiums",
+     "signal_rank": 1540,
+     "stock_vs_spy_20d": -0.069,
+     "ticker": "UNH"
+    },
+    {
+     "market_cap_m": 3558.4847,
+     "price_vs_sma200": 0.8413,
+     "return_30d": -0.1448,
+     "return_7d": -0.0391,
+     "revenue_driver": "long-term care insurance",
+     "signal_rank": 149,
+     "stock_vs_spy_20d": -0.1029,
+     "ticker": "GNW"
+    },
+    {
+     "market_cap_m": 7598.5518,
+     "price_vs_sma200": 0.9652,
+     "return_30d": -0.2081,
+     "return_7d": -0.0951,
+     "revenue_driver": "ACA insurance premiums",
+     "signal_rank": 850,
+     "stock_vs_spy_20d": -0.1782,
+     "ticker": "OSCR"
+    }
+   ],
+   "Property & Casualty Insurance Premiums": [
+    {
+     "market_cap_m": 2166.4763,
+     "price_vs_sma200": 1.0639,
+     "return_30d": 0.1026,
+     "return_7d": -0.033,
+     "revenue_driver": "teacher focused insurance",
+     "signal_rank": 362,
+     "stock_vs_spy_20d": -0.0201,
+     "ticker": "HMN"
+    },
+    {
+     "market_cap_m": 27663.7289,
+     "price_vs_sma200": 1.0916,
+     "return_30d": 0.0609,
+     "return_7d": -0.0275,
+     "revenue_driver": "commercial property insurance",
+     "signal_rank": 885,
+     "stock_vs_spy_20d": 0.0295,
+     "ticker": "CINF"
+    },
+    {
+     "market_cap_m": 70408.1589,
+     "price_vs_sma200": 1.1334,
+     "return_30d": 0.0581,
+     "return_7d": -0.0129,
+     "revenue_driver": "auto insurance",
+     "signal_rank": 475,
+     "stock_vs_spy_20d": 0.0726,
+     "ticker": "ALL"
+    },
+    {
+     "market_cap_m": 13040.2154,
+     "price_vs_sma200": 1.0999,
+     "return_30d": 0.0219,
+     "return_7d": -0.0425,
+     "revenue_driver": "specialty casualty insurance",
+     "signal_rank": 267,
+     "stock_vs_spy_20d": 0.0171,
+     "ticker": "AFG"
+    },
+    {
+     "market_cap_m": 9531.774,
+     "price_vs_sma200": 0.9863,
+     "return_30d": 0.0216,
+     "return_7d": -0.0305,
+     "revenue_driver": "specialty insurance",
+     "signal_rank": 688,
+     "stock_vs_spy_20d": 0.0247,
+     "ticker": "ORI"
+    },
+    {
+     "market_cap_m": 132266.2649,
+     "price_vs_sma200": 1.0199,
+     "return_30d": -0.0272,
+     "return_7d": -0.0387,
+     "revenue_driver": "commercial insurance premiums",
+     "signal_rank": 287,
+     "stock_vs_spy_20d": 0.0379,
+     "ticker": "AIG"
+    },
+    {
+     "market_cap_m": 588.9924,
+     "price_vs_sma200": 0.9781,
+     "return_30d": -0.0579,
+     "return_7d": -0.0688,
+     "revenue_driver": "property insurance premiums",
+     "signal_rank": 98,
+     "stock_vs_spy_20d": -0.0322,
+     "ticker": "DGICA"
+    },
+    {
+     "market_cap_m": 6897.7969,
+     "price_vs_sma200": 0.9815,
+     "return_30d": -0.0802,
+     "return_7d": -0.0248,
+     "revenue_driver": "private mortgage insurance",
+     "signal_rank": 62,
+     "stock_vs_spy_20d": -0.0301,
+     "ticker": "ACT"
+    },
+    {
+     "market_cap_m": 3099.8419,
+     "price_vs_sma200": 0.7088,
+     "return_30d": -0.1572,
+     "return_7d": -0.0034,
+     "revenue_driver": "renters insurance",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0752,
+     "ticker": "LMND"
+    },
+    {
+     "market_cap_m": 1006.3848,
+     "price_vs_sma200": 0.9305,
+     "return_30d": -0.1749,
+     "return_7d": -0.0626,
+     "revenue_driver": "workers' compensation insurance",
+     "signal_rank": 216,
+     "stock_vs_spy_20d": -0.0704,
+     "ticker": "EIG"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 1,
+  "confidence_score": 0.8339,
+  "conviction_label": "HIGH CONVICTION",
+  "data_quality_flags": [],
+  "ev_score": 0.1354,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.143,
+   "downside_q25": -0.0669,
+   "downside_q50": -0.0365,
+   "downside_q75": -0.0062,
+   "downside_q90": 0.003,
+   "path_volatility": 0.0164,
+   "risk_reward": 4.5313,
+   "uncertainty": 0.3429,
+   "upside_q10": 0.0333,
+   "upside_q25": 0.0883,
+   "upside_q50": 0.1652,
+   "upside_q75": 0.2697,
+   "upside_q90": 0.3762
+  },
+  "rank": 362,
+  "rank_score": 0.1703,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0132,
+   "eps_growth_yoy": 0.0777,
+   "pe_ratio": 12.4126,
+   "revenue_growth_yoy": 0.0926,
+   "roe": 0.1214
+  },
+  "beta": 0.093,
+  "betaTTM": null,
+  "ceo": "Marita Zuraitis",
+  "companyName": "Horace Mann Educators Corporation",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Horace Mann Educators Corporation functions as an insurance holding company, conducting its operations through various subsidiaries throughout the United States. The company is structured into three main divisions: Property & Casualty, Life & Retirement, and Supplemental & Group Benefits. It offers a comprehensive suite of personal insurance options, such as automobile and home coverage. Additionally, Horace Mann provides supplemental protection plans, addressing specific needs like cancer, cardiac conditions, hospitalization, extended disability, and accidental injuries. For financial planning, the corporation delivers tax-advantaged fixed and variable annuities, alongside a range of life insurance products including whole life, term life, and indexed universal life policies. Beyond insurance, the company also assists educators with student loan management via online platforms. Its extensive portfolio of services is distributed by a dedicated network of full-time, exclusive agents, primarily targeting K-12 teachers, school administrators, other public school personnel, and their families. Established in 1945, Horace Mann Educators Corporation is headquartered in Springfield, Illinois.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NYSE",
+  "fullTimeEmployees": "1800",
+  "industry": "Insurance - Property & Casualty",
+  "ipoDate": "1991-11-15",
+  "latest_earnings_date": "2026-11-06",
+  "marketCapTTM": null,
+  "mktCap": 2068479635,
+  "peRatioTTM": null,
+  "price": 51.05,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.1208,
+  "revenue_description": "Horace Mann sells insurance and financial products, with a focus on educators. Revenue is driven mainly by insurance premiums and investment income, while earnings depend on underwriting margins, claims severity, and catastrophe losses.",
+  "revenue_description_themes": [
+   "pricing cycle",
+   "cat losses",
+   "investment income"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Property & Casualty Insurance Premiums",
+    "matched_tags": [
+     "teacher focused insurance"
+    ],
+    "path": "Financials › Capital Markets Insurance & Investments › Property & Casualty Insurance Premiums",
+    "sector": "Financials",
+    "segment": "Capital Markets Insurance & Investments"
+   },
+   {
+    "bucket": "Life, Health & Supplemental Insurance Premiums",
+    "matched_tags": [
+     "retirement products"
+    ],
+    "path": "Financials › Capital Markets Insurance & Investments › Life, Health & Supplemental Insurance Premiums",
+    "sector": "Financials",
+    "segment": "Capital Markets Insurance & Investments"
+   },
+   {
+    "bucket": "Asset & Wealth Management Fees",
+    "matched_tags": [
+     "financial advisory products"
+    ],
+    "path": "Financials › Capital Markets Insurance & Investments › Asset & Wealth Management Fees",
+    "sector": "Financials",
+    "segment": "Capital Markets Insurance & Investments"
+   }
+  ],
+  "revenue_themes": [
+   "teacher focused insurance",
+   "retirement products",
+   "financial advisory products"
+  ],
+  "sector": "Financial Services",
+  "website": "https://www.horacemann.com"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "wait",
+  "lane_rank": 60,
+  "setup_label": "early_trend",
+  "why_now": "Model analogs leads the readiness mix (+8.7); early-stage trend"
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 60,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Financials",
+    "sector_n": 301,
+    "sector_pct": 49,
+    "universe_n": 1968,
+    "universe_pct": 50,
+    "value": 0.4184
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Financials",
+    "sector_n": 139,
+    "sector_pct": 42,
+    "universe_n": 1791,
+    "universe_pct": 41,
+    "value": 0.0777
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Financials",
+    "sector_n": 300,
+    "sector_pct": 93,
+    "universe_n": 1914,
+    "universe_pct": 94,
+    "value": 0.899
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Financials",
+    "sector_n": 300,
+    "sector_pct": 46,
+    "universe_n": 1914,
+    "universe_pct": 76,
+    "value": 0.2173
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Financials",
+    "sector_n": 292,
+    "sector_pct": 49,
+    "universe_n": 1427,
+    "universe_pct": 75,
+    "value": 12.4126
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Financials",
+    "sector_n": 138,
+    "sector_pct": 56,
+    "universe_n": 1742,
+    "universe_pct": 54,
+    "value": 0.0926
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Financials",
+    "sector_n": 301,
+    "sector_pct": 49,
+    "universe_n": 1984,
+    "universe_pct": 57,
+    "value": 0.1214
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Financials",
+    "sector_n": 298,
+    "sector_pct": 22,
+    "universe_n": 1952,
+    "universe_pct": 30,
+    "value": 0.0038
+   }
+  }
+ },
+ "signal_rank": 362,
+ "structural_analogs": {
+  "gp_core_pct": 66.0,
+  "gp_core_ratio": 1.5343,
+  "matches": [
+   {
+    "actual_downside": -0.028,
+    "actual_return": -0.0047,
+    "actual_upside": 0.2944,
+    "days_in_region": 105,
+    "end_date": "1996-06-26",
+    "end_reason": "reversal",
+    "seq_len": 105,
+    "similarity": 0.6232,
+    "start_date": "1995-11-07",
+    "ticker": "AZA",
+    "total_distance": 0.2364,
+    "trigger_date": "1995-11-30",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0555,
+    "actual_return": 0.0716,
+    "actual_upside": 0.1372,
+    "days_in_region": 110,
+    "end_date": "2019-10-30",
+    "end_reason": "reversal",
+    "seq_len": 110,
+    "similarity": 0.6161,
+    "start_date": "2018-10-11",
+    "ticker": "LSI",
+    "total_distance": 0.2422,
+    "trigger_date": "2018-12-10",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0038,
+    "actual_return": 0.0213,
+    "actual_upside": 0.1614,
+    "days_in_region": 99,
+    "end_date": "2012-11-15",
+    "end_reason": "reversal",
+    "seq_len": 99,
+    "similarity": 0.612,
+    "start_date": "2012-06-04",
+    "ticker": "MMP",
+    "total_distance": 0.2455,
+    "trigger_date": "2012-07-27",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1016,
+    "actual_return": 0.0833,
+    "actual_upside": 0.1224,
+    "days_in_region": 117,
+    "end_date": "1998-11-05",
+    "end_reason": "reversal",
+    "seq_len": 117,
+    "similarity": 0.6114,
+    "start_date": "1997-10-06",
+    "ticker": "APU",
+    "total_distance": 0.246,
+    "trigger_date": "1997-12-24",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1048,
+    "actual_return": -0.1048,
+    "actual_upside": 0.0403,
+    "days_in_region": 115,
+    "end_date": "1991-11-20",
+    "end_reason": "reversal",
+    "seq_len": 115,
+    "similarity": 0.6096,
+    "start_date": "1991-06-27",
+    "ticker": "OTTR",
+    "total_distance": 0.2475,
+    "trigger_date": "1991-08-01",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0491,
+    "actual_return": -0.0491,
+    "actual_upside": 0.0702,
+    "days_in_region": 112,
+    "end_date": "1993-05-25",
+    "end_reason": "reversal",
+    "seq_len": 112,
+    "similarity": 0.6052,
+    "start_date": "1992-11-10",
+    "ticker": "SNG",
+    "total_distance": 0.2511,
+    "trigger_date": "1993-01-05",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0049,
+    "actual_return": 0.1675,
+    "actual_upside": 0.1675,
+    "days_in_region": 148,
+    "end_date": "1993-10-07",
+    "end_reason": "reversal",
+    "seq_len": 148,
+    "similarity": 0.6036,
+    "start_date": "1993-04-14",
+    "ticker": "PA",
+    "total_distance": 0.2524,
+    "trigger_date": "1993-05-21",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1562,
+    "actual_return": -0.1562,
+    "actual_upside": 0.0289,
+    "days_in_region": 108,
+    "end_date": "2018-08-09",
+    "end_reason": "reversal",
+    "seq_len": 108,
+    "similarity": 0.6033,
+    "start_date": "2018-04-02",
+    "ticker": "HRTG",
+    "total_distance": 0.2527,
+    "trigger_date": "2018-05-18",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1621,
+    "actual_return": -0.1621,
+    "actual_upside": 0.0626,
+    "days_in_region": 102,
+    "end_date": "2018-02-05",
+    "end_reason": "reversal",
+    "seq_len": 102,
+    "similarity": 0.6032,
+    "start_date": "2017-08-30",
+    "ticker": "CCF",
+    "total_distance": 0.2527,
+    "trigger_date": "2017-09-22",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.0243,
+    "actual_upside": 0.1497,
+    "days_in_region": 110,
+    "end_date": "2005-10-13",
+    "end_reason": "reversal",
+    "seq_len": 110,
+    "similarity": 0.6012,
+    "start_date": "2005-03-22",
+    "ticker": "CLGX",
+    "total_distance": 0.2544,
+    "trigger_date": "2005-05-03",
+    "trigger_type": "runup"
+   }
+  ],
+  "panel": {
+   "edge": -0.0388,
+   "hit_hi": 0.598,
+   "hit_lo": 0.421,
+   "hit_rate": 0.51,
+   "median_final": 0.0137,
+   "median_pain": 0.0555,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.1048,
+   "p_pain_gt5": 0.529,
+   "return_to_pain": 0.182
+  },
+  "stats": {
+   "avg_similarity": 0.57,
+   "avg_trough": 0.0782,
+   "avg_upside": 0.1344,
+   "median_pain": 0.0601,
+   "median_return": 0.018,
+   "n_matches": 200,
+   "p25_return": -0.0962,
+   "p_pain_gt5": 0.525,
+   "return_to_pain": 0.225,
+   "top5_avg_trough": 0.0588,
+   "top5_avg_upside": 0.1511,
+   "top_similarity": 0.623,
+   "win_rate": 0.53
+  },
+  "total_matches": 200
+ },
+ "ticker": "HMN",
+ "trending": {
+  "acceleration": -0.0049,
+  "avg_vol_20d": 294778.3516,
+  "base_high_120": 54.12,
+  "breakout_confirmed": 0,
+  "close": 50.99,
+  "momentum_score": 0.4934,
+  "momentum_start": "2026-11-02",
+  "range_20": 0.1049,
+  "range_50": 0.2095,
+  "rank": 635,
+  "rank_down": null,
+  "rank_up": 356,
+  "ret_120": 0.0557,
+  "ret_20": -0.041,
+  "ret_60": 0.0295,
+  "rundown_score": 0.6313,
+  "score_date": "2026-12-04",
+  "slope_20": -0.0025,
+  "slope_60": 0.0024,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "HMN",
+  "total_score": 0.4968,
+  "trend_ratio": 1.0546,
+  "vcp_detected": 1,
+  "vcp_score": 0.4991
+ }
+}
