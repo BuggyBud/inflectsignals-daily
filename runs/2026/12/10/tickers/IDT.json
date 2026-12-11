@@ -1,0 +1,1125 @@
+{
+ "date": "2026-12-10",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 97,
+   "region_start": "2026-10-20",
+   "trigger_date": "2026-11-23",
+   "trigger_type": "shallow_drawdown"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.6083,
+    "downside_q50": -0.0668,
+    "ev_score": 0.1034,
+    "region_start": "2026-06-22",
+    "seq_len": 181,
+    "trigger_date": "2026-12-08",
+    "trigger_type": "runup",
+    "upside_q25": 0.0796,
+    "upside_q50": 0.1637,
+    "upside_q75": 0.2745
+   },
+   {
+    "confidence_score": 0.5045,
+    "downside_q50": -0.0848,
+    "ev_score": 0.0781,
+    "region_start": "2025-10-07",
+    "seq_len": 200,
+    "trigger_date": "2025-11-03",
+    "trigger_type": "compression",
+    "upside_q25": 0.0707,
+    "upside_q50": 0.1541,
+    "upside_q75": 0.2615
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 16,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "positive",
+    "feature": "price_vs_sma200",
+    "feature_value": 1.2433,
+    "importance": 0.0003,
+    "importance_pct": 0.3113,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0258,
+    "importance": 0.0002,
+    "importance_pct": 0.2732,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 12201541.0,
+    "importance": 0.0002,
+    "importance_pct": 0.2363,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "sector_rank_1d",
+    "feature_value": 0.4545,
+    "importance": 0.0002,
+    "importance_pct": 0.1792,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0739,
+  "adx_14": 43.2743,
+  "altman_z_score": 8.9928,
+  "amihud_illiquidity": 0.001,
+  "avg_volume": 257946.2881,
+  "beta_252d": 0.0676,
+  "book_value_per_share": 16.2165,
+  "correlation_spy_60d": 0.163,
+  "current_liabilities": 359.293,
+  "current_ratio": 1.9135,
+  "daily_earnings_yield": 0.0212,
+  "daily_fcf_yield": 0.0176,
+  "daily_pb": 10.8496,
+  "daily_pe": 47.1572,
+  "daily_ps": 3.3149,
+  "days_since_52w_high": 36.0,
+  "debt_ebitda": 0.0053,
+  "debt_to_equity": 0.0019,
+  "dividend_yield": 0.0005,
+  "dollar_volume_20d_avg": 14597563.8224,
+  "earnings_quality": 1.0375,
+  "ebitda_growth_yoy": 0.0953,
+  "enterprise_value": 3943.22,
+  "eps_basic": 1.12,
+  "eps_cagr_3y": 0.3702,
+  "eps_cagr_5y": 0.0357,
+  "eps_diluted": 1.11,
+  "eps_growth_accel": 0.0827,
+  "eps_growth_qoq": 0.2874,
+  "eps_growth_yoy": 0.1477,
+  "eps_growth_yoy_q2": 0.065,
+  "eps_growth_yoy_q3": 0.1457,
+  "eps_growth_yoy_q4": -0.1421,
+  "eps_growth_yoy_q5": 0.0285,
+  "eps_growth_yoy_q6": 0.1062,
+  "eps_growth_yoy_q7": 0.189,
+  "eps_growth_yoy_q8": 1.7143,
+  "eps_history_8q": [
+   0.86,
+   0.67,
+   0.89,
+   0.83,
+   0.87,
+   0.87,
+   0.87,
+   1.11
+  ],
+  "eps_ttm": 1.6748,
+  "ev_to_ebitda": 27.1879,
+  "ev_to_fcf": 174.2167,
+  "ev_to_sales": 11.3429,
+  "fcf_growth_yoy": -0.5298,
+  "fcf_margin": 0.0651,
+  "fcf_per_share": 0.9114,
+  "gross_margin": 0.3918,
+  "gross_margin_change_yoy": 0.0145,
+  "gross_margin_history": [
+   0.3839,
+   0.3818,
+   0.3818,
+   0.3842,
+   0.3882,
+   0.3918
+  ],
+  "inc_roic": 0.2166,
+  "interest_coverage": null,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 4369.208,
+  "net_income": 27.716,
+  "net_margin": 0.0703,
+  "operating_income": 37.192,
+  "operating_margin": 0.099,
+  "operating_margin_change_yoy": 0.0213,
+  "pb_ratio": 4.8703,
+  "pe_percentile_1y": 0.1786,
+  "pe_ratio": 47.1572,
+  "peg_trailing": 1.3692,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.9351,
+  "price_vs_sma200": 1.2433,
+  "ps_percentile_1y": 0.1508,
+  "ps_ratio": 3.0916,
+  "quarter_labels_8q": [
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26",
+   "Q3 '26",
+   "Q4 '26",
+   "Q1 '26"
+  ],
+  "quarterly_eps_growth_yoy": 0.3373,
+  "quarterly_eps_growth_yoy_8q": [
+   2.9091,
+   -0.5379,
+   0.3088,
+   0.0375,
+   0.0116,
+   0.2985,
+   -0.0225,
+   0.3373
+  ],
+  "quarterly_revenue_growth_yoy": 0.0846,
+  "quarterly_revenue_growth_yoy_8q": [
+   0.0078,
+   0.0251,
+   0.0426,
+   0.0566,
+   0.0455,
+   -0.0028,
+   0.0503,
+   0.0846
+  ],
+  "revenue_cagr_3y": 0.0317,
+  "revenue_cagr_5y": -0.0217,
+  "revenue_growth_accel": 0.0074,
+  "revenue_growth_qoq": 0.0255,
+  "revenue_growth_yoy": 0.0445,
+  "revenue_growth_yoy_q2": 0.0372,
+  "revenue_growth_yoy_q3": 0.0351,
+  "revenue_growth_yoy_q4": 0.0424,
+  "revenue_growth_yoy_q5": 0.0331,
+  "revenue_growth_yoy_q6": 0.0252,
+  "revenue_growth_yoy_q7": 0.0213,
+  "revenue_growth_yoy_q8": 0.0191,
+  "revenue_history_8q": [
+   301.986,
+   316.594,
+   322.752,
+   320.516,
+   315.713,
+   315.713,
+   338.979,
+   347.639
+  ],
+  "revenue_per_share": 13.9991,
+  "roa": 0.1185,
+  "roce": 0.306,
+  "roe": 0.2376,
+  "roic": 0.209,
+  "rsi_14": 63.111,
+  "sector_momentum": 0.0527,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.0165,
+  "stock_vs_spy_20d": 0.0262,
+  "total_assets": 799.398,
+  "vol_regime": 1.1247,
+  "volatility_20d": 0.0258,
+  "volatility_60d": 0.0229,
+  "w52_high": 84.56,
+  "w52_low": 46.48
+ },
+ "market_characters": [
+  {
+   "id": "g1",
+   "name": "Steady Climbers"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.0771,
+    "actual_return": 0.165,
+    "actual_upside": 0.165,
+    "days_in_region": 312,
+    "end_date": "2013-08-02",
+    "end_reason": "reversal",
+    "similarity": 0.968,
+    "start_date": "2012-09-24",
+    "ticker": "UNFI",
+    "trigger_date": "2012-11-02",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1321,
+    "actual_return": 0.0597,
+    "actual_upside": 0.2172,
+    "days_in_region": 215,
+    "end_date": "2019-05-13",
+    "end_reason": "reversal",
+    "similarity": 0.9677,
+    "start_date": "2018-10-10",
+    "ticker": "DECK",
+    "trigger_date": "2018-12-27",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3755,
+    "actual_upside": 0.3755,
+    "days_in_region": 160,
+    "end_date": "2013-01-29",
+    "end_reason": "reversal",
+    "similarity": 0.9647,
+    "start_date": "2012-08-22",
+    "ticker": "NATH",
+    "trigger_date": "2012-09-12",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3345,
+    "actual_upside": 0.3345,
+    "days_in_region": 200,
+    "end_date": "2013-04-23",
+    "end_reason": "reversal",
+    "similarity": 0.9642,
+    "start_date": "2012-10-05",
+    "ticker": "TSCO",
+    "trigger_date": "2012-11-09",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1169,
+    "actual_return": 0.0856,
+    "actual_upside": 0.0856,
+    "days_in_region": 87,
+    "end_date": "2019-02-04",
+    "end_reason": "reversal",
+    "similarity": 0.9638,
+    "start_date": "2018-11-09",
+    "ticker": "GILT",
+    "trigger_date": "2018-12-19",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.2026,
+    "actual_return": 0.1163,
+    "actual_upside": 0.1163,
+    "days_in_region": 176,
+    "end_date": "2019-05-03",
+    "end_reason": "reversal",
+    "similarity": 0.9638,
+    "start_date": "2018-11-08",
+    "ticker": "TTEK",
+    "trigger_date": "2018-11-30",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.232,
+    "actual_upside": 0.232,
+    "days_in_region": 216,
+    "end_date": "2013-02-19",
+    "end_reason": "reversal",
+    "similarity": 0.9632,
+    "start_date": "2012-07-18",
+    "ticker": "UFPT",
+    "trigger_date": "2012-11-08",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0557,
+    "actual_return": 0.1529,
+    "actual_upside": 0.1529,
+    "days_in_region": 111,
+    "end_date": "2019-02-26",
+    "end_reason": "reversal",
+    "similarity": 0.9624,
+    "start_date": "2018-11-07",
+    "ticker": "ITRN",
+    "trigger_date": "2018-12-21",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0147,
+    "actual_return": 0.0588,
+    "actual_upside": 0.2132,
+    "days_in_region": 163,
+    "end_date": "1989-02-17",
+    "end_reason": "reversal",
+    "similarity": 0.9623,
+    "start_date": "1988-09-07",
+    "ticker": "AIT",
+    "trigger_date": "1988-09-19",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0111,
+    "actual_return": 0.1556,
+    "actual_upside": 0.1556,
+    "days_in_region": 161,
+    "end_date": "1995-02-16",
+    "end_reason": "reversal",
+    "similarity": 0.962,
+    "start_date": "1994-09-08",
+    "ticker": "UHS",
+    "trigger_date": "1994-12-09",
+    "trigger_type": "severe_drawdown"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0499,
+   "avg_similarity": 0.961,
+   "avg_trough": 0.0499,
+   "avg_upside": 0.206,
+   "best_return": 0.5352,
+   "downside_range": [
+    -0.3165,
+    0.0
+   ],
+   "median_return": 0.1474,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": 0.0782,
+   "return_p5": -0.1359,
+   "return_p75": 0.2254,
+   "return_p95": 0.4274,
+   "sim_weighted_win_rate": 0.86,
+   "top5_avg_trough": 0.0652,
+   "top5_avg_upside": 0.2356,
+   "top_similarity": 0.968,
+   "upside_range": [
+    0.0165,
+    0.5352
+   ],
+   "win_rate": 0.86,
+   "worst_return": -0.2178,
+   "years_span": 11
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Enterprise Connectivity, Network Services & Communications Platforms",
+   "Payments Processing, Merchant Acquiring & Money Movement",
+   "Retail Technology, Merchant Services & Commerce Enablement"
+  ],
+  "groups": {
+   "Enterprise Connectivity, Network Services & Communications Platforms": [
+    {
+     "market_cap_m": 1412.572,
+     "price_vs_sma200": 1.4776,
+     "return_30d": 0.2356,
+     "return_7d": 0.0347,
+     "revenue_driver": "private lte spectrum licensing to utilities",
+     "signal_rank": 1562,
+     "stock_vs_spy_20d": 0.4951,
+     "ticker": "ATEX"
+    },
+    {
+     "market_cap_m": 820.1089,
+     "price_vs_sma200": 1.1927,
+     "return_30d": 0.0963,
+     "return_7d": -0.0178,
+     "revenue_driver": "digital fax subscriptions",
+     "signal_rank": 344,
+     "stock_vs_spy_20d": -0.0105,
+     "ticker": "CCSI"
+    },
+    {
+     "market_cap_m": 4074.9033,
+     "price_vs_sma200": 1.2433,
+     "return_30d": -0.0321,
+     "return_7d": 0.0894,
+     "revenue_driver": "retail POS systems",
+     "signal_rank": 633,
+     "stock_vs_spy_20d": 0.0262,
+     "ticker": "IDT"
+    },
+    {
+     "market_cap_m": 203.5948,
+     "price_vs_sma200": 0.8787,
+     "return_30d": -0.1301,
+     "return_7d": -0.0219,
+     "revenue_driver": "microwave networking equipment",
+     "signal_rank": 1291,
+     "stock_vs_spy_20d": 0.1616,
+     "ticker": "AVNW"
+    },
+    {
+     "market_cap_m": 2203.677,
+     "price_vs_sma200": 0.8026,
+     "return_30d": -0.164,
+     "return_7d": -0.0713,
+     "revenue_driver": "fiber broadband access systems",
+     "signal_rank": 622,
+     "stock_vs_spy_20d": 0.054,
+     "ticker": "CALX"
+    },
+    {
+     "market_cap_m": 249.5962,
+     "price_vs_sma200": 0.714,
+     "return_30d": -0.2269,
+     "return_7d": -0.0553,
+     "revenue_driver": "land mobile radio equipment",
+     "signal_rank": 389,
+     "stock_vs_spy_20d": -0.1257,
+     "ticker": "BKTI"
+    },
+    {
+     "market_cap_m": 1517.034,
+     "price_vs_sma200": 0.8339,
+     "return_30d": -0.2287,
+     "return_7d": -0.0859,
+     "revenue_driver": "voice API services",
+     "signal_rank": 1834,
+     "stock_vs_spy_20d": -0.1474,
+     "ticker": "BAND"
+    },
+    {
+     "market_cap_m": 1960.2072,
+     "price_vs_sma200": 0.5033,
+     "return_30d": -0.4009,
+     "return_7d": -0.0464,
+     "revenue_driver": "small unmanned aircraft systems",
+     "signal_rank": 1871,
+     "stock_vs_spy_20d": -0.2075,
+     "ticker": "ONDS"
+    },
+    {
+     "market_cap_m": 230.3775,
+     "price_vs_sma200": 0.2279,
+     "return_30d": -0.6139,
+     "return_7d": -0.0923,
+     "revenue_driver": "dedicated internet access",
+     "signal_rank": 1941,
+     "stock_vs_spy_20d": -0.2604,
+     "ticker": "CCOI"
+    },
+    {
+     "market_cap_m": 29.0766,
+     "price_vs_sma200": 0.0332,
+     "return_30d": -0.7263,
+     "return_7d": -0.412,
+     "revenue_driver": "high-speed internet",
+     "signal_rank": 1979,
+     "stock_vs_spy_20d": -0.5232,
+     "ticker": "CABO"
+    }
+   ],
+   "Payments Processing, Merchant Acquiring & Money Movement": [
+    {
+     "market_cap_m": 11281.1189,
+     "price_vs_sma200": 1.136,
+     "return_30d": 0.2368,
+     "return_7d": 0.0035,
+     "revenue_driver": "cash logistics",
+     "signal_rank": 1764,
+     "stock_vs_spy_20d": 0.1361,
+     "ticker": "BCO"
+    },
+    {
+     "market_cap_m": 31271.226,
+     "price_vs_sma200": 1.2016,
+     "return_30d": 0.1303,
+     "return_7d": -0.0036,
+     "revenue_driver": "accounts payable automation",
+     "signal_rank": 1252,
+     "stock_vs_spy_20d": 0.0437,
+     "ticker": "CPAY"
+    },
+    {
+     "market_cap_m": 18215.55,
+     "price_vs_sma200": 1.0816,
+     "return_30d": 0.0147,
+     "return_7d": -0.0806,
+     "revenue_driver": "restaurant POS software",
+     "signal_rank": 1189,
+     "stock_vs_spy_20d": 0.0256,
+     "ticker": "TOST"
+    },
+    {
+     "market_cap_m": 4074.9033,
+     "price_vs_sma200": 1.2433,
+     "return_30d": -0.0321,
+     "return_7d": 0.0894,
+     "revenue_driver": "retail POS systems",
+     "signal_rank": 633,
+     "stock_vs_spy_20d": 0.0262,
+     "ticker": "IDT"
+    },
+    {
+     "market_cap_m": 215762.2234,
+     "price_vs_sma200": 0.9408,
+     "return_30d": -0.0496,
+     "return_7d": -0.0392,
+     "revenue_driver": "credit card issuing",
+     "signal_rank": 669,
+     "stock_vs_spy_20d": 0.0104,
+     "ticker": "AXP"
+    },
+    {
+     "market_cap_m": 720.0125,
+     "price_vs_sma200": 0.952,
+     "return_30d": -0.0967,
+     "return_7d": -0.0791,
+     "revenue_driver": "freight payment processing",
+     "signal_rank": 70,
+     "stock_vs_spy_20d": -0.0465,
+     "ticker": "CASS"
+    },
+    {
+     "market_cap_m": 1610.6419,
+     "price_vs_sma200": 0.8121,
+     "return_30d": -0.1147,
+     "return_7d": -0.0661,
+     "revenue_driver": "payment processing platform",
+     "signal_rank": 188,
+     "stock_vs_spy_20d": -0.0295,
+     "ticker": "CASH"
+    },
+    {
+     "market_cap_m": 20157.0266,
+     "price_vs_sma200": 0.9189,
+     "return_30d": -0.1593,
+     "return_7d": -0.0594,
+     "revenue_driver": "buy now pay later financing",
+     "signal_rank": 626,
+     "stock_vs_spy_20d": -0.0162,
+     "ticker": "AFRM"
+    },
+    {
+     "market_cap_m": 6135.7978,
+     "price_vs_sma200": 0.9397,
+     "return_30d": -0.1672,
+     "return_7d": -0.0461,
+     "revenue_driver": "real-time payments software",
+     "signal_rank": 1009,
+     "stock_vs_spy_20d": -0.1816,
+     "ticker": "ACIW"
+    },
+    {
+     "market_cap_m": 259.9113,
+     "price_vs_sma200": 1.0536,
+     "return_30d": -0.4376,
+     "return_7d": -0.0744,
+     "revenue_driver": "government payment processing",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.1027,
+     "ticker": "CNDT"
+    }
+   ],
+   "Retail Technology, Merchant Services & Commerce Enablement": [
+    {
+     "market_cap_m": 41360.8558,
+     "price_vs_sma200": 1.1667,
+     "return_30d": 0.3714,
+     "return_7d": 0.0276,
+     "revenue_driver": "fast-casual restaurant sales",
+     "signal_rank": 1392,
+     "stock_vs_spy_20d": 0.1505,
+     "ticker": "CMG"
+    },
+    {
+     "market_cap_m": 825.4064,
+     "price_vs_sma200": 1.0474,
+     "return_30d": 0.0467,
+     "return_7d": 0.0182,
+     "revenue_driver": "self-service payment technology",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0301,
+     "ticker": "CTLP"
+    },
+    {
+     "market_cap_m": 18215.55,
+     "price_vs_sma200": 1.0816,
+     "return_30d": 0.0147,
+     "return_7d": -0.0806,
+     "revenue_driver": "restaurant POS software",
+     "signal_rank": 1189,
+     "stock_vs_spy_20d": 0.0256,
+     "ticker": "TOST"
+    },
+    {
+     "market_cap_m": 53653.9697,
+     "price_vs_sma200": 1.0169,
+     "return_30d": -0.0024,
+     "return_7d": -0.0369,
+     "revenue_driver": "passenger air travel",
+     "signal_rank": 201,
+     "stock_vs_spy_20d": -0.047,
+     "ticker": "DAL"
+    },
+    {
+     "market_cap_m": 3461.9084,
+     "price_vs_sma200": 1.1915,
+     "return_30d": -0.0072,
+     "return_7d": -0.0384,
+     "revenue_driver": "hospitality PMS SaaS",
+     "signal_rank": 1499,
+     "stock_vs_spy_20d": 0.0011,
+     "ticker": "AGYS"
+    },
+    {
+     "market_cap_m": 4074.9033,
+     "price_vs_sma200": 1.2433,
+     "return_30d": -0.0321,
+     "return_7d": 0.0894,
+     "revenue_driver": "retail POS systems",
+     "signal_rank": 633,
+     "stock_vs_spy_20d": 0.0262,
+     "ticker": "IDT"
+    },
+    {
+     "market_cap_m": 14232.2689,
+     "price_vs_sma200": 1.2188,
+     "return_30d": -0.0353,
+     "return_7d": -0.0142,
+     "revenue_driver": "grocery delivery marketplace",
+     "signal_rank": 643,
+     "stock_vs_spy_20d": 0.0325,
+     "ticker": "CART"
+    },
+    {
+     "market_cap_m": 128426.4666,
+     "price_vs_sma200": 0.8866,
+     "return_30d": -0.0604,
+     "return_7d": -0.0612,
+     "revenue_driver": "passenger ticket sales",
+     "signal_rank": 509,
+     "stock_vs_spy_20d": -0.0865,
+     "ticker": "AAL"
+    },
+    {
+     "market_cap_m": 2082.7967,
+     "price_vs_sma200": 0.698,
+     "return_30d": -0.131,
+     "return_7d": -0.0755,
+     "revenue_driver": "atm hardware",
+     "signal_rank": 608,
+     "stock_vs_spy_20d": -0.0402,
+     "ticker": "DBD"
+    },
+    {
+     "market_cap_m": 2098.0857,
+     "price_vs_sma200": 0.8159,
+     "return_30d": -0.1737,
+     "return_7d": -0.0612,
+     "revenue_driver": "merchant acquiring",
+     "signal_rank": 210,
+     "stock_vs_spy_20d": -0.0656,
+     "ticker": "GDOT"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.5902,
+  "conviction_label": "HIGH CONVICTION",
+  "data_quality_flags": [],
+  "ev_score": 0.1686,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "AVOID",
+  "quantiles": {
+   "downside_q10": -0.1707,
+   "downside_q25": -0.079,
+   "downside_q50": -0.0415,
+   "downside_q75": -0.0056,
+   "downside_q90": 0.0086,
+   "path_volatility": 0.023,
+   "risk_reward": 4.909,
+   "uncertainty": 0.4311,
+   "upside_q10": 0.0381,
+   "upside_q25": 0.1049,
+   "upside_q50": 0.2039,
+   "upside_q75": 0.3255,
+   "upside_q90": 0.4692
+  },
+  "rank": 633,
+  "rank_score": 0.1349,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0005,
+   "eps_growth_yoy": 0.1477,
+   "pe_ratio": 19.8011,
+   "revenue_growth_yoy": 0.0445,
+   "roe": 0.2376
+  },
+  "beta": 0.596,
+  "betaTTM": null,
+  "ceo": "Samuel Jonas",
+  "companyName": "IDT Corporation",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "IDT Corporation, established in 1990 and headquartered in Newark, New Jersey, is a global enterprise actively involved in the communications and payment sectors. The company's diverse operations are organized into three main divisions: Fintech, net2phone-UCaaS (Unified Communications as a Service), and Traditional Communications. The Fintech segment delivers international money transfer and related payment services through its BOSS Revolution brand. It also supports national retailers with its NRS brand, providing point-of-sale network solutions that encompass payment processing, digital advertising, transaction data analysis, and various auxiliary services. The net2phone-UCaaS division supplies cloud-based unified communication services for businesses, known as net2phone-UCaaS, and offers cable telephony services, both under the net2phone brand. Lastly, the Traditional Communications segment encompasses several distinct offerings. These include Mobile Top-Up, which allows customers to send airtime, messaging, and data bundles to mobile accounts both domestically and internationally; BOSS Revolution Calling, an international long-distance telephony service; and Carrier Services, functioning as a wholesale provider of international voice and SMS termination and outsourced traffic management for telecommunication companies. This segment also features net2phone-Platform Services, which provide telephony infrastructure to cable operators and other partners, alongside various smaller communication and payment products.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NYSE",
+  "fullTimeEmployees": "1968",
+  "industry": "Telecommunications Services",
+  "ipoDate": "2001-05-16",
+  "latest_earnings_date": "2026-12-03",
+  "marketCapTTM": null,
+  "mktCap": 1943961288,
+  "peRatioTTM": null,
+  "price": 78.2205,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.249,
+  "revenue_description": "IDT operates telecom, payments, and other communications-related businesses. Revenue is driven mainly by payment volume and transaction counts processed across merchant or card networks.",
+  "revenue_description_themes": [
+   "POS terminal expansion",
+   "merchant onboarding",
+   "cross-border transactions"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Retail Technology, Merchant Services & Commerce Enablement",
+    "matched_tags": [
+     "retail POS systems"
+    ],
+    "path": "Consumer Goods & Retail › Retail & Commerce › Retail Technology, Merchant Services & Commerce Enablement",
+    "sector": "Consumer Goods & Retail",
+    "segment": "Retail & Commerce"
+   },
+   {
+    "bucket": "Payments Processing, Merchant Acquiring & Money Movement",
+    "matched_tags": [
+     "payment processing"
+    ],
+    "path": "Financials › Banking Lending & Payments › Payments Processing, Merchant Acquiring & Money Movement",
+    "sector": "Financials",
+    "segment": "Banking Lending & Payments"
+   },
+   {
+    "bucket": "Enterprise Connectivity, Network Services & Communications Platforms",
+    "matched_tags": [
+     "wholesale telecom"
+    ],
+    "path": "Communications › Telecom & Connectivity › Enterprise Connectivity, Network Services & Communications Platforms",
+    "sector": "Communications",
+    "segment": "Telecom & Connectivity"
+   }
+  ],
+  "revenue_themes": [
+   "retail POS systems",
+   "payment processing",
+   "wholesale telecom"
+  ],
+  "sector": "Communication Services",
+  "website": "https://www.idt.net"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "wait",
+  "lane_rank": 15,
+  "setup_label": "countertrend",
+  "why_now": "Structural analogs leads the readiness mix (+11.7); countertrend move"
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 60,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 85,
+    "universe_n": 1956,
+    "universe_pct": 89,
+    "value": 0.0019
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Comm. Services",
+    "sector_n": 42,
+    "sector_pct": 45,
+    "universe_n": 1775,
+    "universe_pct": 48,
+    "value": 0.1477
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 32,
+    "universe_n": 1908,
+    "universe_pct": 39,
+    "value": 0.3918
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Comm. Services",
+    "sector_n": 41,
+    "sector_pct": 41,
+    "universe_n": 1908,
+    "universe_pct": 46,
+    "value": 0.099
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Comm. Services",
+    "sector_n": 27,
+    "sector_pct": 44,
+    "universe_n": 1427,
+    "universe_pct": 49,
+    "value": 19.8011
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Comm. Services",
+    "sector_n": 42,
+    "sector_pct": 40,
+    "universe_n": 1732,
+    "universe_pct": 35,
+    "value": 0.0445
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Comm. Services",
+    "sector_n": 42,
+    "sector_pct": 81,
+    "universe_n": 1971,
+    "universe_pct": 80,
+    "value": 0.2376
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Comm. Services",
+    "sector_n": 42,
+    "sector_pct": 88,
+    "universe_n": 1939,
+    "universe_pct": 92,
+    "value": 0.063
+   }
+  }
+ },
+ "signal_rank": 633,
+ "structural_analogs": {
+  "gp_core_pct": 66.1,
+  "gp_core_ratio": 1.6131,
+  "matches": [
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2454,
+    "actual_upside": 0.2454,
+    "days_in_region": 86,
+    "end_date": "2013-01-09",
+    "end_reason": "reversal",
+    "seq_len": 86,
+    "similarity": 0.6481,
+    "start_date": "2012-10-03",
+    "ticker": "CYBX",
+    "total_distance": 0.2168,
+    "trigger_date": "2012-11-09",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1067,
+    "actual_return": 0.0027,
+    "actual_upside": 0.0733,
+    "days_in_region": 89,
+    "end_date": "2014-06-09",
+    "end_reason": "reversal",
+    "seq_len": 89,
+    "similarity": 0.6454,
+    "start_date": "2013-12-23",
+    "ticker": "LZB",
+    "total_distance": 0.219,
+    "trigger_date": "2014-02-04",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0005,
+    "actual_return": 0.2944,
+    "actual_upside": 0.2944,
+    "days_in_region": 88,
+    "end_date": "2015-08-10",
+    "end_reason": "reversal",
+    "seq_len": 88,
+    "similarity": 0.6392,
+    "start_date": "2015-03-23",
+    "ticker": "ICLR",
+    "total_distance": 0.2238,
+    "trigger_date": "2015-04-30",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3056,
+    "actual_upside": 0.3056,
+    "days_in_region": 94,
+    "end_date": "2014-02-24",
+    "end_reason": "reversal",
+    "seq_len": 94,
+    "similarity": 0.6372,
+    "start_date": "2013-12-06",
+    "ticker": "AKRX",
+    "total_distance": 0.2254,
+    "trigger_date": "2014-01-27",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0122,
+    "actual_return": 0.2574,
+    "actual_upside": 0.2574,
+    "days_in_region": 95,
+    "end_date": "2018-06-18",
+    "end_reason": "reversal",
+    "seq_len": 95,
+    "similarity": 0.6327,
+    "start_date": "2018-03-21",
+    "ticker": "NEWR",
+    "total_distance": 0.2289,
+    "trigger_date": "2018-05-01",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.2572,
+    "actual_return": -0.0751,
+    "actual_upside": 0.0762,
+    "days_in_region": 99,
+    "end_date": "2005-12-14",
+    "end_reason": "reversal",
+    "seq_len": 99,
+    "similarity": 0.6316,
+    "start_date": "2005-03-15",
+    "ticker": "FL",
+    "total_distance": 0.2297,
+    "trigger_date": "2005-05-09",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.4216,
+    "actual_upside": 0.4216,
+    "days_in_region": 93,
+    "end_date": "2018-08-03",
+    "end_reason": "reversal",
+    "seq_len": 93,
+    "similarity": 0.6297,
+    "start_date": "2018-03-21",
+    "ticker": "VPG",
+    "total_distance": 0.2312,
+    "trigger_date": "2018-04-04",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.108,
+    "actual_return": 0.0264,
+    "actual_upside": 0.044,
+    "days_in_region": 90,
+    "end_date": "2006-07-11",
+    "end_reason": "reversal",
+    "seq_len": 90,
+    "similarity": 0.6286,
+    "start_date": "2006-04-04",
+    "ticker": "THO",
+    "total_distance": 0.2322,
+    "trigger_date": "2006-05-16",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.3425,
+    "actual_return": -0.116,
+    "actual_upside": 0.0088,
+    "days_in_region": 99,
+    "end_date": "2015-12-01",
+    "end_reason": "reversal",
+    "seq_len": 99,
+    "similarity": 0.6227,
+    "start_date": "2015-06-02",
+    "ticker": "TTMI",
+    "total_distance": 0.2369,
+    "trigger_date": "2015-07-27",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0279,
+    "actual_return": 0.1653,
+    "actual_upside": 0.1653,
+    "days_in_region": 88,
+    "end_date": "2014-09-11",
+    "end_reason": "reversal",
+    "seq_len": 88,
+    "similarity": 0.622,
+    "start_date": "2014-03-18",
+    "ticker": "JACK",
+    "total_distance": 0.2374,
+    "trigger_date": "2014-04-25",
+    "trigger_type": "shallow_drawdown"
+   }
+  ],
+  "panel": {
+   "edge": 0.0876,
+   "hit_hi": 0.849,
+   "hit_lo": 0.702,
+   "hit_rate": 0.784,
+   "median_final": 0.1573,
+   "median_pain": 0.0728,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": 0.0264,
+   "p_pain_gt5": 0.549,
+   "return_to_pain": 1.695
+  },
+  "stats": {
+   "avg_similarity": 0.589,
+   "avg_trough": 0.1007,
+   "avg_upside": 0.1629,
+   "median_pain": 0.0784,
+   "median_return": 0.1174,
+   "n_matches": 200,
+   "p25_return": -0.0267,
+   "p_pain_gt5": 0.59,
+   "return_to_pain": 1.193,
+   "top5_avg_trough": 0.0239,
+   "top5_avg_upside": 0.2352,
+   "top_similarity": 0.648,
+   "win_rate": 0.7
+  },
+  "total_matches": 200
+ },
+ "ticker": "IDT",
+ "trending": {
+  "acceleration": -0.0023,
+  "avg_vol_20d": 190493.334,
+  "base_high_120": 84.46,
+  "breakout_confirmed": 0,
+  "close": 78.98,
+  "momentum_score": 0.7738,
+  "momentum_start": "2026-06-23",
+  "range_20": 0.1625,
+  "range_50": 0.1702,
+  "rank": 1365,
+  "rank_down": null,
+  "rank_up": 363,
+  "ret_120": 0.5107,
+  "ret_20": -0.049,
+  "ret_60": 0.1356,
+  "rundown_score": 0.3582,
+  "score_date": "2026-12-10",
+  "slope_20": -0.0017,
+  "slope_60": 0.0006,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "IDT",
+  "total_score": 0.335,
+  "trend_ratio": 1.1723,
+  "vcp_detected": 0,
+  "vcp_score": 0.0424
+ }
+}

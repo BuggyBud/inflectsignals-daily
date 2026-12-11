@@ -1,0 +1,1105 @@
+{
+ "date": "2026-12-10",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 175,
+   "region_start": "2026-06-30",
+   "trigger_date": "2026-09-11",
+   "trigger_type": "drawdown"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.7089,
+    "downside_q50": -0.0624,
+    "ev_score": 0.1037,
+    "region_start": "2026-05-19",
+    "seq_len": 200,
+    "trigger_date": "2026-10-30",
+    "trigger_type": "runup",
+    "upside_q25": 0.0815,
+    "upside_q50": 0.1601,
+    "upside_q75": 0.2692
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 17,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 65633368.0,
+    "importance": 0.0003,
+    "importance_pct": 0.5598,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "book_value_per_share",
+    "feature_value": 99.2757,
+    "importance": 0.0001,
+    "importance_pct": 0.247,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "sector_rank_1d",
+    "feature_value": 0.8182,
+    "importance": 0.0001,
+    "importance_pct": 0.1932,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0475,
+  "adx_14": 20.4831,
+  "altman_z_score": 4.4383,
+  "amihud_illiquidity": 0.0002,
+  "avg_volume": 318798.2627,
+  "beta_252d": 0.6839,
+  "book_value_per_share": 99.2757,
+  "correlation_spy_60d": 0.6393,
+  "current_liabilities": 1096.9,
+  "current_ratio": 1.695,
+  "daily_earnings_yield": 0.0562,
+  "daily_fcf_yield": 0.0303,
+  "daily_pb": 3.1789,
+  "daily_pe": 17.7962,
+  "daily_ps": 2.037,
+  "days_since_52w_high": 235.0,
+  "debt_ebitda": 0.9274,
+  "debt_to_equity": 0.2345,
+  "dividend_yield": 0.0,
+  "dollar_volume_20d_avg": 76586833.261,
+  "earnings_quality": 1.7653,
+  "ebitda_growth_yoy": 0.002,
+  "enterprise_value": 9516.2312,
+  "eps_basic": 5.77,
+  "eps_cagr_3y": 0.1715,
+  "eps_cagr_5y": 0.1558,
+  "eps_diluted": 5.63,
+  "eps_growth_accel": 0.1742,
+  "eps_growth_qoq": 0.2382,
+  "eps_growth_yoy": 0.3626,
+  "eps_growth_yoy_q2": 0.1885,
+  "eps_growth_yoy_q3": 0.0348,
+  "eps_growth_yoy_q4": -0.0417,
+  "eps_growth_yoy_q5": -0.062,
+  "eps_growth_yoy_q6": 0.04,
+  "eps_growth_yoy_q7": 0.1156,
+  "eps_growth_yoy_q8": 0.176,
+  "eps_history_8q": [
+   3.35,
+   2.45,
+   3.12,
+   3.61,
+   3.82,
+   3.09,
+   4.56,
+   5.63
+  ],
+  "eps_ttm": 17.3554,
+  "ev_to_ebitda": 12.6546,
+  "ev_to_fcf": 33.2503,
+  "ev_to_sales": 7.6472,
+  "fcf_growth_yoy": -0.9291,
+  "fcf_margin": 0.23,
+  "fcf_per_share": 9.5527,
+  "gross_margin": 0.5096,
+  "gross_margin_change_yoy": 0.037,
+  "gross_margin_history": [
+   0.487,
+   0.4913,
+   0.494,
+   0.4971,
+   0.4997,
+   0.5096
+  ],
+  "inc_roic": -0.4539,
+  "interest_coverage": 27.148,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 9455.1312,
+  "net_income": 173.0,
+  "net_margin": 0.1145,
+  "operating_income": 227.0,
+  "operating_margin": 0.1538,
+  "operating_margin_change_yoy": 0.0309,
+  "pb_ratio": 3.1111,
+  "pe_percentile_1y": 0.9484,
+  "pe_ratio": 17.7962,
+  "peg_trailing": 0.4799,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.8199,
+  "price_vs_sma200": 0.9933,
+  "ps_percentile_1y": 0.631,
+  "ps_ratio": 1.9738,
+  "quarter_labels_8q": [
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26",
+   "Q4 '26"
+  ],
+  "quarterly_eps_growth_yoy": 0.5596,
+  "quarterly_eps_growth_yoy_8q": [
+   0.0436,
+   -0.1373,
+   -0.1381,
+   -0.0424,
+   0.1403,
+   0.2612,
+   0.4615,
+   0.5596
+  ],
+  "quarterly_revenue_growth_yoy": 0.0292,
+  "quarterly_revenue_growth_yoy_8q": [
+   0.0181,
+   0.1108,
+   0.2174,
+   0.1713,
+   0.2019,
+   0.0491,
+   0.0165,
+   0.0292
+  ],
+  "revenue_cagr_3y": 0.0551,
+  "revenue_cagr_5y": 0.0605,
+  "revenue_growth_accel": -0.0368,
+  "revenue_growth_qoq": 0.0387,
+  "revenue_growth_yoy": 0.0682,
+  "revenue_growth_yoy_q2": 0.105,
+  "revenue_growth_yoy_q3": 0.1589,
+  "revenue_growth_yoy_q4": 0.1762,
+  "revenue_growth_yoy_q5": 0.1314,
+  "revenue_growth_yoy_q6": 0.0916,
+  "revenue_growth_yoy_q7": 0.0278,
+  "revenue_growth_yoy_q8": -0.008,
+  "revenue_history_8q": [
+   951.6,
+   1006.3,
+   1178.6,
+   1209.1,
+   1143.7,
+   1055.7,
+   1198.0,
+   1244.4
+  ],
+  "revenue_per_share": 41.5354,
+  "roa": 0.1117,
+  "roce": 0.1872,
+  "roe": 0.1824,
+  "roic": 0.1407,
+  "rsi_14": 35.7228,
+  "sector_momentum": 0.0169,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": -0.0302,
+  "stock_vs_spy_20d": 0.0006,
+  "total_assets": 4873.5,
+  "vol_regime": 1.1563,
+  "volatility_20d": 0.0246,
+  "volatility_60d": 0.0213,
+  "w52_high": 380.17,
+  "w52_low": 257.04
+ },
+ "market_characters": [
+  {
+   "id": "g5",
+   "name": "Quality Compressed"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.0304,
+    "actual_return": 0.3081,
+    "actual_upside": 0.3081,
+    "days_in_region": 272,
+    "end_date": "2019-03-21",
+    "end_reason": "reversal",
+    "similarity": 0.9483,
+    "start_date": "2018-06-22",
+    "ticker": "REX",
+    "trigger_date": "2018-10-22",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.065,
+    "actual_return": 0.2014,
+    "actual_upside": 0.2014,
+    "days_in_region": 157,
+    "end_date": "2019-02-22",
+    "end_reason": "reversal",
+    "similarity": 0.9468,
+    "start_date": "2018-09-18",
+    "ticker": "ABM",
+    "trigger_date": "2018-12-06",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0297,
+    "actual_return": 0.0614,
+    "actual_upside": 0.1446,
+    "days_in_region": 318,
+    "end_date": "2019-04-04",
+    "end_reason": "reversal",
+    "similarity": 0.9449,
+    "start_date": "2018-05-21",
+    "ticker": "WIT",
+    "trigger_date": "2018-07-12",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0164,
+    "actual_return": -0.0106,
+    "actual_upside": 0.1015,
+    "days_in_region": 204,
+    "end_date": "2017-01-17",
+    "end_reason": "reversal",
+    "similarity": 0.9449,
+    "start_date": "2016-06-27",
+    "ticker": "ESL",
+    "trigger_date": "2016-11-11",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1466,
+    "actual_return": 0.1466,
+    "actual_upside": 0.1466,
+    "days_in_region": 196,
+    "end_date": "2019-02-19",
+    "end_reason": "reversal",
+    "similarity": 0.9445,
+    "start_date": "2018-08-07",
+    "ticker": "HUBG",
+    "trigger_date": "2018-12-10",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": -0.0907,
+    "actual_return": 0.0584,
+    "actual_upside": 0.0919,
+    "days_in_region": 180,
+    "end_date": "2019-01-15",
+    "end_reason": "reversal",
+    "similarity": 0.9444,
+    "start_date": "2018-07-19",
+    "ticker": "EFII",
+    "trigger_date": "2018-12-10",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": -0.0543,
+    "actual_return": 0.3927,
+    "actual_upside": 0.3927,
+    "days_in_region": 183,
+    "end_date": "2019-02-20",
+    "end_reason": "reversal",
+    "similarity": 0.944,
+    "start_date": "2018-08-21",
+    "ticker": "EGOV",
+    "trigger_date": "2018-09-26",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1286,
+    "actual_return": 0.1026,
+    "actual_upside": 0.1026,
+    "days_in_region": 186,
+    "end_date": "2019-02-22",
+    "end_reason": "reversal",
+    "similarity": 0.9437,
+    "start_date": "2018-08-20",
+    "ticker": "EPC",
+    "trigger_date": "2018-09-14",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1215,
+    "actual_return": 0.0364,
+    "actual_upside": 0.0526,
+    "days_in_region": 478,
+    "end_date": "1991-03-27",
+    "end_reason": "reversal",
+    "similarity": 0.9436,
+    "start_date": "1989-12-04",
+    "ticker": "MRO",
+    "trigger_date": "1990-04-24",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0294,
+    "actual_return": 0.3612,
+    "actual_upside": 0.3612,
+    "days_in_region": 256,
+    "end_date": "2019-04-02",
+    "end_reason": "reversal",
+    "similarity": 0.9435,
+    "start_date": "2018-07-20",
+    "ticker": "DSPG",
+    "trigger_date": "2018-12-11",
+    "trigger_type": "shallow_drawdown"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0582,
+   "avg_similarity": 0.941,
+   "avg_trough": 0.0582,
+   "avg_upside": 0.2358,
+   "best_return": 0.5495,
+   "downside_range": [
+    -0.2399,
+    0.0
+   ],
+   "median_return": 0.1894,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": 0.0953,
+   "return_p5": -0.1108,
+   "return_p75": 0.2637,
+   "return_p95": 0.4692,
+   "sim_weighted_win_rate": 0.9,
+   "top5_avg_trough": 0.0576,
+   "top5_avg_upside": 0.1804,
+   "top_similarity": 0.948,
+   "upside_range": [
+    0.0139,
+    0.6423
+   ],
+   "win_rate": 0.9,
+   "worst_return": -0.2399,
+   "years_span": 10
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Building Products, Fixtures & Architectural Materials",
+   "Electrical Equipment, Power Components & Grid Hardware",
+   "Enterprise Applications & Workflow Software"
+  ],
+  "groups": {
+   "Building Products, Fixtures & Architectural Materials": [
+    {
+     "market_cap_m": 749.2837,
+     "price_vs_sma200": 0.8788,
+     "return_30d": 0.1644,
+     "return_7d": 0.355,
+     "revenue_driver": "kitchen and bath cabinetry",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0056,
+     "ticker": "AMWD"
+    },
+    {
+     "market_cap_m": 6700.3661,
+     "price_vs_sma200": 1.063,
+     "return_30d": 0.136,
+     "return_7d": -0.0194,
+     "revenue_driver": "ceiling systems",
+     "signal_rank": 1002,
+     "stock_vs_spy_20d": 0.0828,
+     "ticker": "AWI"
+    },
+    {
+     "market_cap_m": 267.9923,
+     "price_vs_sma200": 1.1404,
+     "return_30d": 0.1188,
+     "return_7d": 0.1885,
+     "revenue_driver": "insulated piping systems",
+     "signal_rank": 187,
+     "stock_vs_spy_20d": 0.2198,
+     "ticker": "PPIH"
+    },
+    {
+     "market_cap_m": 5132.3296,
+     "price_vs_sma200": 0.8718,
+     "return_30d": 0.0936,
+     "return_7d": 0.0066,
+     "revenue_driver": "rooftop HVAC units",
+     "signal_rank": 1538,
+     "stock_vs_spy_20d": 0.1585,
+     "ticker": "AAON"
+    },
+    {
+     "market_cap_m": 7197.9883,
+     "price_vs_sma200": 1.0264,
+     "return_30d": 0.0447,
+     "return_7d": -0.0238,
+     "revenue_driver": "residential water heaters",
+     "signal_rank": 473,
+     "stock_vs_spy_20d": 0.0592,
+     "ticker": "AOS"
+    },
+    {
+     "market_cap_m": 13148.5037,
+     "price_vs_sma200": 1.0306,
+     "return_30d": 0.0148,
+     "return_7d": -0.0441,
+     "revenue_driver": "water quality systems",
+     "signal_rank": 540,
+     "stock_vs_spy_20d": 0.0403,
+     "ticker": "WTS"
+    },
+    {
+     "market_cap_m": 860.44,
+     "price_vs_sma200": 1.1445,
+     "return_30d": 0.0127,
+     "return_7d": -0.0477,
+     "revenue_driver": "architectural glass fabrication",
+     "signal_rank": 331,
+     "stock_vs_spy_20d": 0.0207,
+     "ticker": "APOG"
+    },
+    {
+     "market_cap_m": 7383.3981,
+     "price_vs_sma200": 1.4686,
+     "return_30d": 0.0074,
+     "return_7d": 0.0021,
+     "revenue_driver": "architectural glass fabrication",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0135,
+     "ticker": "APGE"
+    },
+    {
+     "market_cap_m": 9161.8586,
+     "price_vs_sma200": 0.9933,
+     "return_30d": -0.0259,
+     "return_7d": -0.0193,
+     "revenue_driver": "LED lighting systems",
+     "signal_rank": 969,
+     "stock_vs_spy_20d": 0.0006,
+     "ticker": "AYI"
+    },
+    {
+     "market_cap_m": 534.7996,
+     "price_vs_sma200": 0.6548,
+     "return_30d": -0.3226,
+     "return_7d": -0.05,
+     "revenue_driver": "commercial LED lighting",
+     "signal_rank": 449,
+     "stock_vs_spy_20d": -0.0564,
+     "ticker": "LYTS"
+    }
+   ],
+   "Electrical Equipment, Power Components & Grid Hardware": [
+    {
+     "market_cap_m": 1412.572,
+     "price_vs_sma200": 1.4776,
+     "return_30d": 0.2356,
+     "return_7d": 0.0347,
+     "revenue_driver": "private lte spectrum licensing to utilities",
+     "signal_rank": 1562,
+     "stock_vs_spy_20d": 0.4951,
+     "ticker": "ATEX"
+    },
+    {
+     "market_cap_m": 3156.731,
+     "price_vs_sma200": 1.2435,
+     "return_30d": 0.014,
+     "return_7d": 0.0012,
+     "revenue_driver": "electrical conduit and fittings",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0159,
+     "ticker": "ATKR"
+    },
+    {
+     "market_cap_m": 9161.8586,
+     "price_vs_sma200": 0.9933,
+     "return_30d": -0.0259,
+     "return_7d": -0.0193,
+     "revenue_driver": "LED lighting systems",
+     "signal_rank": 969,
+     "stock_vs_spy_20d": 0.0006,
+     "ticker": "AYI"
+    },
+    {
+     "market_cap_m": 11224.1224,
+     "price_vs_sma200": 0.9066,
+     "return_30d": -0.0555,
+     "return_7d": -0.0685,
+     "revenue_driver": "power transmission distribution",
+     "signal_rank": 368,
+     "stock_vs_spy_20d": 0.0123,
+     "ticker": "AIT"
+    },
+    {
+     "market_cap_m": 4109.0925,
+     "price_vs_sma200": 0.8901,
+     "return_30d": -0.102,
+     "return_7d": -0.0637,
+     "revenue_driver": "metal coating and galvanizing",
+     "signal_rank": 144,
+     "stock_vs_spy_20d": 0.003,
+     "ticker": "AZZ"
+    },
+    {
+     "market_cap_m": 8197.8365,
+     "price_vs_sma200": 0.6903,
+     "return_30d": -0.1485,
+     "return_7d": -0.1146,
+     "revenue_driver": "power conversion systems",
+     "signal_rank": 1670,
+     "stock_vs_spy_20d": -0.0339,
+     "ticker": "AEIS"
+    },
+    {
+     "market_cap_m": 1186.6106,
+     "price_vs_sma200": 0.6818,
+     "return_30d": -0.1717,
+     "return_7d": -0.0785,
+     "revenue_driver": "grid control systems",
+     "signal_rank": 1582,
+     "stock_vs_spy_20d": -0.0187,
+     "ticker": "AMSC"
+    },
+    {
+     "market_cap_m": 92885.1937,
+     "price_vs_sma200": 0.6485,
+     "return_30d": -0.2983,
+     "return_7d": -0.1588,
+     "revenue_driver": "data center cooling systems",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0231,
+     "ticker": "VRT"
+    },
+    {
+     "market_cap_m": 7127.2194,
+     "price_vs_sma200": 1.1488,
+     "return_30d": -1.0,
+     "return_7d": -1.0,
+     "revenue_driver": "construction aggregates",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0232,
+     "ticker": "ACA"
+    },
+    {
+     "market_cap_m": 1347.9851,
+     "price_vs_sma200": 0.853,
+     "return_30d": -1.0,
+     "return_7d": -1.0,
+     "revenue_driver": "precision motion controls",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0889,
+     "ticker": "ALNT"
+    }
+   ],
+   "Enterprise Applications & Workflow Software": [
+    {
+     "market_cap_m": 2308.9721,
+     "price_vs_sma200": 1.6777,
+     "return_30d": 0.0577,
+     "return_7d": -0.0056,
+     "revenue_driver": "low-code development SaaS",
+     "signal_rank": 1198,
+     "stock_vs_spy_20d": 0.1006,
+     "ticker": "APPN"
+    },
+    {
+     "market_cap_m": 14099.1668,
+     "price_vs_sma200": 1.3754,
+     "return_30d": 0.0366,
+     "return_7d": -0.0199,
+     "revenue_driver": "warehouse management systems",
+     "signal_rank": 1662,
+     "stock_vs_spy_20d": 0.0352,
+     "ticker": "MANH"
+    },
+    {
+     "market_cap_m": 546.7244,
+     "price_vs_sma200": 0.4877,
+     "return_30d": 0.0154,
+     "return_7d": -0.0246,
+     "revenue_driver": "enterprise SaaS platform",
+     "signal_rank": 1919,
+     "stock_vs_spy_20d": 0.0163,
+     "ticker": "BCAX"
+    },
+    {
+     "market_cap_m": 9161.8586,
+     "price_vs_sma200": 0.9933,
+     "return_30d": -0.0259,
+     "return_7d": -0.0193,
+     "revenue_driver": "LED lighting systems",
+     "signal_rank": 969,
+     "stock_vs_spy_20d": 0.0006,
+     "ticker": "AYI"
+    },
+    {
+     "market_cap_m": 87110.66,
+     "price_vs_sma200": 0.8367,
+     "return_30d": -0.1831,
+     "return_7d": -0.0857,
+     "revenue_driver": "creative software SaaS",
+     "signal_rank": 657,
+     "stock_vs_spy_20d": -0.0662,
+     "ticker": "ADBE"
+    },
+    {
+     "market_cap_m": 17246.9543,
+     "price_vs_sma200": 1.1338,
+     "return_30d": -0.2062,
+     "return_7d": -0.1323,
+     "revenue_driver": "P&C insurance core systems",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.1801,
+     "ticker": "GWRE"
+    },
+    {
+     "market_cap_m": 2617.4114,
+     "price_vs_sma200": 0.7716,
+     "return_30d": -0.2264,
+     "return_7d": -0.0898,
+     "revenue_driver": "contract electronics manufacturing",
+     "signal_rank": 806,
+     "stock_vs_spy_20d": -0.0515,
+     "ticker": "BHE"
+    },
+    {
+     "market_cap_m": 373.3718,
+     "price_vs_sma200": 0.5658,
+     "return_30d": -0.2296,
+     "return_7d": -0.0877,
+     "revenue_driver": "fleet management telematics",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.2004,
+     "ticker": "AIOT"
+    },
+    {
+     "market_cap_m": 1517.0909,
+     "price_vs_sma200": 1.0206,
+     "return_30d": -0.2894,
+     "return_7d": -0.1329,
+     "revenue_driver": "work management SaaS",
+     "signal_rank": 1388,
+     "stock_vs_spy_20d": -0.0736,
+     "ticker": "ASAN"
+    },
+    {
+     "market_cap_m": 298.985,
+     "price_vs_sma200": 0.2833,
+     "return_30d": null,
+     "return_7d": -0.1081,
+     "revenue_driver": "office printing systems",
+     "signal_rank": 1920,
+     "stock_vs_spy_20d": -0.2706,
+     "ticker": "XRX"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.6803,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.1084,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.1906,
+   "downside_q25": -0.1163,
+   "downside_q50": -0.0623,
+   "downside_q75": -0.0181,
+   "downside_q90": -0.0025,
+   "path_volatility": 0.0213,
+   "risk_reward": 2.6648,
+   "uncertainty": 0.3572,
+   "upside_q10": 0.0296,
+   "upside_q25": 0.0844,
+   "upside_q50": 0.1659,
+   "upside_q75": 0.273,
+   "upside_q90": 0.3868
+  },
+  "rank": 969,
+  "rank_score": 0.0929,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0,
+   "eps_growth_yoy": 0.3626,
+   "pe_ratio": 17.5018,
+   "revenue_growth_yoy": 0.0682,
+   "roe": 0.1824
+  },
+  "beta": 1.233,
+  "betaTTM": null,
+  "ceo": "Neil Ashe",
+  "companyName": "Acuity Brands, Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Acuity Brands, Inc. operates as a global provider of advanced lighting and building management solutions, serving markets both within North America and internationally. The company's operations are divided into two principal segments: Acuity Brands Lighting and Lighting Controls (ABL), and the Intelligent Spaces Group (ISG). The ABL division offers a comprehensive portfolio of commercial, architectural, and specialized lighting products, alongside control systems and related components, designed for a variety of indoor and outdoor applications. This segment markets its offerings under numerous well-known brands, including Lithonia Lighting, Holophane, Peerless, Gotham, Mark Architectural Lighting, Winona Lighting, Juno, Indy, Aculux, Healthcare Lighting, Hydrel, American Electric Lighting, Sunoptics, eldoLED, nLight, Sensor Switch, IOTA, A-Light, Cyclone, Eureka, Lumniaire LED, Luminis, Dark to Light, and RELOC Wiring Solutions. Its diverse customer base for lighting products spans electrical distributors, major retail home improvement chains, utility providers, national account clients, online retailers, dedicated lighting showrooms, and energy service firms. In contrast, the ISG segment focuses on sophisticated building management systems and location-aware applications, delivered through its Distech Controls, Atrius, and Rockpile Ventures brands. This includes serving system integrators, as well as end-users such as retail establishments, airports, and large corporate campuses. Established in 2001, Acuity Brands, Inc. maintains its corporate headquarters in Atlanta, Georgia.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NYSE",
+  "fullTimeEmployees": "13900",
+  "industry": "Electrical Equipment & Parts",
+  "ipoDate": "2001-12-03",
+  "latest_earnings_date": "2026-10-01",
+  "marketCapTTM": null,
+  "mktCap": 9445892818,
+  "peRatioTTM": null,
+  "price": 318.0915,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.1854,
+  "revenue_description": "Acuity Brands sells lighting, controls, and building-management solutions. Revenue is driven by unit volume growth and pricing realization in its core end markets, with new product introductions and geographic expansion as incremental catalysts.",
+  "revenue_description_themes": [
+   "end-market demand recovery and volume growth",
+   "pricing realization above input cost inflation",
+   "smart lighting and IoT expansion"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Electrical Equipment, Power Components & Grid Hardware",
+    "matched_tags": [
+     "LED lighting systems"
+    ],
+    "path": "Industrials & Transportation › Industrial Products & Services › Electrical Equipment, Power Components & Grid Hardware",
+    "sector": "Industrials & Transportation",
+    "segment": "Industrial Products & Services"
+   },
+   {
+    "bucket": "Enterprise Applications & Workflow Software",
+    "matched_tags": [
+     "building controls software"
+    ],
+    "path": "Technology › Software & Platforms › Enterprise Applications & Workflow Software",
+    "sector": "Technology",
+    "segment": "Software & Platforms"
+   },
+   {
+    "bucket": "Building Products, Fixtures & Architectural Materials",
+    "matched_tags": [
+     "commercial lighting"
+    ],
+    "path": "Real Estate & Infrastructure › Property & Infrastructure Services › Building Products, Fixtures & Architectural Materials",
+    "sector": "Real Estate & Infrastructure",
+    "segment": "Property & Infrastructure Services"
+   }
+  ],
+  "revenue_themes": [
+   "LED lighting systems",
+   "building controls software",
+   "commercial lighting"
+  ],
+  "sector": "Industrials",
+  "website": "https://www.acuityinc.com"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "act_now",
+  "lane_rank": 89,
+  "setup_label": "countertrend",
+  "why_now": "Structural analogs leads the readiness mix (+10.6); countertrend move"
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 62,
+   "label": "above_average",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Consumer Disc.",
+    "sector_n": 239,
+    "sector_pct": 69,
+    "universe_n": 1956,
+    "universe_pct": 61,
+    "value": 0.2345
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Consumer Disc.",
+    "sector_n": 245,
+    "sector_pct": 64,
+    "universe_n": 1775,
+    "universe_pct": 64,
+    "value": 0.3626
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Consumer Disc.",
+    "sector_n": 245,
+    "sector_pct": 80,
+    "universe_n": 1908,
+    "universe_pct": 52,
+    "value": 0.5096
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Consumer Disc.",
+    "sector_n": 245,
+    "sector_pct": 78,
+    "universe_n": 1908,
+    "universe_pct": 62,
+    "value": 0.1538
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Consumer Disc.",
+    "sector_n": 209,
+    "sector_pct": 61,
+    "universe_n": 1427,
+    "universe_pct": 57,
+    "value": 17.5018
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Consumer Disc.",
+    "sector_n": 245,
+    "sector_pct": 53,
+    "universe_n": 1732,
+    "universe_pct": 44,
+    "value": 0.0682
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Consumer Disc.",
+    "sector_n": 244,
+    "sector_pct": 64,
+    "universe_n": 1971,
+    "universe_pct": 72,
+    "value": 0.1824
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Consumer Disc.",
+    "sector_n": 239,
+    "sector_pct": 83,
+    "universe_n": 1939,
+    "universe_pct": 86,
+    "value": 0.0458
+   }
+  }
+ },
+ "signal_rank": 969,
+ "structural_analogs": {
+  "gp_core_pct": 58.1,
+  "gp_core_ratio": 1.4878,
+  "matches": [
+   {
+    "actual_downside": -0.1624,
+    "actual_return": 0.1381,
+    "actual_upside": 0.1381,
+    "days_in_region": 153,
+    "end_date": "2016-03-31",
+    "end_reason": "reversal",
+    "seq_len": 153,
+    "similarity": 0.6019,
+    "start_date": "2015-08-14",
+    "ticker": "ETD",
+    "total_distance": 0.2538,
+    "trigger_date": "2015-09-30",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1987,
+    "actual_return": -0.1987,
+    "actual_upside": 0.0332,
+    "days_in_region": 108,
+    "end_date": "2022-03-08",
+    "end_reason": "reversal",
+    "seq_len": 108,
+    "similarity": 0.6003,
+    "start_date": "2021-10-12",
+    "ticker": "IEX",
+    "total_distance": 0.2552,
+    "trigger_date": "2021-12-16",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1224,
+    "actual_return": 0.0461,
+    "actual_upside": 0.0461,
+    "days_in_region": 161,
+    "end_date": "1999-11-10",
+    "end_reason": "reversal",
+    "seq_len": 161,
+    "similarity": 0.5956,
+    "start_date": "1999-01-25",
+    "ticker": "GHC",
+    "total_distance": 0.2591,
+    "trigger_date": "1999-03-23",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0355,
+    "actual_return": 0.2125,
+    "actual_upside": 0.2125,
+    "days_in_region": 144,
+    "end_date": "2014-06-06",
+    "end_reason": "reversal",
+    "seq_len": 144,
+    "similarity": 0.5917,
+    "start_date": "2013-12-31",
+    "ticker": "DDS",
+    "total_distance": 0.2624,
+    "trigger_date": "2014-02-04",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2171,
+    "actual_upside": 0.2171,
+    "days_in_region": 166,
+    "end_date": "2019-01-22",
+    "end_reason": "reversal",
+    "seq_len": 166,
+    "similarity": 0.5911,
+    "start_date": "2018-07-25",
+    "ticker": "BIIB",
+    "total_distance": 0.2629,
+    "trigger_date": "2018-12-24",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.321,
+    "actual_upside": 0.321,
+    "days_in_region": 130,
+    "end_date": "2019-04-15",
+    "end_reason": "reversal",
+    "seq_len": 130,
+    "similarity": 0.5845,
+    "start_date": "2018-09-14",
+    "ticker": "CHKP",
+    "total_distance": 0.2685,
+    "trigger_date": "2018-12-24",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1118,
+    "actual_return": 0.4017,
+    "actual_upside": 0.4017,
+    "days_in_region": 147,
+    "end_date": "2017-01-13",
+    "end_reason": "reversal",
+    "seq_len": 147,
+    "similarity": 0.5789,
+    "start_date": "2016-04-26",
+    "ticker": "MGLN",
+    "total_distance": 0.2733,
+    "trigger_date": "2016-06-28",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0453,
+    "actual_return": 0.044,
+    "actual_upside": 0.044,
+    "days_in_region": 135,
+    "end_date": "2013-04-11",
+    "end_reason": "reversal",
+    "seq_len": 135,
+    "similarity": 0.5787,
+    "start_date": "2012-10-16",
+    "ticker": "EL",
+    "total_distance": 0.2735,
+    "trigger_date": "2012-11-12",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0016,
+    "actual_return": 0.2514,
+    "actual_upside": 0.2514,
+    "days_in_region": 174,
+    "end_date": "2016-07-06",
+    "end_reason": "reversal",
+    "seq_len": 174,
+    "similarity": 0.5769,
+    "start_date": "2015-10-29",
+    "ticker": "LLL",
+    "total_distance": 0.2751,
+    "trigger_date": "2016-01-15",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.3085,
+    "actual_return": -0.3085,
+    "actual_upside": 0.2221,
+    "days_in_region": 104,
+    "end_date": "2020-03-23",
+    "end_reason": "reversal",
+    "seq_len": 104,
+    "similarity": 0.5758,
+    "start_date": "2019-08-23",
+    "ticker": "ALLE",
+    "total_distance": 0.276,
+    "trigger_date": "2019-10-18",
+    "trigger_type": "shallow_runup"
+   }
+  ],
+  "panel": {
+   "edge": 0.05,
+   "hit_hi": 0.832,
+   "hit_lo": 0.681,
+   "hit_rate": 0.765,
+   "median_final": 0.0976,
+   "median_pain": 0.0514,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": 0.0317,
+   "p_pain_gt5": 0.51,
+   "return_to_pain": 1.366
+  },
+  "stats": {
+   "avg_similarity": 0.549,
+   "avg_trough": 0.0797,
+   "avg_upside": 0.1257,
+   "median_pain": 0.0454,
+   "median_return": 0.0801,
+   "n_matches": 200,
+   "p25_return": -0.0432,
+   "p_pain_gt5": 0.475,
+   "return_to_pain": 1.225,
+   "top5_avg_trough": 0.1038,
+   "top5_avg_upside": 0.1294,
+   "top_similarity": 0.602,
+   "win_rate": 0.695
+  },
+  "total_matches": 200
+ },
+ "ticker": "AYI",
+ "trending": {
+  "acceleration": -0.0026,
+  "avg_vol_20d": 253515.9009,
+  "base_high_120": 376.66,
+  "breakout_confirmed": 0,
+  "close": 341.35,
+  "momentum_score": 0.5853,
+  "momentum_start": "2026-06-25",
+  "range_20": 0.1186,
+  "range_50": 0.2389,
+  "rank": 452,
+  "rank_down": null,
+  "rank_up": 351,
+  "ret_120": 0.212,
+  "ret_20": 0.0228,
+  "ret_60": 0.1119,
+  "rundown_score": 0.5263,
+  "score_date": "2026-08-26",
+  "slope_20": -0.0002,
+  "slope_60": 0.0023,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "AYI",
+  "total_score": 0.5362,
+  "trend_ratio": 1.0656,
+  "vcp_detected": 1,
+  "vcp_score": 0.5034
+ }
+}

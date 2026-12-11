@@ -1,0 +1,1036 @@
+{
+ "date": "2026-12-10",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 83,
+   "region_start": "2026-11-09",
+   "trigger_date": "2026-11-19",
+   "trigger_type": "severe_drawdown"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.1835,
+    "downside_q50": -0.0864,
+    "ev_score": 0.1553,
+    "region_start": "2026-06-10",
+    "seq_len": 188,
+    "trigger_date": "2026-11-25",
+    "trigger_type": "runup",
+    "upside_q25": 0.0979,
+    "upside_q50": 0.219,
+    "upside_q75": 0.3985
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 11,
+  "risk_flags": [
+   "high_volatility"
+  ],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 1082070016.0,
+    "importance": 0.0015,
+    "importance_pct": 0.2982,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "price_vs_low_52w",
+    "feature_value": 8.2225,
+    "importance": 0.001,
+    "importance_pct": 0.1934,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "volatility_20d",
+    "feature_value": 0.0459,
+    "importance": 0.0006,
+    "importance_pct": 0.1199,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "price_vs_sma200",
+    "feature_value": 2.1105,
+    "importance": 0.0005,
+    "importance_pct": 0.0908,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "ma_200_slope",
+    "feature_value": 0.1956,
+    "importance": 0.0004,
+    "importance_pct": 0.0763,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "daily_ps_change_20d",
+    "feature_value": -0.0402,
+    "importance": 0.0003,
+    "importance_pct": 0.0632,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "rally_from_low_20d",
+    "feature_value": 0.2241,
+    "importance": 0.0003,
+    "importance_pct": 0.0608,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "price_vs_low_change_5d",
+    "feature_value": -1.5455,
+    "importance": 0.0002,
+    "importance_pct": 0.0493,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "daily_ps",
+    "feature_value": 36.9328,
+    "importance": 0.0002,
+    "importance_pct": 0.0481,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": -0.408,
+  "adx_14": 41.0239,
+  "altman_z_score": 9.7518,
+  "amihud_illiquidity": 0.0,
+  "avg_volume": 14308940.4017,
+  "beta_252d": 1.0746,
+  "book_value_per_share": 17.0499,
+  "correlation_spy_60d": 0.4855,
+  "current_liabilities": 2028.0,
+  "current_ratio": 3.6213,
+  "daily_earnings_yield": -0.0299,
+  "daily_fcf_yield": 0.0228,
+  "daily_pb": 13.6398,
+  "daily_pe": -33.4368,
+  "daily_ps": 36.9328,
+  "days_since_52w_high": 22.0,
+  "debt_ebitda": -1.4952,
+  "debt_to_equity": 0.6112,
+  "dividend_yield": 0.0,
+  "dollar_volume_20d_avg": 2014665087.0267,
+  "earnings_quality": -9.6235,
+  "ebitda_growth_yoy": 0.1424,
+  "enterprise_value": 92263.316,
+  "eps_basic": 0.4,
+  "eps_cagr_3y": -1.918,
+  "eps_cagr_5y": -1.8336,
+  "eps_diluted": 0.38,
+  "eps_growth_accel": 0.1837,
+  "eps_growth_qoq": 1.2041,
+  "eps_growth_yoy": 0.1239,
+  "eps_growth_yoy_q2": -0.0598,
+  "eps_growth_yoy_q3": 0.0664,
+  "eps_growth_yoy_q4": 0.2166,
+  "eps_growth_yoy_q5": -0.3914,
+  "eps_growth_yoy_q6": 0.5098,
+  "eps_growth_yoy_q7": 0.4422,
+  "eps_growth_yoy_q8": 0.2504,
+  "eps_history_8q": [
+   -2.91,
+   -2.52,
+   -2.13,
+   -0.51,
+   -2.11,
+   -3.4,
+   -1.96,
+   0.38
+  ],
+  "eps_ttm": -7.1388,
+  "ev_to_ebitda": -33.0101,
+  "ev_to_fcf": -57.4491,
+  "ev_to_sales": 70.2691,
+  "fcf_growth_yoy": 0.4468,
+  "fcf_margin": -1.2232,
+  "fcf_per_share": -4.005,
+  "gross_margin": 0.28,
+  "gross_margin_change_yoy": -0.0887,
+  "gross_margin_history": [
+   0.5913,
+   0.5739,
+   0.6281,
+   0.2692,
+   0.2567,
+   0.28
+  ],
+  "inc_roic": 0.3133,
+  "interest_coverage": null,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 93255.316,
+  "net_income": 162.0,
+  "net_margin": -1.1046,
+  "operating_income": 130.0,
+  "operating_margin": -1.1604,
+  "operating_margin_change_yoy": 0.3549,
+  "pb_ratio": 14.0001,
+  "pe_percentile_1y": 0.9563,
+  "pe_ratio": -35.8519,
+  "peg_trailing": -2.9523,
+  "piotroski_f_score": 2.0,
+  "price_vs_high_52w": 0.8874,
+  "price_vs_sma200": 2.1105,
+  "ps_percentile_1y": 0.1111,
+  "ps_ratio": 39.3295,
+  "quarter_labels_8q": [
+   "Q4 '24",
+   "Q1 '25",
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": 1.7451,
+  "quarterly_eps_growth_yoy_8q": [
+   -6.2909,
+   0.1792,
+   0.3604,
+   -10.0,
+   0.2749,
+   -0.3492,
+   0.0798,
+   1.7451
+  ],
+  "quarterly_revenue_growth_yoy": 0.2923,
+  "quarterly_revenue_growth_yoy_8q": [
+   -0.6564,
+   -0.3533,
+   -0.4108,
+   -0.4544,
+   -0.2981,
+   2.6019,
+   0.0211,
+   0.2923
+  ],
+  "revenue_cagr_3y": -0.3483,
+  "revenue_cagr_5y": -0.2657,
+  "revenue_growth_accel": 0.4074,
+  "revenue_growth_qoq": 8.0552,
+  "revenue_growth_yoy": 0.1313,
+  "revenue_growth_yoy_q2": -0.2762,
+  "revenue_growth_yoy_q3": -0.2997,
+  "revenue_growth_yoy_q4": -0.3993,
+  "revenue_growth_yoy_q5": -0.5607,
+  "revenue_growth_yoy_q6": -0.3905,
+  "revenue_growth_yoy_q7": -0.3835,
+  "revenue_growth_yoy_q8": -0.5275,
+  "revenue_history_8q": [
+   966.0,
+   108.0,
+   142.0,
+   1016.0,
+   678.0,
+   389.0,
+   145.0,
+   1313.0
+  ],
+  "revenue_per_share": 3.2743,
+  "roa": -0.2283,
+  "roce": -0.295,
+  "roe": -0.4102,
+  "roic": -0.2438,
+  "rsi_14": 47.8548,
+  "sector_momentum": -0.0151,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.0251,
+  "stock_vs_spy_20d": 0.035,
+  "total_assets": 13468.0,
+  "vol_regime": 0.8051,
+  "volatility_20d": 0.0459,
+  "volatility_60d": 0.057,
+  "w52_high": 280.8,
+  "w52_low": 27.975
+ },
+ "market_characters": [
+  {
+   "id": "g3",
+   "name": "Explosive Gainers"
+  },
+  {
+   "id": "g4",
+   "name": "Volatile Uptrend"
+  },
+  {
+   "id": "g9",
+   "name": "Narrative Premium"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.151,
+    "actual_upside": 0.4902,
+    "days_in_region": 43,
+    "end_date": "2020-12-23",
+    "end_reason": "new_pattern",
+    "similarity": 0.9786,
+    "start_date": "2020-11-10",
+    "ticker": "BNTX",
+    "trigger_date": "2020-11-17",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.8895,
+    "actual_upside": 0.8895,
+    "days_in_region": 161,
+    "end_date": "2017-01-04",
+    "end_reason": "reversal",
+    "similarity": 0.9779,
+    "start_date": "2016-07-27",
+    "ticker": "AKS",
+    "trigger_date": "2016-11-07",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.1758,
+    "actual_return": -0.1758,
+    "actual_upside": 0.1079,
+    "days_in_region": 216,
+    "end_date": "2020-11-10",
+    "end_reason": "reversal",
+    "similarity": 0.9769,
+    "start_date": "2020-04-08",
+    "ticker": "TDOC",
+    "trigger_date": "2020-09-23",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3023,
+    "actual_return": -0.1051,
+    "actual_upside": 0.1581,
+    "days_in_region": 81,
+    "end_date": "2008-02-29",
+    "end_reason": "reversal",
+    "similarity": 0.9767,
+    "start_date": "2007-12-10",
+    "ticker": "GHM",
+    "trigger_date": "2007-12-20",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.2169,
+    "actual_return": 0.1044,
+    "actual_upside": 0.1044,
+    "days_in_region": 96,
+    "end_date": "2019-01-07",
+    "end_reason": "reversal",
+    "similarity": 0.9767,
+    "start_date": "2018-10-03",
+    "ticker": "NOG",
+    "trigger_date": "2018-10-18",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.2489,
+    "actual_return": -0.1461,
+    "actual_upside": 0.1337,
+    "days_in_region": 48,
+    "end_date": "2019-01-03",
+    "end_reason": "new_pattern",
+    "similarity": 0.9762,
+    "start_date": "2018-11-16",
+    "ticker": "CDNA",
+    "trigger_date": "2018-11-21",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0453,
+    "actual_return": 0.1655,
+    "actual_upside": 0.1655,
+    "days_in_region": 63,
+    "end_date": "1999-04-27",
+    "end_reason": "reversal",
+    "similarity": 0.9758,
+    "start_date": "1999-02-23",
+    "ticker": "IAC",
+    "trigger_date": "1999-03-25",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0351,
+    "actual_return": 0.6433,
+    "actual_upside": 0.6433,
+    "days_in_region": 118,
+    "end_date": "2017-03-13",
+    "end_reason": "reversal",
+    "similarity": 0.9755,
+    "start_date": "2016-11-15",
+    "ticker": "LNTH",
+    "trigger_date": "2016-12-23",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.1026,
+    "actual_return": -0.1026,
+    "actual_upside": 0.1198,
+    "days_in_region": 170,
+    "end_date": "2019-04-17",
+    "end_reason": "reversal",
+    "similarity": 0.9753,
+    "start_date": "2018-10-29",
+    "ticker": "VCEL",
+    "trigger_date": "2019-02-13",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3935,
+    "actual_return": -0.3935,
+    "actual_upside": 0.0977,
+    "days_in_region": 134,
+    "end_date": "1998-10-07",
+    "end_reason": "reversal",
+    "similarity": 0.9751,
+    "start_date": "1998-05-26",
+    "ticker": "LGTO",
+    "trigger_date": "1998-09-02",
+    "trigger_type": "runup"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.1416,
+   "avg_similarity": 0.974,
+   "avg_trough": 0.1416,
+   "avg_upside": 0.3214,
+   "best_return": 1.2014,
+   "downside_range": [
+    -0.3935,
+    0.0
+   ],
+   "median_return": 0.1147,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": -0.1373,
+   "return_p5": -0.3205,
+   "return_p75": 0.2771,
+   "return_p95": 0.9274,
+   "sim_weighted_win_rate": 0.64,
+   "top5_avg_trough": 0.139,
+   "top5_avg_upside": 0.35,
+   "top_similarity": 0.979,
+   "upside_range": [
+    0.0,
+    1.873
+   ],
+   "win_rate": 0.64,
+   "worst_return": -0.3935,
+   "years_span": 14
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Oncology Therapies",
+   "Vaccines, Plasma & Specialty Biologics"
+  ],
+  "groups": {
+   "Oncology Therapies": [
+    {
+     "market_cap_m": 1906.3488,
+     "price_vs_sma200": 1.5091,
+     "return_30d": 0.6156,
+     "return_7d": 0.0072,
+     "revenue_driver": "WT1 peptide vaccine",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.2784,
+     "ticker": "SLS"
+    },
+    {
+     "market_cap_m": 2383.6404,
+     "price_vs_sma200": 0.6159,
+     "return_30d": 0.1397,
+     "return_7d": 0.1856,
+     "revenue_driver": "conditionally active biologic ADC",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0661,
+     "ticker": "BIOA"
+    },
+    {
+     "market_cap_m": 99306.9492,
+     "price_vs_sma200": 2.1105,
+     "return_30d": 0.1146,
+     "return_7d": 0.0007,
+     "revenue_driver": "mRNA vaccine platform",
+     "signal_rank": 1830,
+     "stock_vs_spy_20d": 0.035,
+     "ticker": "MRNA"
+    },
+    {
+     "market_cap_m": 6584.8832,
+     "price_vs_sma200": 1.367,
+     "return_30d": 0.0049,
+     "return_7d": 0.0008,
+     "revenue_driver": "BCMA CAR-T platform",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.1239,
+     "ticker": "ACLX"
+    },
+    {
+     "market_cap_m": 5290.623,
+     "price_vs_sma200": 0.9003,
+     "return_30d": 0.0032,
+     "return_7d": -0.0201,
+     "revenue_driver": "antibody therapeutics",
+     "signal_rank": 1205,
+     "stock_vs_spy_20d": 0.1139,
+     "ticker": "ANAB"
+    },
+    {
+     "market_cap_m": 484.7575,
+     "price_vs_sma200": 0.8198,
+     "return_30d": -0.0395,
+     "return_7d": 0.0041,
+     "revenue_driver": "targeted protein degradation",
+     "signal_rank": 1603,
+     "stock_vs_spy_20d": 0.1316,
+     "ticker": "ARVN"
+    },
+    {
+     "market_cap_m": 219.0115,
+     "price_vs_sma200": 1.2269,
+     "return_30d": -0.0407,
+     "return_7d": -0.0312,
+     "revenue_driver": "immuno-oncology checkpoint antibodies",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0535,
+     "ticker": "AGEN"
+    },
+    {
+     "market_cap_m": 584.539,
+     "price_vs_sma200": 0.4494,
+     "return_30d": -0.2702,
+     "return_7d": -0.1596,
+     "revenue_driver": "oncology pipeline assets",
+     "signal_rank": 1896,
+     "stock_vs_spy_20d": -0.0748,
+     "ticker": "AVBP"
+    },
+    {
+     "market_cap_m": 101.9852,
+     "price_vs_sma200": 0.8561,
+     "return_30d": -0.2787,
+     "return_7d": -0.1258,
+     "revenue_driver": "precision oncology",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.0921,
+     "ticker": "BDTX"
+    },
+    {
+     "market_cap_m": 96.6504,
+     "price_vs_sma200": 0.6021,
+     "return_30d": -0.5108,
+     "return_7d": -0.3759,
+     "revenue_driver": "adjuvant vaccine platform",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0081,
+     "ticker": "ELTX"
+    }
+   ],
+   "Vaccines, Plasma & Specialty Biologics": [
+    {
+     "market_cap_m": 99306.9492,
+     "price_vs_sma200": 2.1105,
+     "return_30d": 0.1146,
+     "return_7d": 0.0007,
+     "revenue_driver": "mRNA vaccine platform",
+     "signal_rank": 1830,
+     "stock_vs_spy_20d": 0.035,
+     "ticker": "MRNA"
+    },
+    {
+     "market_cap_m": 2494.219,
+     "price_vs_sma200": 1.1788,
+     "return_30d": 0.0931,
+     "return_7d": -0.0588,
+     "revenue_driver": "plasma-derived immunoglobulin therapies",
+     "signal_rank": 295,
+     "stock_vs_spy_20d": 0.01,
+     "ticker": "ADMA"
+    },
+    {
+     "market_cap_m": 373196.9783,
+     "price_vs_sma200": 1.0684,
+     "return_30d": -0.0103,
+     "return_7d": -0.0115,
+     "revenue_driver": "oncology therapeutics",
+     "signal_rank": 947,
+     "stock_vs_spy_20d": 0.0229,
+     "ticker": "MRK"
+    },
+    {
+     "market_cap_m": 219.0115,
+     "price_vs_sma200": 1.2269,
+     "return_30d": -0.0407,
+     "return_7d": -0.0312,
+     "revenue_driver": "immuno-oncology checkpoint antibodies",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.0535,
+     "ticker": "AGEN"
+    },
+    {
+     "market_cap_m": 170571.24,
+     "price_vs_sma200": 1.035,
+     "return_30d": -0.0475,
+     "return_7d": -0.0078,
+     "revenue_driver": "vaccine portfolio",
+     "signal_rank": 842,
+     "stock_vs_spy_20d": 0.0276,
+     "ticker": "PFE"
+    },
+    {
+     "market_cap_m": 745.1608,
+     "price_vs_sma200": 0.5208,
+     "return_30d": -0.1648,
+     "return_7d": -0.1956,
+     "revenue_driver": "antibody therapeutics",
+     "signal_rank": 1959,
+     "stock_vs_spy_20d": -0.0655,
+     "ticker": "IVVD"
+    },
+    {
+     "market_cap_m": 33374.0446,
+     "price_vs_sma200": 0.8217,
+     "return_30d": -0.2626,
+     "return_7d": -0.093,
+     "revenue_driver": "COVID-19 vaccine revenue",
+     "signal_rank": 1666,
+     "stock_vs_spy_20d": -0.1623,
+     "ticker": "NVAX"
+    },
+    {
+     "market_cap_m": 172.751,
+     "price_vs_sma200": 1.2254,
+     "return_30d": -0.2635,
+     "return_7d": -0.0553,
+     "revenue_driver": "mRNA medicines",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.1325,
+     "ticker": "ARCT"
+    },
+    {
+     "market_cap_m": 328.25,
+     "price_vs_sma200": 0.6924,
+     "return_30d": -0.2948,
+     "return_7d": -0.0421,
+     "revenue_driver": "biodefense vaccines",
+     "signal_rank": 1371,
+     "stock_vs_spy_20d": -0.097,
+     "ticker": "EBS"
+    },
+    {
+     "market_cap_m": 41.2504,
+     "price_vs_sma200": 0.4768,
+     "return_30d": -0.4759,
+     "return_7d": -0.0988,
+     "revenue_driver": "DNA medicines",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.4597,
+     "ticker": "INO"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.0738,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.1558,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "WEAK",
+  "quantiles": {
+   "downside_q10": -0.3287,
+   "downside_q25": -0.1901,
+   "downside_q50": -0.1047,
+   "downside_q75": -0.0283,
+   "downside_q90": 0.0031,
+   "path_volatility": 0.0446,
+   "risk_reward": 2.3019,
+   "uncertainty": 0.6521,
+   "upside_q10": 0.0321,
+   "upside_q25": 0.1046,
+   "upside_q50": 0.2409,
+   "upside_q75": 0.4247,
+   "upside_q90": 0.6842
+  },
+  "rank": 1830,
+  "rank_score": 0.0172,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0,
+   "eps_growth_yoy": 0.1239,
+   "pe_ratio": -35.8519,
+   "revenue_growth_yoy": 0.1313,
+   "roe": -0.4102
+  },
+  "beta": 0.899,
+  "betaTTM": null,
+  "ceo": "Stéphane Bancel",
+  "companyName": "Moderna, Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Moderna, Inc., a biotechnology firm, is dedicated to the discovery, development, and commercialization of messenger RNA (mRNA) based therapies and preventive medicines. Its extensive research and development efforts target a broad spectrum of medical needs, including infectious diseases, cancer immunology, rare conditions, cardiovascular ailments, and autoimmune disorders, with operations spanning the United States, Europe, and other global markets. The company's diverse product pipeline encompasses various vaccine candidates: those for respiratory illnesses like COVID-19, influenza, and respiratory syncytial virus (RSV); latent viral infections such as cytomegalovirus (CMV), Epstein-Barr virus (EBV), human immunodeficiency virus (HIV), herpes simplex virus (HSV), and varicella-zoster virus (VZV); and public health threats like Zika and Nipah. Additionally, Moderna is advancing systemic secreted and cell surface-targeted therapeutics, an array of cancer vaccines (including personalized, KRAS, and checkpoint varieties), intratumoral immuno-oncology products, localized regenerative treatments, systemic intracellular medicines, and inhaled pulmonary solutions. Moderna maintains strategic alliances with several prominent entities, including AstraZeneca PLC, Merck & Co., Inc., Vertex Pharmaceuticals Incorporated, Vertex Pharmaceuticals (Europe) Limited, Carisma Therapeutics, Inc., Metagenomi, Inc., the Defense Advanced Research Projects Agency (DARPA), the Biomedical Advanced Research and Development Authority (BARDA), the Institute for Life Changing Medicines, and The Bill & Melinda Gates Foundation. It also holds a collaboration and license agreement with Chiesi Farmaceutici S.P.A. Founded in 2010 as Moderna Therapeutics, Inc., the company officially became Moderna, Inc. in August 2018. Its corporate headquarters are located in Cambridge, Massachusetts.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "4700",
+  "industry": "Biotechnology",
+  "ipoDate": "2018-12-07",
+  "latest_earnings_date": "2026-11-06",
+  "marketCapTTM": null,
+  "mktCap": 97987061516,
+  "peRatioTTM": null,
+  "price": 242.17,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": -0.3762,
+  "revenue_description": "Moderna develops and commercializes mRNA-based vaccines and therapeutics. Revenue is driven by COVID-19 booster vaccine sales and new mRNA vaccine launches (RSV, flu combination), with personalized cancer vaccines and rare disease therapies as pipeline catalysts.",
+  "revenue_description_themes": [
+   "RSV vaccine (mResvia) market penetration",
+   "mRNA combination COVID+flu vaccine commercial launch",
+   "personalized mRNA cancer vaccine (INT) partnership milestones"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Vaccines, Plasma & Specialty Biologics",
+    "matched_tags": [
+     "mRNA vaccine platform",
+     "respiratory vaccine portfolio"
+    ],
+    "path": "Healthcare & Life Sciences › Therapeutics & Biopharma › Vaccines, Plasma & Specialty Biologics",
+    "sector": "Healthcare & Life Sciences",
+    "segment": "Therapeutics & Biopharma"
+   },
+   {
+    "bucket": "Oncology Therapies",
+    "matched_tags": [
+     "personalized oncology therapeutics"
+    ],
+    "path": "Healthcare & Life Sciences › Therapeutics & Biopharma › Oncology Therapies",
+    "sector": "Healthcare & Life Sciences",
+    "segment": "Therapeutics & Biopharma"
+   }
+  ],
+  "revenue_themes": [
+   "mRNA vaccine platform",
+   "respiratory vaccine portfolio",
+   "personalized oncology therapeutics"
+  ],
+  "sector": "Healthcare",
+  "website": "https://www.modernatx.com"
+ },
+ "report": null,
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 34,
+   "label": "below_average",
+   "metric_count": 7
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Health Care",
+    "sector_n": 251,
+    "sector_pct": 31,
+    "universe_n": 1956,
+    "universe_pct": 40,
+    "value": 0.6112
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Health Care",
+    "sector_n": 251,
+    "sector_pct": 48,
+    "universe_n": 1775,
+    "universe_pct": 46,
+    "value": 0.1239
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Health Care",
+    "sector_n": 217,
+    "sector_pct": 14,
+    "universe_n": 1908,
+    "universe_pct": 24,
+    "value": 0.28
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Health Care",
+    "sector_n": 217,
+    "sector_pct": 13,
+    "universe_n": 1908,
+    "universe_pct": 5,
+    "value": -1.1604
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Health Care",
+    "sector_n": 226,
+    "sector_pct": 59,
+    "universe_n": 1732,
+    "universe_pct": 64,
+    "value": 0.1313
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Health Care",
+    "sector_n": 255,
+    "sector_pct": 22,
+    "universe_n": 1971,
+    "universe_pct": 10,
+    "value": -0.4102
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Health Care",
+    "sector_n": 250,
+    "sector_pct": 63,
+    "universe_n": 1939,
+    "universe_pct": 49,
+    "value": 0.0142
+   }
+  }
+ },
+ "signal_rank": 1830,
+ "structural_analogs": {
+  "gp_core_pct": 89.7,
+  "gp_core_ratio": 2.265,
+  "matches": [
+   {
+    "actual_downside": -0.1653,
+    "actual_return": 0.0625,
+    "actual_upside": 0.1462,
+    "days_in_region": 85,
+    "end_date": "2021-12-17",
+    "end_reason": "reversal",
+    "seq_len": 85,
+    "similarity": 0.3818,
+    "start_date": "2021-09-03",
+    "ticker": "NTLA",
+    "total_distance": 0.4814,
+    "trigger_date": "2021-10-05",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2974,
+    "actual_upside": 0.422,
+    "days_in_region": 72,
+    "end_date": "2000-11-09",
+    "end_reason": "reversal",
+    "seq_len": 72,
+    "similarity": 0.3765,
+    "start_date": "2000-09-28",
+    "ticker": "OSIP",
+    "total_distance": 0.4885,
+    "trigger_date": "2000-10-13",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.2092,
+    "actual_return": -0.0707,
+    "actual_upside": 0.0227,
+    "days_in_region": 72,
+    "end_date": "2015-04-17",
+    "end_reason": "reversal",
+    "seq_len": 72,
+    "similarity": 0.3733,
+    "start_date": "2015-01-14",
+    "ticker": "AGIO",
+    "total_distance": 0.4927,
+    "trigger_date": "2015-01-30",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.4151,
+    "actual_upside": 0.4151,
+    "days_in_region": 87,
+    "end_date": "2014-01-17",
+    "end_reason": "reversal",
+    "seq_len": 87,
+    "similarity": 0.372,
+    "start_date": "2013-10-18",
+    "ticker": "YELP",
+    "total_distance": 0.4945,
+    "trigger_date": "2013-11-08",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.3062,
+    "actual_return": -0.0473,
+    "actual_upside": 0.0212,
+    "days_in_region": 68,
+    "end_date": "2005-12-15",
+    "end_reason": "reversal",
+    "seq_len": 68,
+    "similarity": 0.3718,
+    "start_date": "2005-09-28",
+    "ticker": "MNTA",
+    "total_distance": 0.4947,
+    "trigger_date": "2005-10-07",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 1.1278,
+    "actual_upside": 1.1278,
+    "days_in_region": 88,
+    "end_date": "1998-07-01",
+    "end_reason": "reversal",
+    "seq_len": 88,
+    "similarity": 0.3693,
+    "start_date": "1998-04-22",
+    "ticker": "ELNK",
+    "total_distance": 0.498,
+    "trigger_date": "1998-04-27",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0627,
+    "actual_return": 0.4712,
+    "actual_upside": 0.4712,
+    "days_in_region": 81,
+    "end_date": "2001-02-21",
+    "end_reason": "reversal",
+    "seq_len": 81,
+    "similarity": 0.3693,
+    "start_date": "2000-11-16",
+    "ticker": "CIMA",
+    "total_distance": 0.4981,
+    "trigger_date": "2000-12-07",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0242,
+    "actual_return": 0.2661,
+    "actual_upside": 0.2661,
+    "days_in_region": 68,
+    "end_date": "2011-07-22",
+    "end_reason": "reversal",
+    "seq_len": 68,
+    "similarity": 0.3678,
+    "start_date": "2011-06-09",
+    "ticker": "VRUS",
+    "total_distance": 0.5001,
+    "trigger_date": "2011-06-20",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2723,
+    "actual_upside": 0.2723,
+    "days_in_region": 87,
+    "end_date": "2021-10-12",
+    "end_reason": "reversal",
+    "seq_len": 87,
+    "similarity": 0.3657,
+    "start_date": "2021-08-13",
+    "ticker": "IDT",
+    "total_distance": 0.5029,
+    "trigger_date": "2021-09-21",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": -0.1275,
+    "actual_return": 0.5861,
+    "actual_upside": 0.5861,
+    "days_in_region": 77,
+    "end_date": "2011-04-29",
+    "end_reason": "reversal",
+    "seq_len": 77,
+    "similarity": 0.3651,
+    "start_date": "2011-02-17",
+    "ticker": "FTK",
+    "total_distance": 0.5039,
+    "trigger_date": "2011-03-14",
+    "trigger_type": "shallow_drawdown"
+   }
+  ],
+  "panel": {
+   "edge": 0.1616,
+   "hit_hi": 0.776,
+   "hit_lo": 0.579,
+   "hit_rate": 0.686,
+   "median_final": 0.1855,
+   "median_pain": 0.1264,
+   "n": 35,
+   "n_eff": 35.0,
+   "p25_final": -0.0395,
+   "p_pain_gt5": 0.629,
+   "return_to_pain": 1.267
+  },
+  "stats": {
+   "avg_similarity": 0.326,
+   "avg_trough": 0.1532,
+   "avg_upside": 0.2814,
+   "median_pain": 0.1109,
+   "median_return": 0.1852,
+   "n_matches": 200,
+   "p25_return": -0.0376,
+   "p_pain_gt5": 0.665,
+   "return_to_pain": 1.415,
+   "top5_avg_trough": 0.1361,
+   "top5_avg_upside": 0.2054,
+   "top_similarity": 0.382,
+   "win_rate": 0.71
+  },
+  "total_matches": 200
+ },
+ "ticker": "MRNA",
+ "trending": {
+  "acceleration": 0.0067,
+  "avg_vol_20d": 8875603.5967,
+  "base_high_120": 269.0,
+  "breakout_confirmed": 0,
+  "close": 238.7,
+  "momentum_score": 0.9803,
+  "momentum_start": "2025-12-05",
+  "range_20": 0.3411,
+  "range_50": 0.4243,
+  "rank": 652,
+  "rank_down": null,
+  "rank_up": 285,
+  "ret_120": 3.0222,
+  "ret_20": -0.0402,
+  "ret_60": 0.6392,
+  "rundown_score": 0.0663,
+  "score_date": "2026-12-10",
+  "slope_20": 0.0111,
+  "slope_60": 0.0044,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "MRNA",
+  "total_score": 0.5098,
+  "trend_ratio": 1.7508,
+  "vcp_detected": 0,
+  "vcp_score": 0.1961
+ }
+}

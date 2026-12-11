@@ -1,0 +1,971 @@
+{
+ "date": "2026-12-10",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 164,
+   "region_start": "2026-07-16",
+   "trigger_date": "2026-12-03",
+   "trigger_type": "drawdown"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.9677,
+    "downside_q50": -0.0147,
+    "ev_score": 0.18,
+    "region_start": "2025-11-18",
+    "seq_len": 200,
+    "trigger_date": "2026-05-13",
+    "trigger_type": "runup",
+    "upside_q25": 0.1111,
+    "upside_q50": 0.1936,
+    "upside_q75": 0.3061
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 14,
+  "risk_flags": [],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "volatility_20d",
+    "feature_value": 0.0101,
+    "importance": 0.0002,
+    "importance_pct": 0.2503,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "williams_14",
+    "feature_value": -99.1101,
+    "importance": 0.0002,
+    "importance_pct": 0.1756,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "beta_252d",
+    "feature_value": 0.2175,
+    "importance": 0.0002,
+    "importance_pct": 0.1658,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "return_1d",
+    "feature_value": -0.0168,
+    "importance": 0.0001,
+    "importance_pct": 0.1559,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 21652530.0,
+    "importance": 0.0001,
+    "importance_pct": 0.1339,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "historical_recovery_rate",
+    "feature_value": 0.7758,
+    "importance": 0.0001,
+    "importance_pct": 0.1186,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": 0.0114,
+  "adx_14": 64.026,
+  "altman_z_score": -0.4948,
+  "amihud_illiquidity": 0.0006,
+  "avg_volume": 471145.2038,
+  "beta_252d": 0.2175,
+  "book_value_per_share": 42.2422,
+  "correlation_spy_60d": 0.4814,
+  "current_liabilities": 17045.665,
+  "current_ratio": 0.2147,
+  "daily_earnings_yield": 0.0975,
+  "daily_fcf_yield": 0.1509,
+  "daily_pb": 0.7684,
+  "daily_pe": 10.2565,
+  "daily_ps": 1.8039,
+  "days_since_52w_high": 103.0,
+  "debt_ebitda": 5.2511,
+  "debt_to_equity": 0.4506,
+  "dividend_yield": 0.0182,
+  "dollar_volume_20d_avg": 17025153.5979,
+  "earnings_quality": 1.1476,
+  "ebitda_growth_yoy": null,
+  "enterprise_value": -259.6881,
+  "eps_basic": 1.09,
+  "eps_cagr_3y": null,
+  "eps_cagr_5y": null,
+  "eps_diluted": 1.09,
+  "eps_growth_accel": null,
+  "eps_growth_qoq": 0.5571,
+  "eps_growth_yoy": null,
+  "eps_growth_yoy_q2": null,
+  "eps_growth_yoy_q3": null,
+  "eps_growth_yoy_q4": null,
+  "eps_growth_yoy_q5": null,
+  "eps_growth_yoy_q6": null,
+  "eps_growth_yoy_q7": null,
+  "eps_growth_yoy_q8": null,
+  "eps_history_8q": [
+   0.99,
+   0.46,
+   0.7,
+   1.09
+  ],
+  "eps_ttm": 3.4213,
+  "ev_to_ebitda": 0.2556,
+  "ev_to_fcf": -3.3123,
+  "ev_to_sales": -0.86,
+  "fcf_growth_yoy": null,
+  "fcf_margin": 0.2596,
+  "fcf_per_share": 1.2562,
+  "gross_margin": 0.6004,
+  "gross_margin_change_yoy": null,
+  "gross_margin_history": [
+   0.6088,
+   0.6029,
+   0.5827,
+   0.6004
+  ],
+  "inc_roic": -0.0525,
+  "interest_coverage": 0.565,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 2025.8159,
+  "net_income": 68.315,
+  "net_margin": 0.1759,
+  "operating_income": 79.519,
+  "operating_margin": 0.1964,
+  "operating_margin_change_yoy": null,
+  "pb_ratio": 0.8307,
+  "pe_percentile_1y": 0.7976,
+  "pe_ratio": 10.2565,
+  "peg_trailing": -0.6594,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.7758,
+  "price_vs_sma200": 0.8652,
+  "ps_percentile_1y": 0.7976,
+  "ps_ratio": 2.0866,
+  "quarter_labels_8q": [
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '26",
+   "Q3 '26"
+  ],
+  "quarterly_eps_growth_yoy": null,
+  "quarterly_eps_growth_yoy_8q": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "quarterly_revenue_growth_yoy": null,
+  "quarterly_revenue_growth_yoy_8q": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "revenue_cagr_3y": null,
+  "revenue_cagr_5y": null,
+  "revenue_growth_accel": null,
+  "revenue_growth_qoq": 0.0133,
+  "revenue_growth_yoy": null,
+  "revenue_growth_yoy_q2": null,
+  "revenue_growth_yoy_q3": null,
+  "revenue_growth_yoy_q4": null,
+  "revenue_growth_yoy_q5": null,
+  "revenue_growth_yoy_q6": null,
+  "revenue_growth_yoy_q7": null,
+  "revenue_growth_yoy_q8": null,
+  "revenue_history_8q": [
+   269.775,
+   253.298,
+   298.0,
+   301.952
+  ],
+  "revenue_per_share": 4.8381,
+  "roa": 0.0093,
+  "roce": 0.052,
+  "roe": 0.0741,
+  "roic": 0.035,
+  "rsi_14": 10.9617,
+  "sector_momentum": 0.0169,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": -0.1012,
+  "stock_vs_spy_20d": -0.0704,
+  "total_assets": 21056.722,
+  "vol_regime": 0.9014,
+  "volatility_20d": 0.0101,
+  "volatility_60d": 0.0112,
+  "w52_high": 45.33,
+  "w52_low": 35.05
+ },
+ "market_characters": [],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.034,
+    "actual_return": 0.2092,
+    "actual_upside": 0.2092,
+    "days_in_region": 247,
+    "end_date": "2019-05-09",
+    "end_reason": "reversal",
+    "similarity": 0.9593,
+    "start_date": "2018-09-04",
+    "ticker": "HONE",
+    "trigger_date": "2018-11-21",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.009,
+    "actual_return": 0.2457,
+    "actual_upside": 0.2457,
+    "days_in_region": 142,
+    "end_date": "2019-02-22",
+    "end_reason": "reversal",
+    "similarity": 0.9534,
+    "start_date": "2018-10-03",
+    "ticker": "HI",
+    "trigger_date": "2018-11-21",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0032,
+    "actual_return": 0.5164,
+    "actual_upside": 0.5164,
+    "days_in_region": 300,
+    "end_date": "2013-02-11",
+    "end_reason": "reversal",
+    "similarity": 0.9528,
+    "start_date": "2012-04-17",
+    "ticker": "VNM",
+    "trigger_date": "2012-06-04",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0249,
+    "actual_return": 0.2895,
+    "actual_upside": 0.2895,
+    "days_in_region": 212,
+    "end_date": "2019-02-20",
+    "end_reason": "reversal",
+    "similarity": 0.9525,
+    "start_date": "2018-07-23",
+    "ticker": "ABTX",
+    "trigger_date": "2018-10-15",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2899,
+    "actual_upside": 0.2899,
+    "days_in_region": 170,
+    "end_date": "2019-02-21",
+    "end_reason": "reversal",
+    "similarity": 0.9518,
+    "start_date": "2018-09-04",
+    "ticker": "NRIM",
+    "trigger_date": "2018-10-22",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1662,
+    "actual_upside": 0.1662,
+    "days_in_region": 228,
+    "end_date": "2005-07-15",
+    "end_reason": "data_end",
+    "similarity": 0.95,
+    "start_date": "2004-11-29",
+    "ticker": "TZA",
+    "trigger_date": "2005-01-05",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0118,
+    "actual_return": 0.2477,
+    "actual_upside": 0.2477,
+    "days_in_region": 166,
+    "end_date": "2019-03-05",
+    "end_reason": "reversal",
+    "similarity": 0.9496,
+    "start_date": "2018-09-20",
+    "ticker": "IBOC",
+    "trigger_date": "2018-12-07",
+    "trigger_type": "severe_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2344,
+    "actual_upside": 0.2344,
+    "days_in_region": 198,
+    "end_date": "2019-03-21",
+    "end_reason": "reversal",
+    "similarity": 0.9494,
+    "start_date": "2018-09-04",
+    "ticker": "INFO",
+    "trigger_date": "2018-12-24",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2439,
+    "actual_upside": 0.2439,
+    "days_in_region": 321,
+    "end_date": "2021-01-06",
+    "end_reason": "reversal",
+    "similarity": 0.9487,
+    "start_date": "2020-02-20",
+    "ticker": "EWI",
+    "trigger_date": "2020-08-11",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0358,
+    "actual_return": 0.1376,
+    "actual_upside": 0.1376,
+    "days_in_region": 182,
+    "end_date": "2019-02-20",
+    "end_reason": "reversal",
+    "similarity": 0.9487,
+    "start_date": "2018-08-22",
+    "ticker": "BANF",
+    "trigger_date": "2018-11-23",
+    "trigger_type": "drawdown"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.0144,
+   "avg_similarity": 0.947,
+   "avg_trough": 0.0144,
+   "avg_upside": 0.2621,
+   "best_return": 0.6103,
+   "downside_range": [
+    -0.0693,
+    0.0
+   ],
+   "median_return": 0.2456,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": 0.1878,
+   "return_p5": 0.1404,
+   "return_p75": 0.3128,
+   "return_p95": 0.475,
+   "sim_weighted_win_rate": 1.0,
+   "top5_avg_trough": 0.0142,
+   "top5_avg_upside": 0.3101,
+   "top_similarity": 0.959,
+   "upside_range": [
+    0.1069,
+    0.6103
+   ],
+   "win_rate": 1.0,
+   "worst_return": 0.1069,
+   "years_span": 9
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Consumer Banking, Deposits & Cash Management",
+   "Small Business, Commercial & Specialty Finance"
+  ],
+  "groups": {
+   "Consumer Banking, Deposits & Cash Management": [
+    {
+     "market_cap_m": 1050.2265,
+     "price_vs_sma200": 0.9978,
+     "return_30d": -0.0392,
+     "return_7d": -0.005,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 69,
+     "stock_vs_spy_20d": 0.0287,
+     "ticker": "BHRB"
+    },
+    {
+     "market_cap_m": 704.3182,
+     "price_vs_sma200": 1.0114,
+     "return_30d": -0.0492,
+     "return_7d": -0.0353,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 21,
+     "stock_vs_spy_20d": 0.0065,
+     "ticker": "BCAL"
+    },
+    {
+     "market_cap_m": 955.3799,
+     "price_vs_sma200": 0.9734,
+     "return_30d": -0.0844,
+     "return_7d": -0.06,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 244,
+     "stock_vs_spy_20d": -0.0351,
+     "ticker": "BFST"
+    },
+    {
+     "market_cap_m": 3346.8692,
+     "price_vs_sma200": 0.8627,
+     "return_30d": -0.0848,
+     "return_7d": -0.0566,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 253,
+     "stock_vs_spy_20d": -0.0313,
+     "ticker": "BKU"
+    },
+    {
+     "market_cap_m": 2534.686,
+     "price_vs_sma200": 0.9099,
+     "return_30d": -0.1214,
+     "return_7d": -0.0621,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 174,
+     "stock_vs_spy_20d": -0.0371,
+     "ticker": "BUSE"
+    },
+    {
+     "market_cap_m": 5242.4022,
+     "price_vs_sma200": 0.8795,
+     "return_30d": -0.1225,
+     "return_7d": -0.0685,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 294,
+     "stock_vs_spy_20d": -0.0499,
+     "ticker": "AX"
+    },
+    {
+     "market_cap_m": 1454.4981,
+     "price_vs_sma200": 0.8894,
+     "return_30d": -0.1251,
+     "return_7d": -0.0995,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 73,
+     "stock_vs_spy_20d": -0.0649,
+     "ticker": "BFC"
+    },
+    {
+     "market_cap_m": 211.4362,
+     "price_vs_sma200": 0.993,
+     "return_30d": -0.1275,
+     "return_7d": -0.0644,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 111,
+     "stock_vs_spy_20d": -0.071,
+     "ticker": "AMTB"
+    },
+    {
+     "market_cap_m": 5643.7128,
+     "price_vs_sma200": 0.8624,
+     "return_30d": -0.1482,
+     "return_7d": -0.0962,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 60,
+     "stock_vs_spy_20d": -0.0825,
+     "ticker": "AUB"
+    },
+    {
+     "market_cap_m": 2711.8515,
+     "price_vs_sma200": 0.8137,
+     "return_30d": -0.1861,
+     "return_7d": -0.0784,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 193,
+     "stock_vs_spy_20d": -0.0865,
+     "ticker": "BANC"
+    }
+   ],
+   "Small Business, Commercial & Specialty Finance": [
+    {
+     "market_cap_m": 1050.2265,
+     "price_vs_sma200": 0.9978,
+     "return_30d": -0.0392,
+     "return_7d": -0.005,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 69,
+     "stock_vs_spy_20d": 0.0287,
+     "ticker": "BHRB"
+    },
+    {
+     "market_cap_m": 704.3182,
+     "price_vs_sma200": 1.0114,
+     "return_30d": -0.0492,
+     "return_7d": -0.0353,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 21,
+     "stock_vs_spy_20d": 0.0065,
+     "ticker": "BCAL"
+    },
+    {
+     "market_cap_m": 955.3799,
+     "price_vs_sma200": 0.9734,
+     "return_30d": -0.0844,
+     "return_7d": -0.06,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 244,
+     "stock_vs_spy_20d": -0.0351,
+     "ticker": "BFST"
+    },
+    {
+     "market_cap_m": 3346.8692,
+     "price_vs_sma200": 0.8627,
+     "return_30d": -0.0848,
+     "return_7d": -0.0566,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 253,
+     "stock_vs_spy_20d": -0.0313,
+     "ticker": "BKU"
+    },
+    {
+     "market_cap_m": 2534.686,
+     "price_vs_sma200": 0.9099,
+     "return_30d": -0.1214,
+     "return_7d": -0.0621,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 174,
+     "stock_vs_spy_20d": -0.0371,
+     "ticker": "BUSE"
+    },
+    {
+     "market_cap_m": 5242.4022,
+     "price_vs_sma200": 0.8795,
+     "return_30d": -0.1225,
+     "return_7d": -0.0685,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 294,
+     "stock_vs_spy_20d": -0.0499,
+     "ticker": "AX"
+    },
+    {
+     "market_cap_m": 1454.4981,
+     "price_vs_sma200": 0.8894,
+     "return_30d": -0.1251,
+     "return_7d": -0.0995,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 73,
+     "stock_vs_spy_20d": -0.0649,
+     "ticker": "BFC"
+    },
+    {
+     "market_cap_m": 211.4362,
+     "price_vs_sma200": 0.993,
+     "return_30d": -0.1275,
+     "return_7d": -0.0644,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 111,
+     "stock_vs_spy_20d": -0.071,
+     "ticker": "AMTB"
+    },
+    {
+     "market_cap_m": 5643.7128,
+     "price_vs_sma200": 0.8624,
+     "return_30d": -0.1482,
+     "return_7d": -0.0962,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 60,
+     "stock_vs_spy_20d": -0.0825,
+     "ticker": "AUB"
+    },
+    {
+     "market_cap_m": 2711.8515,
+     "price_vs_sma200": 0.8137,
+     "return_30d": -0.1861,
+     "return_7d": -0.0784,
+     "revenue_driver": "community and regional banking",
+     "signal_rank": 193,
+     "stock_vs_spy_20d": -0.0865,
+     "ticker": "BANC"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 1,
+  "confidence_score": 0.9613,
+  "conviction_label": "HIGH CONVICTION",
+  "data_quality_flags": [],
+  "ev_score": 0.2026,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.0996,
+   "downside_q25": -0.0359,
+   "downside_q50": -0.0041,
+   "downside_q75": 0.0092,
+   "downside_q90": 0.0102,
+   "path_volatility": 0.0124,
+   "risk_reward": 50.0093,
+   "uncertainty": 0.3734,
+   "upside_q10": 0.0458,
+   "upside_q25": 0.119,
+   "upside_q50": 0.2073,
+   "upside_q75": 0.3269,
+   "upside_q90": 0.4192
+  },
+  "rank": 31,
+  "rank_score": 0.5238,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0182,
+   "eps_growth_yoy": null,
+   "pe_ratio": 12.5278,
+   "revenue_growth_yoy": null,
+   "roe": 0.0741
+  },
+  "beta": 0.905,
+  "betaTTM": null,
+  "ceo": "Mark K. Hardwick",
+  "companyName": "First Merchants Corporation",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "First Merchants Corporation operates as a financial holding entity, primarily conducting its business through its subsidiary, First Merchants Bank. This institution delivers a full spectrum of community banking solutions. It accepts various types of deposits, including term, savings, and checking accounts. The company also extends a wide array of lending products, such as consumer, commercial, agricultural business, and real estate mortgage loans, in addition to public finance options. Beyond standard banking, First Merchants provides personal and corporate trust services, brokerage capabilities, and private wealth management. Its corporate offerings further include letters of credit, repurchase agreements, and other specialized financial services. The company maintains a network of 109 physical banking locations situated across counties in Indiana, Illinois, Ohio, and Michigan. Furthermore, it offers convenient access to its services via electronic and mobile platforms. First Merchants Corporation was established in 1893 and is headquartered in Muncie, Indiana.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "2086",
+  "industry": "Banks - Regional",
+  "ipoDate": "1989-06-20",
+  "latest_earnings_date": "2026-10-30",
+  "marketCapTTM": null,
+  "mktCap": 2185546572,
+  "peRatioTTM": null,
+  "price": 34.87,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.0754,
+  "revenue_description": "First Merchants is a regional bank focused on commercial and consumer banking. Revenue is driven by net interest income on the commercial and consumer loan portfolio funded by core deposits, with fee income from treasury management and wealth products.",
+  "revenue_description_themes": [
+   "net interest margin expansion on repricing asset book",
+   "commercial and industrial loan demand",
+   "credit quality and reserve normalization"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Consumer Banking, Deposits & Cash Management",
+    "matched_tags": [
+     "community and regional banking",
+     "net interest income"
+    ],
+    "path": "Financials › Banking Lending & Payments › Consumer Banking, Deposits & Cash Management",
+    "sector": "Financials",
+    "segment": "Banking Lending & Payments"
+   },
+   {
+    "bucket": "Small Business, Commercial & Specialty Finance",
+    "matched_tags": [
+     "commercial lending"
+    ],
+    "path": "Financials › Banking Lending & Payments › Small Business, Commercial & Specialty Finance",
+    "sector": "Financials",
+    "segment": "Banking Lending & Payments"
+   }
+  ],
+  "revenue_themes": [
+   "community and regional banking",
+   "commercial lending",
+   "net interest income"
+  ],
+  "sector": "Financial Services",
+  "website": "https://www.firstmerchants.com"
+ },
+ "report": {
+  "display_rank": null,
+  "lane": "risk_avoid",
+  "lane_rank": 78,
+  "setup_label": "broken_trend",
+  "why_now": "Risk/avoid because price is below a non-rising 200-day trend."
+ },
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 59,
+   "label": "mixed",
+   "metric_count": 6
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Financials",
+    "sector_n": 303,
+    "sector_pct": 48,
+    "universe_n": 1956,
+    "universe_pct": 49,
+    "value": 0.4506
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Financials",
+    "sector_n": 303,
+    "sector_pct": 28,
+    "universe_n": 1908,
+    "universe_pct": 64,
+    "value": 0.6004
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Financials",
+    "sector_n": 303,
+    "sector_pct": 39,
+    "universe_n": 1908,
+    "universe_pct": 72,
+    "value": 0.1964
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Financials",
+    "sector_n": 292,
+    "sector_pct": 47,
+    "universe_n": 1427,
+    "universe_pct": 75,
+    "value": 12.5278
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Financials",
+    "sector_n": 303,
+    "sector_pct": 16,
+    "universe_n": 1971,
+    "universe_pct": 41,
+    "value": 0.0741
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Financials",
+    "sector_n": 301,
+    "sector_pct": 52,
+    "universe_n": 1939,
+    "universe_pct": 54,
+    "value": 0.017
+   }
+  }
+ },
+ "signal_rank": 31,
+ "structural_analogs": {
+  "gp_core_pct": 98.2,
+  "gp_core_ratio": 3.1995,
+  "matches": [
+   {
+    "actual_downside": -0.0113,
+    "actual_return": 0.2465,
+    "actual_upside": 0.2465,
+    "days_in_region": 128,
+    "end_date": "2022-04-01",
+    "end_reason": "reversal",
+    "seq_len": 128,
+    "similarity": 0.6252,
+    "start_date": "2021-11-05",
+    "ticker": "TBRG",
+    "total_distance": 0.2348,
+    "trigger_date": "2021-11-16",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0143,
+    "actual_return": 0.4922,
+    "actual_upside": 0.4922,
+    "days_in_region": 153,
+    "end_date": "2006-10-26",
+    "end_reason": "reversal",
+    "seq_len": 153,
+    "similarity": 0.6239,
+    "start_date": "2006-03-17",
+    "ticker": "EAT",
+    "total_distance": 0.2359,
+    "trigger_date": "2006-05-11",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0046,
+    "actual_return": 0.1316,
+    "actual_upside": 0.1316,
+    "days_in_region": 148,
+    "end_date": "2008-04-01",
+    "end_reason": "reversal",
+    "seq_len": 148,
+    "similarity": 0.6231,
+    "start_date": "2007-09-18",
+    "ticker": "K",
+    "total_distance": 0.2366,
+    "trigger_date": "2008-01-23",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0048,
+    "actual_return": 0.2666,
+    "actual_upside": 0.2666,
+    "days_in_region": 125,
+    "end_date": "2019-04-08",
+    "end_reason": "reversal",
+    "seq_len": 125,
+    "similarity": 0.6226,
+    "start_date": "2018-09-20",
+    "ticker": "RRX",
+    "total_distance": 0.2369,
+    "trigger_date": "2018-10-15",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.0762,
+    "actual_return": 0.1034,
+    "actual_upside": 0.1034,
+    "days_in_region": 110,
+    "end_date": "2015-02-25",
+    "end_reason": "reversal",
+    "seq_len": 110,
+    "similarity": 0.6223,
+    "start_date": "2014-07-24",
+    "ticker": "NWSA",
+    "total_distance": 0.2371,
+    "trigger_date": "2014-10-02",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.1798,
+    "actual_upside": 0.1798,
+    "days_in_region": 148,
+    "end_date": "2004-07-16",
+    "end_reason": "reversal",
+    "seq_len": 148,
+    "similarity": 0.6217,
+    "start_date": "2004-01-13",
+    "ticker": "FHR",
+    "total_distance": 0.2377,
+    "trigger_date": "2004-02-23",
+    "trigger_type": "shallow_drawdown"
+   },
+   {
+    "actual_downside": -0.2452,
+    "actual_return": -0.0961,
+    "actual_upside": 0.0333,
+    "days_in_region": 165,
+    "end_date": "2022-01-04",
+    "end_reason": "reversal",
+    "seq_len": 165,
+    "similarity": 0.6199,
+    "start_date": "2021-04-23",
+    "ticker": "EHC",
+    "total_distance": 0.2391,
+    "trigger_date": "2021-09-21",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0101,
+    "actual_return": 0.213,
+    "actual_upside": 0.213,
+    "days_in_region": 153,
+    "end_date": "2018-07-06",
+    "end_reason": "reversal",
+    "seq_len": 153,
+    "similarity": 0.6196,
+    "start_date": "2017-10-19",
+    "ticker": "MGEE",
+    "total_distance": 0.2394,
+    "trigger_date": "2018-02-06",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0147,
+    "actual_return": 0.1676,
+    "actual_upside": 0.1676,
+    "days_in_region": 117,
+    "end_date": "2018-05-04",
+    "end_reason": "reversal",
+    "seq_len": 117,
+    "similarity": 0.6163,
+    "start_date": "2017-11-30",
+    "ticker": "ALE",
+    "total_distance": 0.242,
+    "trigger_date": "2018-02-22",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.3256,
+    "actual_upside": 0.3256,
+    "days_in_region": 146,
+    "end_date": "2019-02-22",
+    "end_reason": "reversal",
+    "seq_len": 146,
+    "similarity": 0.6162,
+    "start_date": "2018-08-22",
+    "ticker": "UBSI",
+    "total_distance": 0.2421,
+    "trigger_date": "2018-12-24",
+    "trigger_type": "severe_drawdown"
+   }
+  ],
+  "panel": {
+   "edge": 0.1723,
+   "hit_hi": 0.958,
+   "hit_lo": 0.859,
+   "hit_rate": 0.922,
+   "median_final": 0.1798,
+   "median_pain": 0.0147,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": 0.1034,
+   "p_pain_gt5": 0.373,
+   "return_to_pain": 5.186
+  },
+  "stats": {
+   "avg_similarity": 0.591,
+   "avg_trough": 0.0666,
+   "avg_upside": 0.1692,
+   "median_pain": 0.0331,
+   "median_return": 0.147,
+   "n_matches": 200,
+   "p25_return": 0.0647,
+   "p_pain_gt5": 0.405,
+   "return_to_pain": 2.768,
+   "top5_avg_trough": 0.0222,
+   "top5_avg_upside": 0.2481,
+   "top_similarity": 0.625,
+   "win_rate": 0.88
+  },
+  "total_matches": 200
+ },
+ "ticker": "FRME",
+ "trending": {
+  "acceleration": -0.0021,
+  "avg_vol_20d": 463594.8579,
+  "base_high_120": 45.23,
+  "breakout_confirmed": 0,
+  "close": 43.7,
+  "momentum_score": 0.3883,
+  "momentum_start": "2026-06-04",
+  "range_20": 0.1142,
+  "range_50": 0.1341,
+  "rank": 1689,
+  "rank_down": null,
+  "rank_up": 801,
+  "ret_120": 0.0724,
+  "ret_20": -0.02,
+  "ret_60": 0.1035,
+  "rundown_score": 0.6407,
+  "score_date": "2026-08-14",
+  "slope_20": -0.0005,
+  "slope_60": 0.0015,
+  "stage": "sustained",
+  "stage_label": "Trending",
+  "ticker": "FRME",
+  "total_score": 0.2258,
+  "trend_ratio": 1.077,
+  "vcp_detected": 0,
+  "vcp_score": 0.1175
+ }
+}

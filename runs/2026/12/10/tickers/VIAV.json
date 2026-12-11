@@ -1,0 +1,1125 @@
+{
+ "date": "2026-12-10",
+ "detected_regions": {
+  "primary": {
+   "days_in_region": 85,
+   "region_start": "2026-11-05",
+   "trigger_date": "2026-11-10",
+   "trigger_type": "runup"
+  },
+  "secondary": [
+   {
+    "confidence_score": 0.1323,
+    "downside_q50": -0.0839,
+    "ev_score": 0.1898,
+    "region_start": "2026-06-22",
+    "seq_len": 181,
+    "trigger_date": "2026-12-07",
+    "trigger_type": "severe_drawdown",
+    "upside_q25": 0.1195,
+    "upside_q50": 0.2579,
+    "upside_q75": 0.4578
+   }
+  ]
+ },
+ "feature_attribution": {
+  "macro_driver_count": 14,
+  "risk_flags": [
+   "high_volatility"
+  ],
+  "top_drivers": [
+   {
+    "direction": "negative",
+    "feature": "dollar_volume",
+    "feature_value": 144341168.0,
+    "importance": 0.0009,
+    "importance_pct": 0.2976,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "volatility_20d",
+    "feature_value": 0.059,
+    "importance": 0.0006,
+    "importance_pct": 0.2099,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "positive",
+    "feature": "price_vs_low_52w",
+    "feature_value": 1.7709,
+    "importance": 0.0006,
+    "importance_pct": 0.2061,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "ma_200_slope",
+    "feature_value": 0.0098,
+    "importance": 0.0003,
+    "importance_pct": 0.1105,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "industry_return_20d",
+    "feature_value": -0.114,
+    "importance": 0.0003,
+    "importance_pct": 0.0888,
+    "method": "integrated_gradients"
+   },
+   {
+    "direction": "negative",
+    "feature": "stock_vs_industry_1d",
+    "feature_value": -0.0165,
+    "importance": 0.0003,
+    "importance_pct": 0.0871,
+    "method": "integrated_gradients"
+   }
+  ]
+ },
+ "fundamentals": {
+  "accrual": -0.0554,
+  "adx_14": 12.2992,
+  "altman_z_score": 6.5927,
+  "amihud_illiquidity": 0.0003,
+  "avg_volume": 5930848.5872,
+  "beta_252d": 1.293,
+  "book_value_per_share": 5.3724,
+  "correlation_spy_60d": 0.7076,
+  "current_liabilities": 687.2,
+  "current_ratio": 1.6522,
+  "daily_earnings_yield": 0.0059,
+  "daily_fcf_yield": 0.0111,
+  "daily_pb": 8.5686,
+  "daily_pe": 168.6095,
+  "daily_ps": 6.7204,
+  "days_since_52w_high": 154.0,
+  "debt_ebitda": 3.1099,
+  "debt_to_equity": 0.4852,
+  "dividend_yield": 0.0,
+  "dollar_volume_20d_avg": 150605437.4609,
+  "earnings_quality": 1.3776,
+  "ebitda_growth_yoy": 0.2769,
+  "enterprise_value": 11461.1183,
+  "eps_basic": 0.31,
+  "eps_cagr_3y": 2.0366,
+  "eps_cagr_5y": 0.5632,
+  "eps_diluted": 0.29,
+  "eps_growth_accel": 4.8125,
+  "eps_growth_qoq": 1.0667,
+  "eps_growth_yoy": 3.0,
+  "eps_growth_yoy_q2": -1.8125,
+  "eps_growth_yoy_q3": -10.0,
+  "eps_growth_yoy_q4": 0.0,
+  "eps_growth_yoy_q5": 1.4118,
+  "eps_growth_yoy_q6": 2.3333,
+  "eps_growth_yoy_q7": 2.0,
+  "eps_growth_yoy_q8": -10.0,
+  "eps_history_8q": [
+   0.04,
+   0.09,
+   0.04,
+   -0.1,
+   -0.21,
+   0.03,
+   0.15,
+   0.29
+  ],
+  "eps_ttm": 0.1797,
+  "ev_to_ebitda": 55.4749,
+  "ev_to_fcf": 123.6367,
+  "ev_to_sales": 24.4217,
+  "fcf_growth_yoy": 3.12,
+  "fcf_margin": 0.1975,
+  "fcf_per_share": 0.3761,
+  "gross_margin": 0.5938,
+  "gross_margin_change_yoy": -0.0177,
+  "gross_margin_history": [
+   0.6309,
+   0.6316,
+   0.606,
+   0.5929,
+   0.5952,
+   0.5938
+  ],
+  "inc_roic": -0.3512,
+  "interest_coverage": 2.8379,
+  "is_pre_revenue": false,
+  "margin_vs_sector_median": null,
+  "market_cap_ratio": 11347.4183,
+  "net_income": 76.0,
+  "net_margin": 0.0399,
+  "operating_income": 81.7,
+  "operating_margin": 0.0873,
+  "operating_margin_change_yoy": 0.0895,
+  "pb_ratio": 5.6399,
+  "pe_percentile_1y": 0.1825,
+  "pe_ratio": 168.6095,
+  "peg_trailing": 0.3727,
+  "piotroski_f_score": 4.0,
+  "price_vs_high_52w": 0.5476,
+  "price_vs_sma200": 0.7661,
+  "ps_percentile_1y": 0.8294,
+  "ps_ratio": 5.8332,
+  "quarter_labels_8q": [
+   "Q2 '25",
+   "Q3 '25",
+   "Q4 '25",
+   "Q1 '26",
+   "Q2 '25",
+   "Q3 '26",
+   "Q4 '26",
+   "Q1 '26"
+  ],
+  "quarterly_eps_growth_yoy": 3.9,
+  "quarterly_eps_growth_yoy_8q": [
+   -0.2,
+   1.8182,
+   1.4,
+   -9.0,
+   -6.25,
+   -0.6667,
+   2.75,
+   3.9
+  ],
+  "quarterly_revenue_growth_yoy": 0.569,
+  "quarterly_revenue_growth_yoy_8q": [
+   0.064,
+   0.1577,
+   0.1528,
+   0.2557,
+   0.3637,
+   0.4284,
+   0.5253,
+   0.569
+  ],
+  "revenue_cagr_3y": 0.1739,
+  "revenue_cagr_5y": 0.0635,
+  "revenue_growth_accel": 0.0742,
+  "revenue_growth_qoq": 0.0591,
+  "revenue_growth_yoy": 0.4744,
+  "revenue_growth_yoy_q2": 0.4003,
+  "revenue_growth_yoy_q3": 0.3059,
+  "revenue_growth_yoy_q4": 0.2351,
+  "revenue_growth_yoy_q5": 0.156,
+  "revenue_growth_yoy_q6": 0.0839,
+  "revenue_growth_yoy_q7": 0.0334,
+  "revenue_growth_yoy_q8": -0.0067,
+  "revenue_history_8q": [
+   270.8,
+   284.8,
+   290.5,
+   299.1,
+   369.3,
+   406.8,
+   443.1,
+   469.3
+  ],
+  "revenue_per_share": 1.9039,
+  "roa": 0.0254,
+  "roce": 0.0751,
+  "roe": 0.0485,
+  "roic": 0.0354,
+  "rsi_14": 47.4963,
+  "sector_momentum": 0.006,
+  "share_dilution_1y": 0.0,
+  "stock_vs_sector_20d": 0.0036,
+  "stock_vs_spy_20d": -0.0066,
+  "total_assets": 2589.0,
+  "vol_regime": 1.0089,
+  "volatility_20d": 0.059,
+  "volatility_60d": 0.0585,
+  "w52_high": 60.43,
+  "w52_low": 16.9101
+ },
+ "market_characters": [
+  {
+   "id": "g8",
+   "name": "Boom-Bust"
+  }
+ ],
+ "model_analogs": {
+  "matches": [
+   {
+    "actual_downside": -0.0327,
+    "actual_return": 0.2057,
+    "actual_upside": 0.4203,
+    "days_in_region": 92,
+    "end_date": "2016-05-06",
+    "end_reason": "reversal",
+    "similarity": 0.9733,
+    "start_date": "2016-02-04",
+    "ticker": "SUPN",
+    "trigger_date": "2016-02-08",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.2558,
+    "actual_upside": 0.7385,
+    "days_in_region": 115,
+    "end_date": "2019-04-18",
+    "end_reason": "reversal",
+    "similarity": 0.9719,
+    "start_date": "2018-12-24",
+    "ticker": "SFIX",
+    "trigger_date": "2019-01-08",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1487,
+    "actual_return": 0.4312,
+    "actual_upside": 0.4312,
+    "days_in_region": 43,
+    "end_date": "2016-03-03",
+    "end_reason": "new_pattern",
+    "similarity": 0.9706,
+    "start_date": "2016-01-20",
+    "ticker": "MDR",
+    "trigger_date": "2016-01-26",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": 0.0,
+    "actual_return": 0.4099,
+    "actual_upside": 0.6684,
+    "days_in_region": 122,
+    "end_date": "2019-04-22",
+    "end_reason": "reversal",
+    "similarity": 0.9698,
+    "start_date": "2018-12-21",
+    "ticker": "FNKO",
+    "trigger_date": "2018-12-31",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.0607,
+    "actual_return": -0.0607,
+    "actual_upside": 0.277,
+    "days_in_region": 53,
+    "end_date": "2011-11-25",
+    "end_reason": "reversal",
+    "similarity": 0.9691,
+    "start_date": "2011-10-03",
+    "ticker": "PLAB",
+    "trigger_date": "2011-10-07",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.1445,
+    "actual_return": 0.2727,
+    "actual_upside": 0.2727,
+    "days_in_region": 118,
+    "end_date": "2019-01-16",
+    "end_reason": "reversal",
+    "similarity": 0.9682,
+    "start_date": "2018-09-20",
+    "ticker": "ZYME",
+    "trigger_date": "2018-12-18",
+    "trigger_type": "drawdown"
+   },
+   {
+    "actual_downside": -0.0071,
+    "actual_return": 0.7376,
+    "actual_upside": 0.9358,
+    "days_in_region": 218,
+    "end_date": "2019-06-26",
+    "end_reason": "reversal",
+    "similarity": 0.9679,
+    "start_date": "2018-11-20",
+    "ticker": "OKTA",
+    "trigger_date": "2018-11-29",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1264,
+    "actual_return": 0.2601,
+    "actual_upside": 0.2985,
+    "days_in_region": 43,
+    "end_date": "2016-03-08",
+    "end_reason": "new_pattern",
+    "similarity": 0.9678,
+    "start_date": "2016-01-25",
+    "ticker": "OFG",
+    "trigger_date": "2016-02-05",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.1308,
+    "actual_return": -0.1308,
+    "actual_upside": 0.1226,
+    "days_in_region": 109,
+    "end_date": "2019-03-29",
+    "end_reason": "reversal",
+    "similarity": 0.9678,
+    "start_date": "2018-12-10",
+    "ticker": "HIMX",
+    "trigger_date": "2018-12-13",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.0769,
+    "actual_return": 0.1346,
+    "actual_upside": 0.359,
+    "days_in_region": 207,
+    "end_date": "1998-07-13",
+    "end_reason": "reversal",
+    "similarity": 0.9678,
+    "start_date": "1997-12-18",
+    "ticker": "QNTM",
+    "trigger_date": "1998-01-16",
+    "trigger_type": "compression"
+   }
+  ],
+  "stats": {
+   "avg_max_drawdown": 0.1501,
+   "avg_similarity": 0.966,
+   "avg_trough": 0.1501,
+   "avg_upside": 0.3545,
+   "best_return": 0.756,
+   "downside_range": [
+    -0.5601,
+    0.0
+   ],
+   "median_return": 0.0522,
+   "n_matches": 50,
+   "outcome_agreement": true,
+   "return_p25": -0.1725,
+   "return_p5": -0.4004,
+   "return_p75": 0.2692,
+   "return_p95": 0.6589,
+   "sim_weighted_win_rate": 0.54,
+   "top5_avg_trough": 0.0484,
+   "top5_avg_upside": 0.5071,
+   "top_similarity": 0.973,
+   "upside_range": [
+    0.0,
+    1.0468
+   ],
+   "win_rate": 0.54,
+   "worst_return": -0.5601,
+   "years_span": 15
+  },
+  "total_matches": 50
+ },
+ "peer_group": {
+  "buckets": [
+   "Cloud Infrastructure, Database & DevOps Software",
+   "Specialty Chemicals, Additives, Catalysts & Coatings",
+   "Testing, Measurement & Analytical Instruments"
+  ],
+  "groups": {
+   "Cloud Infrastructure, Database & DevOps Software": [
+    {
+     "market_cap_m": 35866.82,
+     "price_vs_sma200": 1.0867,
+     "return_30d": 0.2019,
+     "return_7d": 0.0045,
+     "revenue_driver": "wireless networking equipment",
+     "signal_rank": 1558,
+     "stock_vs_spy_20d": 0.1413,
+     "ticker": "UI"
+    },
+    {
+     "market_cap_m": 77081.7775,
+     "price_vs_sma200": 1.2431,
+     "return_30d": 0.0381,
+     "return_7d": -0.0049,
+     "revenue_driver": "network security and CDN",
+     "signal_rank": 1751,
+     "stock_vs_spy_20d": 0.1256,
+     "ticker": "NET"
+    },
+    {
+     "market_cap_m": 1572.9213,
+     "price_vs_sma200": 1.0227,
+     "return_30d": 0.0095,
+     "return_7d": 0.0268,
+     "revenue_driver": "consumer security hardware",
+     "signal_rank": 1572,
+     "stock_vs_spy_20d": 0.1956,
+     "ticker": "ARLO"
+    },
+    {
+     "market_cap_m": 224757.1868,
+     "price_vs_sma200": 1.0947,
+     "return_30d": 0.0072,
+     "return_7d": -0.039,
+     "revenue_driver": "data center Ethernet switches",
+     "signal_rank": 1528,
+     "stock_vs_spy_20d": 0.0314,
+     "ticker": "ANET"
+    },
+    {
+     "market_cap_m": 2606167.7586,
+     "price_vs_sma200": 1.0059,
+     "return_30d": -0.0185,
+     "return_7d": -0.048,
+     "revenue_driver": "cloud infrastructure",
+     "signal_rank": 1551,
+     "stock_vs_spy_20d": 0.014,
+     "ticker": "AMZN"
+    },
+    {
+     "market_cap_m": 9849.4093,
+     "price_vs_sma200": 0.7661,
+     "return_30d": -0.1207,
+     "return_7d": -0.0737,
+     "revenue_driver": "network test equipment",
+     "signal_rank": 1778,
+     "stock_vs_spy_20d": -0.0066,
+     "ticker": "VIAV"
+    },
+    {
+     "market_cap_m": 2297.935,
+     "price_vs_sma200": 0.9237,
+     "return_30d": -0.1321,
+     "return_7d": 0.0151,
+     "revenue_driver": "network performance monitoring",
+     "signal_rank": 881,
+     "stock_vs_spy_20d": 0.1238,
+     "ticker": "NTCT"
+    },
+    {
+     "market_cap_m": 3142.629,
+     "price_vs_sma200": 0.8109,
+     "return_30d": -0.3322,
+     "return_7d": 0.0118,
+     "revenue_driver": "content delivery network",
+     "signal_rank": 1860,
+     "stock_vs_spy_20d": 0.1209,
+     "ticker": "FSLY"
+    },
+    {
+     "market_cap_m": 32899.5023,
+     "price_vs_sma200": 0.5787,
+     "return_30d": -0.3569,
+     "return_7d": -0.2112,
+     "revenue_driver": "optical networking equipment",
+     "signal_rank": 1885,
+     "stock_vs_spy_20d": -0.1358,
+     "ticker": "CIEN"
+    },
+    {
+     "market_cap_m": 6659.3237,
+     "price_vs_sma200": 0.4079,
+     "return_30d": -0.4291,
+     "return_7d": -0.2387,
+     "revenue_driver": "AI data center hosting",
+     "signal_rank": 1811,
+     "stock_vs_spy_20d": -0.2749,
+     "ticker": "APLD"
+    }
+   ],
+   "Specialty Chemicals, Additives, Catalysts & Coatings": [
+    {
+     "market_cap_m": 7345.8753,
+     "price_vs_sma200": 1.0924,
+     "return_30d": 0.0992,
+     "return_7d": 0.0042,
+     "revenue_driver": "pool equipment",
+     "signal_rank": 1048,
+     "stock_vs_spy_20d": 0.0716,
+     "ticker": "POOL"
+    },
+    {
+     "market_cap_m": 4382.253,
+     "price_vs_sma200": 1.0888,
+     "return_30d": 0.0152,
+     "return_7d": -0.0781,
+     "revenue_driver": "specialty polymer additives",
+     "signal_rank": 920,
+     "stock_vs_spy_20d": 0.0016,
+     "ticker": "AVNT"
+    },
+    {
+     "market_cap_m": 6688.5492,
+     "price_vs_sma200": 1.0975,
+     "return_30d": -0.0142,
+     "return_7d": 0.0008,
+     "revenue_driver": "personal care specialty chemicals",
+     "signal_rank": 862,
+     "stock_vs_spy_20d": 0.009,
+     "ticker": "ASH"
+    },
+    {
+     "market_cap_m": 5732.322,
+     "price_vs_sma200": 0.9328,
+     "return_30d": -0.0532,
+     "return_7d": -0.0557,
+     "revenue_driver": "nutrition ingredients",
+     "signal_rank": 398,
+     "stock_vs_spy_20d": -0.0163,
+     "ticker": "BCPC"
+    },
+    {
+     "market_cap_m": 6912.3686,
+     "price_vs_sma200": 0.8613,
+     "return_30d": -0.074,
+     "return_7d": -0.0595,
+     "revenue_driver": "carbon black",
+     "signal_rank": 342,
+     "stock_vs_spy_20d": 0.0209,
+     "ticker": "CBT"
+    },
+    {
+     "market_cap_m": 4109.0925,
+     "price_vs_sma200": 0.8901,
+     "return_30d": -0.102,
+     "return_7d": -0.0637,
+     "revenue_driver": "metal coating and galvanizing",
+     "signal_rank": 144,
+     "stock_vs_spy_20d": 0.003,
+     "ticker": "AZZ"
+    },
+    {
+     "market_cap_m": 9849.4093,
+     "price_vs_sma200": 0.7661,
+     "return_30d": -0.1207,
+     "return_7d": -0.0737,
+     "revenue_driver": "network test equipment",
+     "signal_rank": 1778,
+     "stock_vs_spy_20d": -0.0066,
+     "ticker": "VIAV"
+    },
+    {
+     "market_cap_m": 1911.123,
+     "price_vs_sma200": 0.6276,
+     "return_30d": -0.1699,
+     "return_7d": -0.0925,
+     "revenue_driver": "titanium technologies",
+     "signal_rank": 1146,
+     "stock_vs_spy_20d": -0.1165,
+     "ticker": "CC"
+    },
+    {
+     "market_cap_m": 11177.7791,
+     "price_vs_sma200": 0.5672,
+     "return_30d": -0.1939,
+     "return_7d": -0.06,
+     "revenue_driver": "lithium chemical production",
+     "signal_rank": 600,
+     "stock_vs_spy_20d": -0.1104,
+     "ticker": "ALB"
+    },
+    {
+     "market_cap_m": 867.7772,
+     "price_vs_sma200": 0.6708,
+     "return_30d": -0.1967,
+     "return_7d": -0.0607,
+     "revenue_driver": "ethanol production",
+     "signal_rank": 1258,
+     "stock_vs_spy_20d": -0.1592,
+     "ticker": "ALTO"
+    }
+   ],
+   "Testing, Measurement & Analytical Instruments": [
+    {
+     "market_cap_m": 170.6936,
+     "price_vs_sma200": 0.6625,
+     "return_30d": 0.3793,
+     "return_7d": 0.75,
+     "revenue_driver": "specialty label printers",
+     "signal_rank": 1854,
+     "stock_vs_spy_20d": 0.5037,
+     "ticker": "ASPI"
+    },
+    {
+     "market_cap_m": 6814.7971,
+     "price_vs_sma200": 1.0372,
+     "return_30d": 0.0329,
+     "return_7d": 0.023,
+     "revenue_driver": "personal protective equipment",
+     "signal_rank": 1300,
+     "stock_vs_spy_20d": 0.1135,
+     "ticker": "MSA"
+    },
+    {
+     "market_cap_m": 68940.0595,
+     "price_vs_sma200": 1.2389,
+     "return_30d": -0.0267,
+     "return_7d": -0.0177,
+     "revenue_driver": "analytical instruments",
+     "signal_rank": 1362,
+     "stock_vs_spy_20d": 0.0734,
+     "ticker": "A"
+    },
+    {
+     "market_cap_m": 5770.4195,
+     "price_vs_sma200": 0.7711,
+     "return_30d": -0.0862,
+     "return_7d": -0.0439,
+     "revenue_driver": "utility test equipment",
+     "signal_rank": 505,
+     "stock_vs_spy_20d": -0.0087,
+     "ticker": "ESE"
+    },
+    {
+     "market_cap_m": 57224.1103,
+     "price_vs_sma200": 0.9535,
+     "return_30d": -0.0956,
+     "return_7d": -0.076,
+     "revenue_driver": "electronic instruments",
+     "signal_rank": 548,
+     "stock_vs_spy_20d": 0.0115,
+     "ticker": "AME"
+    },
+    {
+     "market_cap_m": 9849.4093,
+     "price_vs_sma200": 0.7661,
+     "return_30d": -0.1207,
+     "return_7d": -0.0737,
+     "revenue_driver": "network test equipment",
+     "signal_rank": 1778,
+     "stock_vs_spy_20d": -0.0066,
+     "ticker": "VIAV"
+    },
+    {
+     "market_cap_m": 48352.7401,
+     "price_vs_sma200": 0.8863,
+     "return_30d": -0.1422,
+     "return_7d": -0.0417,
+     "revenue_driver": "electronic test and measurement",
+     "signal_rank": 1386,
+     "stock_vs_spy_20d": 0.0167,
+     "ticker": "KEYS"
+    },
+    {
+     "market_cap_m": 2493.4062,
+     "price_vs_sma200": 0.7966,
+     "return_30d": -0.2683,
+     "return_7d": -0.1058,
+     "revenue_driver": "semiconductor test",
+     "signal_rank": 1831,
+     "stock_vs_spy_20d": -0.0791,
+     "ticker": "COHU"
+    },
+    {
+     "market_cap_m": 49055.8899,
+     "price_vs_sma200": 0.6813,
+     "return_30d": -0.325,
+     "return_7d": -0.1497,
+     "revenue_driver": "semiconductor test equipment",
+     "signal_rank": null,
+     "stock_vs_spy_20d": 0.1152,
+     "ticker": "TER"
+    },
+    {
+     "market_cap_m": 75.0028,
+     "price_vs_sma200": 0.4848,
+     "return_30d": -0.4828,
+     "return_7d": -0.1074,
+     "revenue_driver": "seismic sensing equipment",
+     "signal_rank": null,
+     "stock_vs_spy_20d": -0.07,
+     "ticker": "GEOS"
+    }
+   ]
+  }
+ },
+ "predictions": {
+  "badge_count": 0,
+  "confidence_score": 0.0853,
+  "conviction_label": "SPECULATIVE",
+  "data_quality_flags": [],
+  "ev_score": 0.16,
+  "is_diamond": false,
+  "passes_tradability_filter": true,
+  "quality_label": "HIGH",
+  "quantiles": {
+   "downside_q10": -0.3132,
+   "downside_q25": -0.184,
+   "downside_q50": -0.1054,
+   "downside_q75": -0.0316,
+   "downside_q90": -0.0002,
+   "path_volatility": 0.045,
+   "risk_reward": 2.3431,
+   "uncertainty": 0.6356,
+   "upside_q10": 0.033,
+   "upside_q25": 0.1093,
+   "upside_q50": 0.2469,
+   "upside_q75": 0.4292,
+   "upside_q90": 0.6686
+  },
+  "rank": 1778,
+  "rank_score": 0.0218,
+  "tradability_filter_reasons": []
+ },
+ "profile": {
+  "_local": {
+   "dividend_yield": 0.0,
+   "eps_growth_yoy": 3.0,
+   "pe_ratio": 101.1538,
+   "revenue_growth_yoy": 0.4744,
+   "roe": 0.0485
+  },
+  "beta": 1.298,
+  "betaTTM": null,
+  "ceo": "Oleg Khaykin",
+  "companyName": "Viavi Solutions Inc.",
+  "country": "US",
+  "debtToEquityTTM": null,
+  "description": "Viavi Solutions Inc. offers a comprehensive suite of solutions for network testing, monitoring, and assurance to a global customer base. These clients include telecommunication service providers, businesses, manufacturers of network equipment, original equipment manufacturers, governmental organizations, and the aviation industry. The company's operations are divided into three core segments: 1. Network Enablement (NE): This division focuses on providing tools for the construction and upkeep of network infrastructure. It supplies instruments, software, and associated services crucial for the design, deployment, activation, certification, troubleshooting, and optimization of networks. This also encompasses specialized instrumentation for communication and safety. Additionally, the segment delivers professional support, including repair, calibration, software assistance, technical help, comprehensive system integration projects (with project management, installation, and implementation), and various training and consulting services. 2. Service Enablement (SE): This segment empowers communication service providers, enterprises, and cloud operators with embedded systems and enterprise performance management solutions. These offerings grant critical visibility into network, service, and application data. Utilizing instruments, microprobes, and software, Viavi monitors, collects, and analyzes network data to reveal the true customer experience and identify potential new revenue streams and avenues for network optimization. 3. Optical Security and Performance Products (OSP): This segment develops and supplies advanced optical products catering to diverse markets such as anti-counterfeiting, consumer and industrial goods, government applications, and the automotive sector. Founded in 1923, Viavi Solutions Inc. was previously known as JDS Uniphase Corporation until it adopted its current name in August 2015. The company's headquarters are located in Scottsdale, Arizona.",
+  "dividendYielTTM": null,
+  "enterpriseValueOverEBITDATTM": null,
+  "exchangeShortName": "NASDAQ",
+  "fullTimeEmployees": "4100",
+  "industry": "Communication Equipment",
+  "ipoDate": "1993-11-17",
+  "latest_earnings_date": "2026-11-05",
+  "marketCapTTM": null,
+  "mktCap": 7728791266,
+  "peRatioTTM": null,
+  "price": 31.4278,
+  "priceToSalesRatioTTM": null,
+  "returnOnEquityTTM": 0.0602,
+  "revenue_description": "Viavi sells network-test, monitoring, and optical products. Revenue is driven by unit volume growth and pricing realization in its core end markets, with new product introductions and geographic expansion as incremental catalysts.",
+  "revenue_description_themes": [
+   "telecom demand recovery",
+   "pricing realization above input cost inflation",
+   "5G and fiber test expansion"
+  ],
+  "revenue_taxonomy": [
+   {
+    "bucket": "Testing, Measurement & Analytical Instruments",
+    "matched_tags": [
+     "network test equipment"
+    ],
+    "path": "Industrials & Transportation › Aerospace Defense & Automation › Testing, Measurement & Analytical Instruments",
+    "sector": "Industrials & Transportation",
+    "segment": "Aerospace Defense & Automation"
+   },
+   {
+    "bucket": "Specialty Chemicals, Additives, Catalysts & Coatings",
+    "matched_tags": [
+     "optical security and coatings"
+    ],
+    "path": "Materials & Chemicals › Chemicals & Advanced Materials › Specialty Chemicals, Additives, Catalysts & Coatings",
+    "sector": "Materials & Chemicals",
+    "segment": "Chemicals & Advanced Materials"
+   },
+   {
+    "bucket": "Cloud Infrastructure, Database & DevOps Software",
+    "matched_tags": [
+     "network performance monitoring"
+    ],
+    "path": "Technology › Software & Platforms › Cloud Infrastructure, Database & DevOps Software",
+    "sector": "Technology",
+    "segment": "Software & Platforms"
+   }
+  ],
+  "revenue_themes": [
+   "network test equipment",
+   "optical security and coatings",
+   "network performance monitoring"
+  ],
+  "sector": "Technology",
+  "website": "https://www.viavisolutions.com"
+ },
+ "report": null,
+ "scorecard": {
+  "headline": {
+   "avg_universe_pct": 57,
+   "label": "mixed",
+   "metric_count": 8
+  },
+  "metrics": {
+   "debt_to_equity": {
+    "direction": "lower",
+    "label": "D/E Ratio",
+    "sector": "Industrials",
+    "sector_n": 335,
+    "sector_pct": 47,
+    "universe_n": 1956,
+    "universe_pct": 46,
+    "value": 0.4852
+   },
+   "eps_growth_yoy": {
+    "direction": "higher",
+    "label": "EPS Growth",
+    "sector": "Industrials",
+    "sector_n": 333,
+    "sector_pct": 95,
+    "universe_n": 1775,
+    "universe_pct": 93,
+    "value": 3.0
+   },
+   "gross_margin": {
+    "direction": "higher",
+    "label": "Gross Margin",
+    "sector": "Industrials",
+    "sector_n": 320,
+    "sector_pct": 82,
+    "universe_n": 1908,
+    "universe_pct": 63,
+    "value": 0.5938
+   },
+   "operating_margin": {
+    "direction": "higher",
+    "label": "Op. Margin",
+    "sector": "Industrials",
+    "sector_n": 320,
+    "sector_pct": 53,
+    "universe_n": 1908,
+    "universe_pct": 43,
+    "value": 0.0873
+   },
+   "pe_ratio": {
+    "direction": "lower",
+    "label": "P/E",
+    "sector": "Industrials",
+    "sector_n": 245,
+    "sector_pct": 3,
+    "universe_n": 1427,
+    "universe_pct": 2,
+    "value": 101.1538
+   },
+   "revenue_growth_yoy": {
+    "direction": "higher",
+    "label": "Rev Growth",
+    "sector": "Industrials",
+    "sector_n": 319,
+    "sector_pct": 91,
+    "universe_n": 1732,
+    "universe_pct": 92,
+    "value": 0.4744
+   },
+   "roe": {
+    "direction": "higher",
+    "label": "ROE",
+    "sector": "Industrials",
+    "sector_n": 337,
+    "sector_pct": 38,
+    "universe_n": 1971,
+    "universe_pct": 34,
+    "value": 0.0485
+   },
+   "roic": {
+    "direction": "higher",
+    "label": "ROIC",
+    "sector": "Industrials",
+    "sector_n": 330,
+    "sector_pct": 81,
+    "universe_n": 1939,
+    "universe_pct": 83,
+    "value": 0.04
+   }
+  }
+ },
+ "signal_rank": 1778,
+ "structural_analogs": {
+  "gp_core_pct": 11.7,
+  "gp_core_ratio": 0.9031,
+  "matches": [
+   {
+    "actual_downside": -0.2354,
+    "actual_return": -0.2354,
+    "actual_upside": 0.0367,
+    "days_in_region": 86,
+    "end_date": "2022-03-07",
+    "end_reason": "reversal",
+    "seq_len": 86,
+    "similarity": 0.4704,
+    "start_date": "2021-12-20",
+    "ticker": "CAL",
+    "total_distance": 0.3771,
+    "trigger_date": "2022-01-26",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.4325,
+    "actual_return": -0.4325,
+    "actual_upside": 0.0,
+    "days_in_region": 76,
+    "end_date": "2000-12-07",
+    "end_reason": "reversal",
+    "seq_len": 76,
+    "similarity": 0.468,
+    "start_date": "2000-10-10",
+    "ticker": "LSCC",
+    "total_distance": 0.3796,
+    "trigger_date": "2000-10-20",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1545,
+    "actual_return": -0.1545,
+    "actual_upside": 0.2711,
+    "days_in_region": 72,
+    "end_date": "2005-01-26",
+    "end_reason": "reversal",
+    "seq_len": 72,
+    "similarity": 0.4649,
+    "start_date": "2004-08-11",
+    "ticker": "ARXX",
+    "total_distance": 0.383,
+    "trigger_date": "2004-08-26",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.3,
+    "actual_return": -0.115,
+    "actual_upside": 0.13,
+    "days_in_region": 83,
+    "end_date": "1988-03-09",
+    "end_reason": "reversal",
+    "seq_len": 83,
+    "similarity": 0.4593,
+    "start_date": "1987-11-12",
+    "ticker": "TDM",
+    "total_distance": 0.389,
+    "trigger_date": "1987-12-10",
+    "trigger_type": "compression"
+   },
+   {
+    "actual_downside": -0.2301,
+    "actual_return": -0.2301,
+    "actual_upside": 0.0676,
+    "days_in_region": 67,
+    "end_date": "2014-09-29",
+    "end_reason": "reversal",
+    "seq_len": 67,
+    "similarity": 0.4583,
+    "start_date": "2014-04-14",
+    "ticker": "ADUS",
+    "total_distance": 0.3901,
+    "trigger_date": "2014-04-23",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.4062,
+    "actual_return": -0.4062,
+    "actual_upside": 0.0,
+    "days_in_region": 74,
+    "end_date": "2000-12-06",
+    "end_reason": "reversal",
+    "seq_len": 74,
+    "similarity": 0.4572,
+    "start_date": "2000-10-18",
+    "ticker": "AMD",
+    "total_distance": 0.3914,
+    "trigger_date": "2000-10-20",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1581,
+    "actual_return": -0.1581,
+    "actual_upside": 0.1861,
+    "days_in_region": 76,
+    "end_date": "2015-12-14",
+    "end_reason": "reversal",
+    "seq_len": 76,
+    "similarity": 0.4562,
+    "start_date": "2015-10-22",
+    "ticker": "QURE",
+    "total_distance": 0.3924,
+    "trigger_date": "2015-11-12",
+    "trigger_type": "shallow_runup"
+   },
+   {
+    "actual_downside": -0.2071,
+    "actual_return": -0.2071,
+    "actual_upside": 0.0122,
+    "days_in_region": 91,
+    "end_date": "2017-01-24",
+    "end_reason": "reversal",
+    "seq_len": 91,
+    "similarity": 0.4526,
+    "start_date": "2016-11-03",
+    "ticker": "MCF",
+    "total_distance": 0.3964,
+    "trigger_date": "2016-11-11",
+    "trigger_type": "runup"
+   },
+   {
+    "actual_downside": -0.1476,
+    "actual_return": 0.3767,
+    "actual_upside": 0.3767,
+    "days_in_region": 80,
+    "end_date": "1999-12-09",
+    "end_reason": "reversal",
+    "seq_len": 80,
+    "similarity": 0.4525,
+    "start_date": "1999-08-13",
+    "ticker": "ELNK",
+    "total_distance": 0.3965,
+    "trigger_date": "1999-09-10",
+    "trigger_type": "compression"
+   },
+   {
+    "actual_downside": -0.0281,
+    "actual_return": 0.0981,
+    "actual_upside": 0.3484,
+    "days_in_region": 83,
+    "end_date": "2007-05-17",
+    "end_reason": "reversal",
+    "seq_len": 83,
+    "similarity": 0.4516,
+    "start_date": "2006-10-03",
+    "ticker": "ANDE",
+    "total_distance": 0.3974,
+    "trigger_date": "2006-10-16",
+    "trigger_type": "runup"
+   }
+  ],
+  "panel": {
+   "edge": -0.2158,
+   "hit_hi": 0.482,
+   "hit_lo": 0.309,
+   "hit_rate": 0.392,
+   "median_final": -0.1431,
+   "median_pain": 0.1722,
+   "n": 51,
+   "n_eff": 51.0,
+   "p25_final": -0.2301,
+   "p_pain_gt5": 0.804,
+   "return_to_pain": -0.744
+  },
+  "stats": {
+   "avg_similarity": 0.417,
+   "avg_trough": 0.1787,
+   "avg_upside": 0.1973,
+   "median_pain": 0.1482,
+   "median_return": -0.0728,
+   "n_matches": 200,
+   "p25_return": -0.2224,
+   "p_pain_gt5": 0.82,
+   "return_to_pain": -0.433,
+   "top5_avg_trough": 0.2705,
+   "top5_avg_upside": 0.1011,
+   "top_similarity": 0.47,
+   "win_rate": 0.38
+  },
+  "total_matches": 200
+ },
+ "ticker": "VIAV",
+ "trending": {
+  "acceleration": -0.0181,
+  "avg_vol_20d": 6170666.9093,
+  "base_high_120": 54.05,
+  "breakout_confirmed": 0,
+  "close": 28.47,
+  "momentum_score": 0.0453,
+  "momentum_start": "2026-11-05",
+  "range_20": 0.7239,
+  "range_50": 0.8549,
+  "rank": 1952,
+  "rank_down": 33,
+  "rank_up": null,
+  "ret_120": -0.4276,
+  "ret_20": -0.3737,
+  "ret_60": -0.3378,
+  "rundown_score": 0.9723,
+  "score_date": "2026-11-06",
+  "slope_20": -0.0223,
+  "slope_60": -0.0041,
+  "stage": "rundown",
+  "stage_label": "rundown",
+  "ticker": "VIAV",
+  "total_score": 0.0608,
+  "trend_ratio": 0.797,
+  "vcp_detected": 0,
+  "vcp_score": 0.0711
+ }
+}
